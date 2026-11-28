@@ -1,6 +1,13 @@
 {
   "episodes": [
     {
+      "number": 565,
+      "title": "LNP565 Das Zahngold der Neuzeit",
+      "url": "https://logbuch-netzpolitik.de/lnp565-das-zahngold-der-neuzeit",
+      "date": "2026-11-28",
+      "has_transcript": true
+    },
+    {
       "number": 564,
       "title": "LNP564 Im Himmel regiert der liebe Gott",
       "url": "https://logbuch-netzpolitik.de/lnp564-im-himmel-regiert-der-liebe-gott",
@@ -3959,11 +3966,11 @@
   "speakers": [
     {
       "name": "Linus Neumann",
-      "cue_count": 233676
+      "cue_count": 235476
     },
     {
       "name": "Tim Pritlove",
-      "cue_count": 137158
+      "cue_count": 137721
     },
     {
       "name": "Thomas Lohninger",

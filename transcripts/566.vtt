@@ -1,0 +1,3749 @@
+WEBVTT
+
+NOTE
+Podcast: Logbuch:Netzpolitik
+Episode: LNP566 Anonyme Informatiker
+Publishing Date: 2026-12-12T12:53:22+01:00
+Podcast URL: https://logbuch-netzpolitik.de
+Episode URL: https://logbuch-netzpolitik.de/lnp566-anonyme-informatiker
+
+00:00:00.585 --> 00:00:01.485
+<v Tim Pritlove>Guten Morgen, Ninos.
+
+00:00:01.885 --> 00:00:02.838
+<v Linus Neumann>Guten Morgen, Tim.
+
+00:00:03.308 --> 00:00:07.923
+<v Tim Pritlove>Du, Dario Amodei ist Times Person of the Year.
+
+00:00:09.032 --> 00:00:10.999
+<v Linus Neumann>Da hat er sich doch auch nur hingepromptet.
+
+00:00:32.514 --> 00:00:40.362
+<v Tim Pritlove>Logbuch Netzpolitik Nummer 566 vom 11. Dezember 2026.
+
+00:00:41.128 --> 00:00:43.323
+<v Tim Pritlove>Eure Slopaganda.
+
+00:00:44.733 --> 00:00:44.954
+<v Linus Neumann>Ja.
+
+00:00:45.192 --> 00:00:48.356
+<v Tim Pritlove>Wo ihr alles erfahrt, was unwichtig ist.
+
+00:00:50.959 --> 00:00:52.291
+<v Linus Neumann>Was war diese Woche unwichtig?
+
+00:00:53.644 --> 00:00:55.948
+<v Tim Pritlove>Times Person of the Year.
+
+00:00:56.535 --> 00:00:56.982
+<v Linus Neumann>Ja.
+
+00:00:57.249 --> 00:01:02.339
+<v Tim Pritlove>Ich weiß gar nicht, ob die Leute den Namen Dario Amodey eigentlich so auf dem
+
+00:01:02.339 --> 00:01:09.142
+<v Tim Pritlove>Zeiger haben, weil der in der ganzen AI-Debatte gefühlt immer noch so ein bisschen,
+
+00:01:11.179 --> 00:01:14.558
+<v Tim Pritlove>die zweite Reihe der Popularität repräsentiert.
+
+00:01:17.139 --> 00:01:20.577
+<v Linus Neumann>Ich war 2006 Times Person of the Year.
+
+00:01:20.734 --> 00:01:21.077
+<v Tim Pritlove>Ja?
+
+00:01:21.524 --> 00:01:21.802
+<v Linus Neumann>Ja.
+
+00:01:23.739 --> 00:01:24.740
+<v Tim Pritlove>Habe ich gar nicht mitbekommen.
+
+00:01:25.204 --> 00:01:31.139
+<v Linus Neumann>Ja, es hat auch keiner weitgehend unbeachtet.
+
+00:01:31.859 --> 00:01:33.192
+<v Tim Pritlove>Weil du so ein D-Promi bist.
+
+00:01:33.685 --> 00:01:38.155
+<v Linus Neumann>Nee, weil es Ju war. Ju? Ja.
+
+00:01:38.410 --> 00:01:39.049
+<v Tim Pritlove>Wie Ju?
+
+00:01:40.119 --> 00:01:44.459
+<v Linus Neumann>2006 haben sie quasi Internet-User, die Online-Content machen,
+
+00:01:44.779 --> 00:01:45.939
+<v Linus Neumann>zur Person of the Year gemacht.
+
+00:01:45.939 --> 00:01:46.179
+<v Tim Pritlove>Ah.
+
+00:01:46.729 --> 00:01:49.739
+<v Linus Neumann>Und da haben sich viele angesprochen gefühlt.
+
+00:01:50.019 --> 00:01:50.079
+<v Tim Pritlove>Ah, verstehe.
+
+00:01:51.859 --> 00:01:54.310
+<v Linus Neumann>Gemeint war aber natürlich ich.
+
+00:01:55.210 --> 00:01:59.586
+<v Tim Pritlove>Ach so, ja stimmt, das ist irgendwie auch keinem aufgefallen damals. Interessant.
+
+00:02:01.059 --> 00:02:03.661
+<v Tim Pritlove>Ja, da hat man auch kein Logbuch-Netzpolitik, deswegen.
+
+00:02:05.385 --> 00:02:07.568
+<v Linus Neumann>Der Jadario Amadei,
+
+00:02:09.953 --> 00:02:15.399
+<v Linus Neumann>ja Gründer von, oder CEO und einer der sieben Gründer von Anthropic.
+
+00:02:16.478 --> 00:02:16.759
+<v Tim Pritlove>Genau.
+
+00:02:17.079 --> 00:02:18.069
+<v Linus Neumann>Und, ähm.
+
+00:02:19.363 --> 00:02:22.552
+<v Linus Neumann>Hat auch ein Interview dazu gegeben.
+
+00:02:23.183 --> 00:02:27.592
+<v Tim Pritlove>Person of the Year wird ja von vielen Leuten als Auszeichnung wahrgenommen.
+
+00:02:27.592 --> 00:02:35.052
+<v Tim Pritlove>Ich glaube nicht, dass Tim das selber so sieht, sondern auch Trump war ja Person
+
+00:02:35.052 --> 00:02:42.252
+<v Tim Pritlove>of the Year, sondern wen sie wählen, ist die Person, von der sie meinen, dass die am meisten,
+
+00:02:43.932 --> 00:02:44.382
+<v Tim Pritlove>wie soll man sagen?
+
+00:02:44.382 --> 00:02:45.442
+<v Linus Neumann>Dieses Jahr bestimmt hat.
+
+00:02:45.442 --> 00:02:51.752
+<v Tim Pritlove>Impact hatten, genau. Die also einfach so wichtig sind, weil ihr Wirken und,
+
+00:02:52.532 --> 00:02:57.162
+<v Tim Pritlove>Schaffen so eine spürbare Auswirkung hat.
+
+00:02:57.162 --> 00:03:01.032
+<v Tim Pritlove>Und das kann in positiver und in negativer Hinsicht sein, sondern das ist jetzt
+
+00:03:01.032 --> 00:03:03.312
+<v Tim Pritlove>zunächst einmal wertfrei.
+
+00:03:03.312 --> 00:03:08.832
+<v Tim Pritlove>Time hat dann auch ein einstündiges Interview mit ihm veröffentlicht,
+
+00:03:08.832 --> 00:03:13.022
+<v Tim Pritlove>wo so zwei Journalisten ihn befragen, so ein bisschen Bad Cop, Good Cop mäßig,
+
+00:03:13.847 --> 00:03:19.682
+<v Tim Pritlove>was ich sehr interessant fand, weil ich erstmal noch gar kein längeres Interview
+
+00:03:19.682 --> 00:03:24.712
+<v Tim Pritlove>mit ihm gesehen hatte bisher und ganz angenehm angetan war,
+
+00:03:25.252 --> 00:03:30.822
+<v Tim Pritlove>dass er im Gegensatz zu vielen anderen Vertretern seiner Zunft nicht sofort
+
+00:03:30.822 --> 00:03:32.666
+<v Tim Pritlove>den Eindruck macht, als wäre er total irre.
+
+00:03:34.170 --> 00:03:39.069
+<v Linus Neumann>Ja, das ist wohltuend. Also man denkt so,
+
+00:03:39.464 --> 00:03:43.632
+<v Linus Neumann>auf eine andere Weise, also erstmal das, was ich auch an dem Interview ganz
+
+00:03:43.632 --> 00:03:46.842
+<v Linus Neumann>bemerkenswert fand, man merkt dann halt doch, dass dann eben beim Time Magazine
+
+00:03:46.842 --> 00:03:49.931
+<v Linus Neumann>doch noch ein paar wirklich gute,
+
+00:03:51.839 --> 00:03:57.165
+<v Linus Neumann>herausragende Intellektuelle und Redakteure sind, weil die Fragen.
+
+00:03:57.165 --> 00:04:00.525
+<v Linus Neumann>Die sie gestellt haben, wie sie sie gestellt haben, das war einfach ein enorm
+
+00:04:00.525 --> 00:04:03.965
+<v Linus Neumann>gutes Interview, muss ja auch mal erstmal können.
+
+00:04:04.394 --> 00:04:07.855
+<v Linus Neumann>Dagegen fand ich dann seine, genau, es war angenehm wohltuend,
+
+00:04:07.855 --> 00:04:10.915
+<v Linus Neumann>dass man sich das anhören kann, ohne nach kürzester Zeit zu denken,
+
+00:04:10.915 --> 00:04:12.916
+<v Linus Neumann>oh scheiße, der Typ ist ja völlig durch.
+
+00:04:13.865 --> 00:04:19.205
+<v Linus Neumann>Aber was ja bei anderen sich sehr schnell anstellt.
+
+00:04:20.132 --> 00:04:25.065
+<v Linus Neumann>Gleichzeitig muss ich sagen, war es dann auch ziemlich shallow. Ich fand es schon sehr,
+
+00:04:29.185 --> 00:04:33.005
+<v Linus Neumann>eigentlich die wirklich üblen Fragen hat er dann halt auch gesagt,
+
+00:04:33.005 --> 00:04:34.865
+<v Linus Neumann>kann ich auch nicht beantworten, wir machen einfach mal weiter.
+
+00:04:34.865 --> 00:04:36.902
+<v Linus Neumann>Also er hat jetzt keine besondere.
+
+00:04:37.545 --> 00:04:42.725
+<v Tim Pritlove>Habe ich nicht so wahrgenommen. Ich meine, es war, es geht um sehr viele Sachen,
+
+00:04:43.085 --> 00:04:45.045
+<v Tim Pritlove>er hat auch viel sozusagen,
+
+00:04:46.845 --> 00:04:51.425
+<v Tim Pritlove>moralischen Grundsätze sozusagen gesprochen oder die, die er meint, die Antropic,
+
+00:04:52.165 --> 00:04:56.205
+<v Tim Pritlove>vertritt, da kam ja unter anderem diese Auseinandersetzung mit der Trump-Regierung
+
+00:04:56.205 --> 00:05:00.665
+<v Tim Pritlove>zusammen, die ja unbedingt Claude für ihren Iran-Krieg verwenden wollte,
+
+00:05:00.665 --> 00:05:04.463
+<v Tim Pritlove>wo es ja dann zum Konflikt kam und während alle anderen gesagt haben, ja macht mal,
+
+00:05:04.794 --> 00:05:09.008
+<v Tim Pritlove>hat sich Antropic ja so quergestellt, dass dann die Trump-Regierung ja dann auch gleich erstmal,
+
+00:05:10.705 --> 00:05:11.345
+<v Tim Pritlove>Download.
+
+00:05:13.625 --> 00:05:21.325
+<v Tim Pritlove>Des Modells verboten hat und diese üblichen Hackereien, die sie dann veranstalten,
+
+00:05:21.325 --> 00:05:25.065
+<v Tim Pritlove>um Leute sozusagen in die Knie zu zwingen. Anthropic ist da aber eigentlich
+
+00:05:25.065 --> 00:05:26.528
+<v Tim Pritlove>gar nicht so sehr in die Knie gegangen.
+
+00:05:26.928 --> 00:05:29.635
+<v Tim Pritlove>Und ich nehme ihm das schon ab, dass das so sein Prinzip ist.
+
+00:05:29.635 --> 00:05:34.887
+<v Tim Pritlove>Und es ging auch viel über diese Diskussion mit den Warnungen vor AI,
+
+00:05:35.380 --> 00:05:40.175
+<v Tim Pritlove>also den Risiken, wo er halt nachvollziehbar auch wiedergegeben hat.
+
+00:05:40.175 --> 00:05:44.372
+<v Tim Pritlove>Es ist ja auch so, dass sie viel darüber geblockt und viel darüber geredet haben,
+
+00:05:44.819 --> 00:05:48.945
+<v Tim Pritlove>schon längere Zeit, dass halt Risiken damit verbunden ist. Aber er meint halt
+
+00:05:48.945 --> 00:05:53.868
+<v Tim Pritlove>nicht, dass das jetzt so eine Doomsday-Diskussion wäre, sondern dass man eben das...
+
+00:05:54.954 --> 00:06:03.289
+<v Tim Pritlove>Auch sehen muss und sich dort halt Regulierung wünscht und Abbremsung und so weiter.
+
+00:06:03.289 --> 00:06:05.559
+<v Tim Pritlove>Also ich will jetzt nicht das ganze Interview wiedergeben, kann ich jetzt auch
+
+00:06:05.559 --> 00:06:09.339
+<v Tim Pritlove>gar nicht, aber ich fand das auf jeden Fall von seiner Positionierung her alles
+
+00:06:09.339 --> 00:06:14.729
+<v Tim Pritlove>sehr interessant und es war ein interessantes, einfach, ich fand es einfach
+
+00:06:14.729 --> 00:06:16.821
+<v Tim Pritlove>interessant. Das ist einfach gut.
+
+00:06:17.448 --> 00:06:21.399
+<v Linus Neumann>Genau, also ich würde sagen, es ist einfach grundsätzlich deswegen interessant,
+
+00:06:21.399 --> 00:06:28.129
+<v Linus Neumann>weil es ja informativ ist, welche Arten von Antworten er auf welche Fragen hat,
+
+00:06:28.129 --> 00:06:30.799
+<v Linus Neumann>welche Antworten nicht, wie er argumentiert. Und,
+
+00:06:32.883 --> 00:06:33.239
+<v Linus Neumann>dann,
+
+00:06:35.759 --> 00:06:43.419
+<v Linus Neumann>ja, also ich finde zum Beispiel dieses Verlangsamen, das in meinem Herz implizit,
+
+00:06:44.559 --> 00:06:50.689
+<v Linus Neumann>erklärt, weil er gesagt hat, wir brauchen quasi das Absichern, die Zeit zum Absichern.
+
+00:06:50.689 --> 00:06:57.976
+<v Linus Neumann>Das neue Modell ist da und dann müssen wir die Zeit nutzen, um es auch safe zu machen.
+
+00:07:00.426 --> 00:07:04.259
+<v Linus Neumann>Er hat es schon irgendwie halbwegs erklärt und auch natürlich auch ein bisschen
+
+00:07:04.259 --> 00:07:08.959
+<v Linus Neumann>gesagt, okay, diese Entwicklung und was sie auslöst, muss ja auch gesteuert
+
+00:07:08.959 --> 00:07:13.359
+<v Linus Neumann>und potenziell verlangsamt werden, um gesellschaftlich,
+
+00:07:15.281 --> 00:07:17.852
+<v Linus Neumann>verträglich zu sein und zu bleiben.
+
+00:07:21.360 --> 00:07:24.999
+<v Linus Neumann>Ihm wird aber natürlich auch nicht zu Unrecht,
+
+00:07:26.898 --> 00:07:33.690
+<v Linus Neumann>wird er ja durchaus damit auch vorgehalten, dass diesen Eindruck zu erwecken,
+
+00:07:33.690 --> 00:07:35.370
+<v Linus Neumann>wie übermächtig die Modelle sind, dass
+
+00:07:35.370 --> 00:07:40.754
+<v Linus Neumann>das eben natürlich auch Teil des Geschäftsmodells ist und sein sollte.
+
+00:07:42.770 --> 00:07:46.230
+<v Linus Neumann>Ich glaube allerdings schon auch, dass die in ihrer Küche nochmal ein bisschen
+
+00:07:46.230 --> 00:07:51.016
+<v Linus Neumann>mehr sehen also die haben ja schon durchaus einen,
+
+00:07:52.470 --> 00:07:57.930
+<v Linus Neumann>Informationsvorsprung in welche Richtung sich das da gerade alles entwickelt und was da los ist,
+
+00:07:59.579 --> 00:08:02.180
+<v Linus Neumann>also kann man sich auf jeden Fall mal anschauen, das heißt nicht,
+
+00:08:02.180 --> 00:08:03.170
+<v Linus Neumann>dass alles was der Mann sagt,
+
+00:08:03.810 --> 00:08:07.171
+<v Linus Neumann>die Antwort auf alle Fragen ist, aber ich finde es vor allem gut,
+
+00:08:07.508 --> 00:08:11.720
+<v Linus Neumann>mal seine Antworten auf diese Fragen zu hören oder eben auch sein und die dann
+
+00:08:11.720 --> 00:08:14.930
+<v Linus Neumann>in ihrer wie befriedigend oder unbefriedigend oder,
+
+00:08:16.047 --> 00:08:20.088
+<v Linus Neumann>vielleicht auch naiv die sind, selber zu bewerten.
+
+00:08:20.511 --> 00:08:27.460
+<v Tim Pritlove>Ich finde halt in der Wahl also des Themas quasi, also AI ist das definierende
+
+00:08:27.460 --> 00:08:32.280
+<v Tim Pritlove>Thema dieses Jahr gewesen und dem kann man glaube ich uneingeschränkt zustimmen,
+
+00:08:32.280 --> 00:08:33.750
+<v Tim Pritlove>auch wenn vielleicht viele Leute ja,
+
+00:08:34.430 --> 00:08:37.330
+<v Tim Pritlove>Mamdani gerne gesehen hätten.
+
+00:08:38.990 --> 00:08:41.250
+<v Tim Pritlove>Mit Sicherheit auf der Liste aber halt,
+
+00:08:43.528 --> 00:08:47.380
+<v Tim Pritlove>obwohl er ein interessanter Typ ist und sicherlich demnächst auch noch sehr
+
+00:08:47.380 --> 00:08:52.210
+<v Tim Pritlove>viel mehr bewegen wird, als er es ohnehin schon getan hat, ist natürlich das
+
+00:08:52.530 --> 00:08:57.308
+<v Tim Pritlove>AI-Thema einfach so übergreifend und so wichtig, dass das schon die richtige Wahl war.
+
+00:08:58.016 --> 00:09:02.910
+<v Linus Neumann>Ich finde, ich stelle mir, ich muss wirklich bei diesem Anthropic-IPO jetzt
+
+00:09:02.910 --> 00:09:07.292
+<v Linus Neumann>und jetzt ist Dario Amodei auch noch der Time Person of the Year,
+
+00:09:07.786 --> 00:09:09.179
+<v Linus Neumann>ich muss mir echt denken, was für eine,
+
+00:09:10.189 --> 00:09:15.554
+<v Linus Neumann>Was für eine Krampe, der Sam Altman ist. Ich meine, das waren ja alles seine Leute.
+
+00:09:15.994 --> 00:09:21.944
+<v Linus Neumann>Einfach nur durch sein eigenes Führungsversagen hat er die besten Leute verloren.
+
+00:09:21.944 --> 00:09:23.326
+<v Linus Neumann>Die haben eine eigene Firma gegründet.
+
+00:09:23.581 --> 00:09:29.134
+<v Linus Neumann>Die sind vor ihm an die Börse gegangen. Die haben vor ihm irgendwie den höchst
+
+00:09:29.134 --> 00:09:32.602
+<v Linus Neumann>valuierten IPO der Geschichte der Menschheit gemacht.
+
+00:09:32.980 --> 00:09:36.314
+<v Linus Neumann>Und dann sitzt dieser Dario Amidei am Ende auch noch da und das Time Person of the Year.
+
+00:09:36.314 --> 00:09:43.104
+<v Linus Neumann>Also wenn du einen derartigen Fehler als CEO gemacht hast, wenn du so scheiße
+
+00:09:43.104 --> 00:09:47.634
+<v Linus Neumann>warst, dass dir das passiert, das würde mich um den Schlaf bringen.
+
+00:09:47.634 --> 00:09:49.274
+<v Linus Neumann>Der redet ja deswegen auch nicht mit ihm.
+
+00:09:51.054 --> 00:09:55.154
+<v Linus Neumann>Ich glaube, das würde ich dann auch kaum noch über mich bringen vor lauter Scham
+
+00:09:55.154 --> 00:09:59.287
+<v Linus Neumann>über mein eigenes Versagen als CEO dieses Unternehmens. Naja.
+
+00:10:03.408 --> 00:10:04.296
+<v Linus Neumann>Kommen wir zum Feedback.
+
+00:10:05.649 --> 00:10:11.297
+<v Tim Pritlove>Ja, da wollte ich mal so zwei Sachen rausgreifen. Sind die ein bisschen...
+
+00:10:13.753 --> 00:10:18.968
+<v Tim Pritlove>Längere Kommentare. Erstmal haben sie natürlich viele zu deinem Cloud-Entzug,
+
+00:10:18.968 --> 00:10:22.135
+<v Tim Pritlove>von dem du denkst, dass den keiner macht, geäußert.
+
+00:10:23.453 --> 00:10:23.935
+<v Linus Neumann>Ja.
+
+00:10:24.846 --> 00:10:31.388
+<v Tim Pritlove>Gibt wohl noch so ein paar Leute, die da auf Diät sind, ganz bewusst. Ohne Frage.
+
+00:10:33.418 --> 00:10:37.118
+<v Linus Neumann>Möchtest du das? Möchtest du davon einfach lesen?
+
+00:10:37.118 --> 00:10:41.938
+<v Tim Pritlove>Ich wollte die einfach so mal in der Summe erwähnen, weil ich das ganz interessant
+
+00:10:41.938 --> 00:10:46.478
+<v Tim Pritlove>fand, dass also Leute dann teilweise wirklich auf Smartphone verzichten und
+
+00:10:46.478 --> 00:10:48.105
+<v Tim Pritlove>keine Cloud nutzen und so weiter.
+
+00:10:48.430 --> 00:10:51.818
+<v Tim Pritlove>Die gibt's. Ich würde nicht sagen, dass es sich jetzt um eine Mehrheit handelt,
+
+00:10:51.818 --> 00:10:56.998
+<v Tim Pritlove>aber wir wollen das einfach mal würdigen, dass Leute das tun und offensichtlich
+
+00:10:56.998 --> 00:11:00.847
+<v Tim Pritlove>dann ja ganz glücklich damit zu sein scheinen.
+
+00:11:02.815 --> 00:11:08.748
+<v Linus Neumann>Ich finde das ja gut und richtig und wichtig und kritisiere das in keiner Form
+
+00:11:08.748 --> 00:11:11.081
+<v Linus Neumann>und es ist mir auch nicht neu, dass es das gibt.
+
+00:11:11.981 --> 00:11:14.538
+<v Linus Neumann>Worauf ich mich bezogen habe, als ich gesagt habe, die Leute,
+
+00:11:14.538 --> 00:11:22.118
+<v Linus Neumann>meine ich halt der große, große Teil der Gesellschaft,
+
+00:11:22.686 --> 00:11:30.070
+<v Linus Neumann>der eben jetzt das Leben lebt, das sie vorfinden.
+
+00:11:30.658 --> 00:11:32.873
+<v Linus Neumann>Und die eben,
+
+00:11:35.178 --> 00:11:37.448
+<v Linus Neumann>in den Märkten das kaufen, was
+
+00:11:37.448 --> 00:11:42.089
+<v Linus Neumann>ihnen da angeboten wird und die Angebote annehmen, die sich ihnen stellen.
+
+00:11:42.507 --> 00:11:48.078
+<v Linus Neumann>Und sich nicht selbst ertüchtigen, ermündigen und alles selber machen und.
+
+00:11:51.604 --> 00:11:59.835
+<v Linus Neumann>Einen Autonomiebegriff da dann durch Ermächtigung an einer Technologie für sich durchsetzen,
+
+00:12:00.918 --> 00:12:06.180
+<v Linus Neumann>den ich nach wie vor total wichtig finde und auch selber verfolge,
+
+00:12:06.662 --> 00:12:09.048
+<v Linus Neumann>aber die gesellschaftliche Realität.
+
+00:12:11.451 --> 00:12:18.458
+<v Linus Neumann>Die Marktsituation ist eben eine andere. Und das sehen wir eben an diesen riesigen
+
+00:12:18.458 --> 00:12:23.388
+<v Linus Neumann>Cloud-Infrastrukturen, den Bewertungen und den Umsätzen und der Bedeutung dieser
+
+00:12:23.388 --> 00:12:25.098
+<v Linus Neumann>Unternehmen. Und das ist...
+
+00:12:27.153 --> 00:12:35.547
+<v Linus Neumann>Irgendwann kommt dann dieser Moment, und ich glaube, der war halt vor 10 oder 15 oder 20 Jahren,
+
+00:12:36.052 --> 00:12:45.774
+<v Linus Neumann>wo du dich als Individuum durch das richtige Handeln nicht mehr dem gesellschaftlichen,
+
+00:12:46.935 --> 00:12:48.799
+<v Linus Neumann>Einfluss entziehen kannst.
+
+00:12:51.155 --> 00:12:58.999
+<v Linus Neumann>Und die Gesellschaft meinte ich mit die Leute und wollte nicht sagen, niemand hat mehr sein,
+
+00:13:00.899 --> 00:13:07.649
+<v Linus Neumann>Nokia T9 oder was auch immer oder hat eigene Dateien, also ich bin auch ein
+
+00:13:07.649 --> 00:13:10.539
+<v Linus Neumann>Mensch, der sehr sehr viel Wert darauf legt, dass es meine Dateien sind,
+
+00:13:12.593 --> 00:13:18.329
+<v Linus Neumann>ich kaufe auch Speicher und so verwahre die und ich verschlüssel dann die Aber
+
+00:13:18.329 --> 00:13:23.939
+<v Linus Neumann>das ist eine Realität, die für die wenigsten Menschen da draußen….
+
+00:13:24.452 --> 00:13:27.809
+<v Tim Pritlove>Genau und andererseits also auch so dieser Aspekt von Digital Detox,
+
+00:13:27.809 --> 00:13:30.709
+<v Tim Pritlove>der ist natürlich auch ganz gut, kann ich auch empfehlen, also vor allem weniger
+
+00:13:30.709 --> 00:13:36.189
+<v Tim Pritlove>Social Media ist glaube ich auch so für die geistige Gesundheit durchaus zu empfehlen.
+
+00:13:36.189 --> 00:13:40.659
+<v Tim Pritlove>Vielleicht nicht dauerhaft unbedingt, aber dann zumindest mal phasenweise sich
+
+00:13:40.659 --> 00:13:44.716
+<v Tim Pritlove>da aus dem Datenstrom wortwörtlich herauszuziehen.
+
+00:13:45.123 --> 00:13:49.009
+<v Tim Pritlove>Das ist ganz gut. Es muss ja nicht unbedingt jetzt so weit gehen,
+
+00:13:49.009 --> 00:13:52.559
+<v Tim Pritlove>dass man dann irgendwie so Gesprächsrunden hat mit den anonymen Informatikern,
+
+00:13:52.559 --> 00:13:55.879
+<v Tim Pritlove>die dann so, ich habe die Cloud benutzt, wie wieder.
+
+00:13:56.756 --> 00:13:59.403
+<v Linus Neumann>Wie sprichst du über unseren Salon?
+
+00:14:07.339 --> 00:14:12.329
+<v Tim Pritlove>Manchmal ist es auch so ein gelebter Puritanismus, aber ich denke,
+
+00:14:12.329 --> 00:14:14.659
+<v Tim Pritlove>da eine Balance zu finden, zwischen sich,
+
+00:14:16.239 --> 00:14:20.079
+<v Tim Pritlove>in den Strom mal reinzuschmeißen, aber auch immer mal wieder ans Ufer zurückzuklettern
+
+00:14:20.079 --> 00:14:23.509
+<v Tim Pritlove>und zu sagen, ich trockne mich jetzt erstmal richtig ab, bevor ich die nächste
+
+00:14:23.509 --> 00:14:26.222
+<v Tim Pritlove>Baderunde starte. Ist auch in Ordnung.
+
+00:14:29.047 --> 00:14:33.787
+<v Tim Pritlove>Dann gab es einen Kommentar von Karl, einer von zwei etwas längeren,
+
+00:14:33.787 --> 00:14:34.967
+<v Tim Pritlove>fand ich aber ganz interessant.
+
+00:14:35.807 --> 00:14:41.507
+<v Tim Pritlove>Und zwar zum Thema Saatgut und Landwirtschaft, weil ihr hier leider ein bisschen
+
+00:14:41.507 --> 00:14:42.567
+<v Tim Pritlove>Schwachsinn erzählt habt.
+
+00:14:45.327 --> 00:14:50.007
+<v Tim Pritlove>Zitat Linus, diese ganze Saatgutindustrie, die also spezifische Saatgüter dir
+
+00:14:50.007 --> 00:14:52.837
+<v Tim Pritlove>verkauft, wo eine Pflanze rauskommt, die wiederum produziert Samen,
+
+00:14:52.837 --> 00:14:56.025
+<v Tim Pritlove>die nicht fruchtbar sind, damit du nächstes Jahr wieder Samen kaufst.
+
+00:14:57.360 --> 00:15:01.957
+<v Tim Pritlove>Dazu schreibt er, Das ist ein in der öffentlichen Debatte leider sehr oft wiederholtes
+
+00:15:01.957 --> 00:15:05.777
+<v Tim Pritlove>Missverständnis, das darauf zurückzuführen ist, dass Menschen ohne Biologiekenntnisse
+
+00:15:05.777 --> 00:15:09.857
+<v Tim Pritlove>das Konzept von Hybrid-Saatgut nicht verstehen und glauben, diese Samen wären
+
+00:15:09.857 --> 00:15:11.443
+<v Tim Pritlove>steril. Das ist aber nicht der Fall.
+
+00:15:11.652 --> 00:15:15.854
+<v Tim Pritlove>Hybrid-Züchtung ist eine gentechnikfreie Züchtungstechnik,
+
+00:15:16.412 --> 00:15:21.077
+<v Tim Pritlove>bei der Inzuchtlinien gekreuzt werden, was bei der ersten nachfolgenden Generation
+
+00:15:21.077 --> 00:15:26.997
+<v Tim Pritlove>zum sogenannten Heterosis-Effekt führt, der manchmal wünschenswerte biologische
+
+00:15:26.997 --> 00:15:28.550
+<v Tim Pritlove>Eigenschaften hervorbringt.
+
+00:15:29.850 --> 00:15:32.797
+<v Tim Pritlove>Die genetischen Ursachen davon zu erklären, würde jetzt zu weit führen,
+
+00:15:32.797 --> 00:15:35.727
+<v Tim Pritlove>aber wen es interessiert, kann das ja mal selbst nachlesen. Die Samen dieser
+
+00:15:35.727 --> 00:15:37.198
+<v Tim Pritlove>Hybride sind nicht steril.
+
+00:15:37.483 --> 00:15:41.621
+<v Tim Pritlove>Sie behalten lediglich oft nicht die gewünschten Sorteneigenschaften.
+
+00:15:41.941 --> 00:15:45.007
+<v Tim Pritlove>Das liegt aber schlicht daran, dass die Genetik nun mal so funktioniert,
+
+00:15:45.007 --> 00:15:48.524
+<v Tim Pritlove>wie sie funktioniert, wofür man die Saatguthersteller nicht verantwortlich machen kann.
+
+00:15:48.767 --> 00:15:53.967
+<v Tim Pritlove>Hybrid-Saatgut hat oft gute Ertragseigenschaften, Kostet aufgrund der aufwendigen
+
+00:15:53.967 --> 00:15:55.431
+<v Tim Pritlove>Züchtungsmethode aber auch mehr.
+
+00:15:55.907 --> 00:15:59.100
+<v Tim Pritlove>Man kann natürlich weiter das Saatgut der Folgegeneration benutzen,
+
+00:15:59.547 --> 00:16:03.967
+<v Tim Pritlove>wird aber nicht exakt die Eigenschaften der F1-Generation erhalten.
+
+00:16:03.967 --> 00:16:06.711
+<v Tim Pritlove>Das muss nicht unbedingt schlimm sein, wird aber in der Regel sowieso nicht gemacht.
+
+00:16:08.369 --> 00:16:12.837
+<v Tim Pritlove>Es ist auch bei weitem nicht so, dass Hybrid-Saatgut die einzige Option ist.
+
+00:16:12.837 --> 00:16:18.277
+<v Tim Pritlove>Saatgut-Hersteller verkaufen immer noch in gigantischem Ausmaß normales Saatgut,
+
+00:16:19.909 --> 00:16:23.857
+<v Tim Pritlove>dessen Sorteneigenschaften auch in der Folgegeneration erhalten bleiben.
+
+00:16:23.857 --> 00:16:28.017
+<v Tim Pritlove>In der Branche gibt es auch kein Monopol. Der Saatgut-Markt ist vergleichsweise
+
+00:16:28.017 --> 00:16:31.847
+<v Tim Pritlove>umkämpft und für viele Pflanzenarten gibt es hunderte Sorten,
+
+00:16:31.847 --> 00:16:33.277
+<v Tim Pritlove>zwischen denen man auswählen kann.
+
+00:16:33.660 --> 00:16:37.997
+<v Tim Pritlove>Und wer Monsanto nicht mag, kann auch bei einem der Dutzend anderen Saatguthersteller
+
+00:16:37.997 --> 00:16:40.771
+<v Tim Pritlove>kaufen oder im Zweifel sein eigenes Saatgut nehmen.
+
+00:16:40.963 --> 00:16:43.946
+<v Tim Pritlove>Letzteres wird allerdings aus gutem Grund extrem selten gemacht,
+
+00:16:44.359 --> 00:16:47.427
+<v Tim Pritlove>denn die Maschinen zur Saatgutaufbereitung, die man zwingend braucht,
+
+00:16:47.427 --> 00:16:50.987
+<v Tim Pritlove>wenn man im größeren Stil Saatgut produzieren will, sind ziemlich teuer und
+
+00:16:50.987 --> 00:16:53.577
+<v Tim Pritlove>in der Regel lohnt es sich einfach nicht die Dinger zu kaufen.
+
+00:16:53.577 --> 00:16:56.897
+<v Tim Pritlove>Hindert einen aber auch keiner daran, das zu machen, wenn man denn unbedingt will.
+
+00:16:57.095 --> 00:17:02.993
+<v Tim Pritlove>Auch die Idee, dass ein Unkrautvernichtungsmittel auf alle Ewigkeit den Boden vergiftet, ist falsch.
+
+00:17:03.805 --> 00:17:08.583
+<v Tim Pritlove>Die Halbwertszeit von Glyphosat im Boden beträgt zum Beispiel rund 14 Tage.
+
+00:17:08.989 --> 00:17:13.527
+<v Tim Pritlove>Nach 8 bis 10 Halbwertszeiten dürfte das dann unter der Nachweisgrenze liegen,
+
+00:17:13.527 --> 00:17:15.769
+<v Tim Pritlove>also nach 16 bis 20 Wochen.
+
+00:17:16.274 --> 00:17:20.408
+<v Tim Pritlove>Gentechnisch veränderte Pflanzen dürfen in der EU übrigens nicht verbreitet werden.
+
+00:17:20.889 --> 00:17:23.699
+<v Tim Pritlove>Das ist aus naturwissenschaftlicher Sicht kompletter Schwachsinn.
+
+00:17:24.001 --> 00:17:26.967
+<v Tim Pritlove>Das zu erklären würde jetzt aber wirklich den Rahmen sprengen.
+
+00:17:26.967 --> 00:17:30.728
+<v Tim Pritlove>Deswegen verlinke ich hier mal zu den Stellungnahmen der Deutschen Forschungsgesellschaft
+
+00:17:31.151 --> 00:17:35.430
+<v Tim Pritlove>und einem Artikel der Max-Planck-Gesellschaft, die das Thema wunderbar abhandeln.
+
+00:17:37.241 --> 00:17:38.216
+<v Linus Neumann>Der ist doch bezahlt.
+
+00:17:42.917 --> 00:17:46.523
+<v Tim Pritlove>Propaganda, Slopaganda. Kommt doch alles hier aus, Claude.
+
+00:17:47.655 --> 00:17:51.376
+<v Tim Pritlove>Ja, nee, vielen Dank, Karl, für den Einblick.
+
+00:17:51.939 --> 00:17:55.257
+<v Tim Pritlove>Du hast natürlich recht, wir haben ja irgendwie relativ wenig Kenntnisse im
+
+00:17:55.257 --> 00:18:01.053
+<v Tim Pritlove>biologischen Bereich und das fand ich mal einen ganz interessanten Einblick.
+
+00:18:03.207 --> 00:18:08.266
+<v Tim Pritlove>Zweiter Einblick, den wir bekommen, ist zum Thema Datenschutz und ich muss warnen,
+
+00:18:08.266 --> 00:18:09.696
+<v Tim Pritlove>jetzt gibt es Fußballanalogien.
+
+00:18:10.296 --> 00:18:15.066
+<v Tim Pritlove>Das sind natürlich die stärksten Argumente in deutschen Diskussionsforen.
+
+00:18:15.850 --> 00:18:20.806
+<v Tim Pritlove>Philipp schreibt, zu den geplanten DSGVO-Änderungen und generell zur DSGVO.
+
+00:18:20.806 --> 00:18:25.823
+<v Tim Pritlove>Die Analyse, dass der real existierende Datenschutz leider kaputt ist, teile ich zu 100%.
+
+00:18:26.698 --> 00:18:27.702
+<v Tim Pritlove>Aber was daran?
+
+00:18:28.898 --> 00:18:33.026
+<v Tim Pritlove>Ich möchte zur Situation des Datenschutzes eine Fußballanalogie verwenden.
+
+00:18:33.235 --> 00:18:37.766
+<v Tim Pritlove>Der Datenschutz als Grundrecht ist wie ein Mittelstürmer, der seit Jahren das
+
+00:18:37.766 --> 00:18:41.774
+<v Tim Pritlove>Tor nicht trifft, aber dievenhaft vorne rumsteht und meckert,
+
+00:18:42.076 --> 00:18:44.316
+<v Tim Pritlove>während das Spiel komplett an ihm vorbeiläuft.
+
+00:18:44.618 --> 00:18:48.296
+<v Tim Pritlove>Datenschutz sollte aber lieber ein defensiver Mittelfeldspieler oder gar ein
+
+00:18:48.296 --> 00:18:52.606
+<v Tim Pritlove>Abwehrspieler sein, der klug die Bälle verteilt und andere Spieler in Szene
+
+00:18:52.606 --> 00:18:56.472
+<v Tim Pritlove>setzt oder abschirmt, wie zum Beispiel mit Freiheit von Profiling.
+
+00:18:56.925 --> 00:19:01.066
+<v Tim Pritlove>Das Recht auf körperliche und psychische Unversehrtheit, Wahlrecht und Schutz
+
+00:19:01.066 --> 00:19:04.222
+<v Tim Pritlove>von Minderjährigen und Fernmeldegeheimnis und so weiter.
+
+00:19:04.407 --> 00:19:10.241
+<v Tim Pritlove>Der Gesetzgeber muss dann die Abwägung treffen mit dem Berufs- und Eigentumsrecht von Google und Co.
+
+00:19:10.601 --> 00:19:15.256
+<v Tim Pritlove>Also Gesetze machen, die festlegen, welche Datenverarbeitung wir als Gesellschaft
+
+00:19:15.256 --> 00:19:17.782
+<v Tim Pritlove>für vertretbar halten und welche nicht.
+
+00:19:18.519 --> 00:19:23.825
+<v Tim Pritlove>Was ein vernünftiger Ausgleich bzw. das Optimum für die Gesellschaft ist.
+
+00:19:24.462 --> 00:19:29.336
+<v Tim Pritlove>Stattdessen können Google und Co. Daten auf die schlechte Fiktion der sogenannten
+
+00:19:29.336 --> 00:19:34.686
+<v Tim Pritlove>informierten Einwilligung bauen und haben mit ihrem Nudging die Datenschutz-Diva
+
+00:19:34.686 --> 00:19:35.788
+<v Tim Pritlove>schon lange ausgespielt.
+
+00:19:36.049 --> 00:19:40.687
+<v Tim Pritlove>Hinzu kommt, dass Aufsichtsbehörden und Google und Co. in einer anderen Liga spielen.
+
+00:19:40.983 --> 00:19:46.316
+<v Tim Pritlove>Das Problem ist, dass wir es uns angesichts multipler Bedrohungen aller Grundrechte
+
+00:19:46.676 --> 00:19:50.946
+<v Tim Pritlove>bis auf die von Big Tech heute nicht mehr leisten können, mit einem Spieler
+
+00:19:50.946 --> 00:19:55.240
+<v Tim Pritlove>weniger zu spielen, soviel die beklagenswerte Situation.
+
+00:19:58.218 --> 00:20:01.452
+<v Tim Pritlove>Wann immer aber der Datenschutz auch mal versucht, mehr im Spiel mitzumischen,
+
+00:20:01.701 --> 00:20:05.486
+<v Tim Pritlove>können wir das nur begrüßen. Also zum Beispiel der relative Personenbezug.
+
+00:20:06.177 --> 00:20:11.414
+<v Tim Pritlove>Das war schon immer die Position des EuGH. Angefangen mit den dynamischen IP-Adressen
+
+00:20:11.414 --> 00:20:13.886
+<v Tim Pritlove>als personenbezogene Sachen in Sachen Breyer.
+
+00:20:14.350 --> 00:20:19.110
+<v Tim Pritlove>Jetzt wird es Gesetz und es gibt dazu Guidelines vom Europäischen Datenschutzausschuss.
+
+00:20:19.581 --> 00:20:22.554
+<v Tim Pritlove>Das wird leidlich funktionieren und nicht weniger Grundrechtsschutz bedeuten.
+
+00:20:22.554 --> 00:20:26.620
+<v Tim Pritlove>Wenn eine Datenverarbeitungsstelle keine Möglichkeit hat, Daten zu identifizieren,
+
+00:20:27.009 --> 00:20:33.164
+<v Tim Pritlove>dann soll sie diese bitteschön anonym ohne Restriktionen verarbeiten dürfen.
+
+00:20:33.164 --> 00:20:37.464
+<v Tim Pritlove>Wir brauchen Datennutzung für alle möglichen Zwecke und da soll dann nicht immer
+
+00:20:37.464 --> 00:20:40.180
+<v Tim Pritlove>der Datenschutz sinnlos reingrätschen.
+
+00:20:41.301 --> 00:20:44.989
+<v Tim Pritlove>Nächster Fall von Bärendienst für den Datenschutz Betroffenenrechte.
+
+00:20:44.989 --> 00:20:51.146
+<v Tim Pritlove>Das Auskunftsrecht mag in den von Linus geschilderten Fällen auch mal sinnvoll sein.
+
+00:20:51.488 --> 00:20:56.266
+<v Tim Pritlove>Die traurige beziehungsweise sinnwidrige Praxis ist, dass das Auskunftsrecht
+
+00:20:56.400 --> 00:21:01.139
+<v Tim Pritlove>beziehungsweise der Verzicht auf selbiges fast ausnahmslos als Verhandlungsmasse
+
+00:21:01.139 --> 00:21:03.638
+<v Tim Pritlove>in Arbeitsrechtsstreitigkeiten wirksam wird.
+
+00:21:04.213 --> 00:21:09.009
+<v Tim Pritlove>Das ist für Arbeitnehmerinnen gut, aber es ist nicht im Sinne der Erfinder und
+
+00:21:09.009 --> 00:21:13.309
+<v Tim Pritlove>alle schütteln nur den Kopf. 12.000 E-Mails als Datenkopie herausgeben?
+
+00:21:13.635 --> 00:21:15.669
+<v Tim Pritlove>Ja, aber da musst du bitte vorher
+
+00:21:15.669 --> 00:21:19.085
+<v Tim Pritlove>noch alle anderen Personendaten und Geschäftsgeheimnisse darin schwärzen.
+
+00:21:19.486 --> 00:21:21.644
+<v Tim Pritlove>Kannst du keinem erklären, ist aber die Rechtslage.
+
+00:21:22.074 --> 00:21:25.159
+<v Tim Pritlove>Das ist die Diva, die kein Stellungsspiel macht, nicht nach hinten arbeitet,
+
+00:21:25.159 --> 00:21:28.117
+<v Tim Pritlove>aber dann die perfekte Flanke will und die ganze Mannschaft nervt.
+
+00:21:29.609 --> 00:21:33.139
+<v Tim Pritlove>Man müsste Datenschutz echt mal auswechseln. Dann könnte man gleich noch eine
+
+00:21:33.139 --> 00:21:37.515
+<v Tim Pritlove>Definition der personenbezogenen Daten finden, die ihren Namen verdient.
+
+00:21:37.852 --> 00:21:41.729
+<v Tim Pritlove>Jede Informationen, die sich auf eine natürliche Person bezieht. Na vielen Dank.
+
+00:21:42.089 --> 00:21:46.391
+<v Tim Pritlove>Jegliche Systemzustände sind wahrscheinlich auf Nutzeraktionen zurückzuführen
+
+00:21:46.681 --> 00:21:49.688
+<v Tim Pritlove>und daher nach dieser Definition personenbezogene Daten.
+
+00:21:50.332 --> 00:21:53.409
+<v Tim Pritlove>Ein Wald, dessen Bäume krank sind, steht auf einem Grundstück,
+
+00:21:53.409 --> 00:21:56.979
+<v Tim Pritlove>das irgendjemand gehört, weshalb sich die Krankheit der Bäume auf diese Person
+
+00:21:56.979 --> 00:22:01.459
+<v Tim Pritlove>bezieht und also nach der DSGVO geschützt ist und damit nicht ohne weiteres
+
+00:22:01.459 --> 00:22:04.874
+<v Tim Pritlove>zum Beispiel für Zwecke des Umweltschutzes verarbeitet werden kann. No shit.
+
+00:22:05.571 --> 00:22:10.215
+<v Tim Pritlove>Vielleicht könnt ihr als Digital-Coaches der Nation mal mit überlegen,
+
+00:22:10.522 --> 00:22:14.449
+<v Tim Pritlove>wen wir denn einwechseln, wenn Datenschutz erstmal auf der Bank sitzt.
+
+00:22:14.449 --> 00:22:18.661
+<v Tim Pritlove>Gefühlt steht ihr zu Gedanken und bedingungslos hinter Diva Datenschutz.
+
+00:22:21.516 --> 00:22:24.830
+<v Tim Pritlove>Alright, das war jetzt ein Paket.
+
+00:22:25.759 --> 00:22:27.752
+<v Linus Neumann>Jetzt bin ich hier auf einmal Bundestrainer.
+
+00:22:27.752 --> 00:22:31.999
+<v Tim Pritlove>Wir sind Digitalcoaches der Nation. Das ist mir neu.
+
+00:22:34.675 --> 00:22:37.312
+<v Tim Pritlove>Also Gedanken und bedingungslos hinter der Diva Datenschutz,
+
+00:22:37.312 --> 00:22:39.102
+<v Tim Pritlove>das weiß ich nicht, ob ich dahinter stehe, ganz ehrlich.
+
+00:22:39.742 --> 00:22:41.762
+<v Linus Neumann>Das würde ich so nicht durchgehen lassen.
+
+00:22:41.762 --> 00:22:45.090
+<v Tim Pritlove>Also da habe ich sehr viel Verständnis für diesen Kommentar,
+
+00:22:45.380 --> 00:22:48.364
+<v Tim Pritlove>wenngleich nicht so viel Kenntnisse darum.
+
+00:22:48.729 --> 00:22:53.675
+<v Tim Pritlove>Von daher kann ich das jetzt, was das Legal Lease betrifft, kaum bewerten.
+
+00:22:54.163 --> 00:23:00.026
+<v Tim Pritlove>Aber ich denke auch, dass generell diese ganze Datenschutzdiskussion sehr,
+
+00:23:00.982 --> 00:23:04.327
+<v Tim Pritlove>verfahren ist und viele Leute einfach am Ende gar nicht mehr wissen,
+
+00:23:04.676 --> 00:23:11.122
+<v Tim Pritlove>was sie eigentlich schützen wollen und durch eine komplexe Rechtslage ist es
+
+00:23:11.122 --> 00:23:15.042
+<v Tim Pritlove>in zunehmendem Maße schwierig, sich überhaupt noch in irgendeiner Form zu bewegen.
+
+00:23:15.042 --> 00:23:21.137
+<v Tim Pritlove>Da mag dieses Beispiel des Arbeitsrechtes passen.
+
+00:23:21.869 --> 00:23:22.159
+<v Linus Neumann>Ja, genau.
+
+00:23:27.756 --> 00:23:30.904
+<v Linus Neumann>Man sieht auch, ich finde, der Vergleich ist sehr schön,
+
+00:23:34.025 --> 00:23:41.464
+<v Linus Neumann>diese Diva kriegt halt nichts geschissen. Wenn, dann ist sie irgendein bürokratischer
+
+00:23:41.464 --> 00:23:45.564
+<v Linus Neumann>Irrsinn, aber das, was man da irgendwann mal mit vorhatte, passiert irgendwie nicht.
+
+00:23:45.564 --> 00:23:51.237
+<v Linus Neumann>Tore schießen kommt sicherlich nur noch sehr selten.
+
+00:23:53.524 --> 00:23:57.559
+<v Linus Neumann>Aber ich finde es auch gemein, jetzt erstmal lange zu erklären und dann, jetzt macht ihr mal.
+
+00:23:58.784 --> 00:24:01.844
+<v Linus Neumann>Vielleicht könnt ihr, vielleicht hätte ich ja eine Idee. Das ganze Spiel ist
+
+00:24:01.844 --> 00:24:03.854
+<v Linus Neumann>falsch, du musst anders aufgestellt, anderer Spieler und so.
+
+00:24:03.854 --> 00:24:05.074
+<v Linus Neumann>Ja, macht mal. Ihr seid ja Coach.
+
+00:24:05.074 --> 00:24:09.914
+<v Tim Pritlove>Ja, also vielleicht können wir noch ein paar Kommentare mit konkreten Verbesserungsvorschlägen,
+
+00:24:09.914 --> 00:24:11.644
+<v Tim Pritlove>aber das ist auf jeden Fall gut.
+
+00:24:12.224 --> 00:24:16.714
+<v Tim Pritlove>Aber ich streite auf jeden Fall ab, hier Gedanken und bedingungslos hinter der
+
+00:24:16.714 --> 00:24:18.324
+<v Tim Pritlove>Diva Datenschutz zu stehen.
+
+00:24:18.784 --> 00:24:21.201
+<v Linus Neumann>Ja, nee, da bin ich, also das glaube ich auch nicht.
+
+00:24:23.111 --> 00:24:28.074
+<v Tim Pritlove>So, und damit kommen wir zu unserem ersten Thema und wie sollte es anders sein?
+
+00:24:28.074 --> 00:24:28.963
+<v Tim Pritlove>Schlechte Nachrichten.
+
+00:24:30.373 --> 00:24:34.245
+<v Linus Neumann>Schlechte Nachrichten aus Sachsen-Anhalt. Ja?
+
+00:24:38.905 --> 00:24:45.041
+<v Linus Neumann>Und schlechte Nachrichten über eine CDU und einen Bundeskanzler, dem...
+
+00:24:46.562 --> 00:24:48.292
+<v Linus Neumann>Boah, der weiß er auch nicht, ey.
+
+00:24:50.214 --> 00:24:53.375
+<v Tim Pritlove>Also der Sigmund ist zum Ministerpräsidenten gewählt worden.
+
+00:24:53.375 --> 00:24:56.797
+<v Tim Pritlove>Ihr werdet sicherlich schon irgendwie gehört haben, die Nachricht.
+
+00:24:58.886 --> 00:25:03.245
+<v Tim Pritlove>Ich weiß nicht, was man vorher hätte unbedingt erwarten können,
+
+00:25:03.555 --> 00:25:08.485
+<v Tim Pritlove>aber dass es da so einen einfachen Durchmarsch mit CDU-Unterstützung gibt,
+
+00:25:08.485 --> 00:25:10.020
+<v Tim Pritlove>ist dann doch schon sehr beschämend.
+
+00:25:11.123 --> 00:25:16.055
+<v Linus Neumann>Ja, und ich denke also bei dem, was da passiert ist, da kann man wirklich,
+
+00:25:16.055 --> 00:25:19.545
+<v Linus Neumann>also Fußball-Analogie, du stehst da, du guckst dir dieses Spiel an und denkst
+
+00:25:19.545 --> 00:25:25.610
+<v Linus Neumann>dir so, boah Leute, da ist doch, warum steht da keiner? Warum?
+
+00:25:26.551 --> 00:25:31.793
+<v Linus Neumann>Was machen die fünf Vollidioten auf der falschen Seite nach der Halbzeit? Das ist irgendwie so.
+
+00:25:34.605 --> 00:25:40.071
+<v Linus Neumann>Sehr, sehr schwierig, aber das wurde von vielen klugen Menschen.
+
+00:25:42.387 --> 00:25:48.195
+<v Linus Neumann>Viel besser analysiert und auch diskutiert und interpretiert und gescholten,
+
+00:25:48.195 --> 00:25:49.498
+<v Linus Neumann>was da alles passiert ist.
+
+00:25:50.293 --> 00:25:58.252
+<v Linus Neumann>Eine in ganzer Linie enttäuschende Performance dieses Bundeslandes ohnehin,
+
+00:25:59.945 --> 00:26:04.635
+<v Linus Neumann>eine Politik gewählt zu haben, die wirklich aber so gegen sämtliche Interessen
+
+00:26:04.635 --> 00:26:10.495
+<v Linus Neumann>dieses Standorts geht, also mit den Bedarf an Arbeitskräften,
+
+00:26:10.495 --> 00:26:14.168
+<v Linus Neumann>mit der Demografie in Sachsen-Anhalt.
+
+00:26:16.217 --> 00:26:19.715
+<v Linus Neumann>Also das ist, die schneiden sich da so richtig schön nochmal ins eigene Fleisch,
+
+00:26:19.715 --> 00:26:25.133
+<v Linus Neumann>wenn sie nur die Hälfte von dem Quatsch umsetzen, den die AfD da in Aussicht gestellt hat.
+
+00:26:25.650 --> 00:26:29.905
+<v Linus Neumann>Und dann die brauchten ja vier Stimmen,
+
+00:26:30.945 --> 00:26:35.023
+<v Linus Neumann>Und BSW sind fünf Leute, da gab es immer fünf Enthaltungen. BSW hat gesagt,
+
+00:26:35.023 --> 00:26:37.522
+<v Linus Neumann>wir enthalten uns. Wahl ist geheim.
+
+00:26:38.097 --> 00:26:41.847
+<v Linus Neumann>Unwahrscheinlich, dass irgendwie SPD oder Grüne oder so übergewandert sind.
+
+00:26:42.230 --> 00:26:46.243
+<v Linus Neumann>Also bleibt irgendwie als einziger logischer Schluss waren fünf CDUler,
+
+00:26:46.243 --> 00:26:47.826
+<v Linus Neumann>die uns die Scheiße eingebrockt haben.
+
+00:26:48.227 --> 00:26:51.103
+<v Linus Neumann>Und dann hast du einen Bundeskanzler, der dann irgendwie noch,
+
+00:26:51.103 --> 00:26:55.353
+<v Linus Neumann>weiß nicht, so ungefähr erst rumtönt, was das für eine Generalverdächtigung wäre,
+
+00:26:55.893 --> 00:26:58.693
+<v Linus Neumann>wo man sagte, nee, da haben wir einfach mal ein paar Leute kurz,
+
+00:26:58.693 --> 00:27:02.333
+<v Linus Neumann>ein bisschen gesunden Menschenverstand angewendet, dass jetzt relativ wenig
+
+00:27:02.333 --> 00:27:03.813
+<v Linus Neumann>andere Optionen übrig bleiben.
+
+00:27:05.856 --> 00:27:11.903
+<v Linus Neumann>Und dann pumpt er da irgendwie noch die ZDF-Reporterin an und so.
+
+00:27:11.903 --> 00:27:15.973
+<v Linus Neumann>Also das ist so eine Fehlbesetzung dieser Mann.
+
+00:27:18.273 --> 00:27:24.183
+<v Tim Pritlove>Ja, aber man müsste das jetzt halt so hinnehmen und so, weil es ist ja demokratisch
+
+00:27:24.183 --> 00:27:28.213
+<v Tim Pritlove>gewählt, aber vorher wochenlang irgendwie auf der Regierungsbildung in Berlin
+
+00:27:28.213 --> 00:27:30.509
+<v Tim Pritlove>mit Beteiligung der Linken rumschimpfen,
+
+00:27:31.793 --> 00:27:35.333
+<v Tim Pritlove>dass man da ja maximalen Widerstand leisten soll.
+
+00:27:35.333 --> 00:27:40.453
+<v Tim Pritlove>Also das ist schon alles wirklich schlecht und ich muss sagen,
+
+00:27:40.833 --> 00:27:46.391
+<v Tim Pritlove>ich habe mich schon lange nicht mehr so geschämt für einen Bundeskanzler und das will was heißen.
+
+00:27:47.291 --> 00:27:49.543
+<v Tim Pritlove>Ich habe mich auch schon für Scholz ganz schön geschämt.
+
+00:27:49.543 --> 00:27:53.223
+<v Linus Neumann>Scholz war auch schon echt beschämt, ja und ich bin mir auch sicher,
+
+00:27:53.223 --> 00:27:58.613
+<v Linus Neumann>der Scholz hätte auch irgendeine völlig dumme völlig dummes Statement zu dieser
+
+00:27:58.613 --> 00:28:01.313
+<v Linus Neumann>Sache gegeben, wenn er sich dazu herabgelassen hätte.
+
+00:28:01.793 --> 00:28:05.472
+<v Tim Pritlove>Ist schon eine Weile her, dass wir da eine gute Position hatten an der Stelle.
+
+00:28:07.562 --> 00:28:13.367
+<v Linus Neumann>Ich habe nur eine, wie ich finde, sehr wichtige Perspektive darauf so vernommen,
+
+00:28:13.367 --> 00:28:19.947
+<v Linus Neumann>die ich sehr treffend fand und zwar von dem Robert Pausch, der ist,
+
+00:28:21.207 --> 00:28:26.227
+<v Linus Neumann>politischer Korrespondent bei der Zeit und er hat in einem neuen Podcast,
+
+00:28:26.987 --> 00:28:28.674
+<v Linus Neumann>der hat bisher eine Episode, das ist,
+
+00:28:30.267 --> 00:28:31.647
+<v Linus Neumann>der Essay heißt dieser Podcast.
+
+00:28:31.647 --> 00:28:37.507
+<v Linus Neumann>Dann hat er quasi diese Situation damals zusammengefasst und sehr viel,
+
+00:28:37.887 --> 00:28:40.609
+<v Linus Neumann>also auch im Blick nach vorn und so weiter dargestellt.
+
+00:28:41.567 --> 00:28:43.327
+<v Linus Neumann>Einen großen Fehler hat.
+
+00:28:47.447 --> 00:28:56.404
+<v Linus Neumann>Der demokratische, liberale Widerstand gegen eine faschistische Regierung gemacht.
+
+00:28:56.683 --> 00:29:06.707
+<v Linus Neumann>Und zwar, das ist immer so die erste Wahl eines gesichert rechtsextremen Ministerpräsidenten.
+
+00:29:07.267 --> 00:29:11.157
+<v Linus Neumann>Die Geschichte war immer so, das ist der Anfang vom Ende. Und ab dann ist das
+
+00:29:11.157 --> 00:29:12.488
+<v Linus Neumann>Ende auch unaufhaltsam.
+
+00:29:16.022 --> 00:29:25.037
+<v Linus Neumann>Und dass das falsch ist auf viele Weisen, weil jetzt beginnt ja der Kampf dagegen.
+
+00:29:26.012 --> 00:29:34.498
+<v Linus Neumann>Jetzt musst du ja die Kurve kriegen, die in den USA, in Brasilien,
+
+00:29:34.498 --> 00:29:40.600
+<v Linus Neumann>in Ungarn, in Serbien und wo nicht überall alles gelungen ist.
+
+00:29:40.902 --> 00:29:46.202
+<v Linus Neumann>Ja, wir sind da jetzt nur eben mal wieder ein bisschen hinterher,
+
+00:29:48.797 --> 00:29:49.168
+<v Linus Neumann>weil.
+
+00:29:53.628 --> 00:30:03.628
+<v Linus Neumann>Die Abwahl dieser Bauernfänger-Politiker eben irgendwann dann doch passiert.
+
+00:30:04.691 --> 00:30:10.866
+<v Linus Neumann>Und teilweise auch nach sehr langer Zeit, aber vor allem, weil es einen Kampf,
+
+00:30:13.206 --> 00:30:18.935
+<v Linus Neumann>der Rationalen und Liberalen dagegen gibt. Und den müssen wir jetzt führen.
+
+00:30:19.272 --> 00:30:21.745
+<v Linus Neumann>Und insofern ist das halt einerseits,
+
+00:30:23.788 --> 00:30:30.557
+<v Linus Neumann>total verständlich, wie viele Menschen erschüttert sind über dieses historische,
+
+00:30:32.248 --> 00:30:34.028
+<v Linus Neumann>beschissene Ereignis und.
+
+00:30:37.836 --> 00:30:42.915
+<v Linus Neumann>Diesen Schnitt ins eigene Fleisch, den sich das Land Sachsen-Anhalt da bietet.
+
+00:30:45.626 --> 00:30:49.986
+<v Linus Neumann>Aber das darf halt auch nur einen Tag so sein.
+
+00:30:50.456 --> 00:30:55.048
+<v Linus Neumann>Und da muss man jetzt zusehen, dass man die da schnell wieder rauskriegt.
+
+00:30:55.878 --> 00:31:01.115
+<v Linus Neumann>Und das ist dieser Kampf, der eben jetzt beginnt. Und dieses Narrativ,
+
+00:31:02.217 --> 00:31:07.144
+<v Linus Neumann>dass das jetzt der Anfang vom unaufhaltsamen Ende ist,
+
+00:31:09.835 --> 00:31:12.735
+<v Linus Neumann>das muss sich jetzt mal sehr zügig auch ändern.
+
+00:31:13.195 --> 00:31:17.495
+<v Linus Neumann>Dass man eben erkennt, okay, wir haben da jetzt halt die Leute an der Macht,
+
+00:31:17.955 --> 00:31:20.935
+<v Linus Neumann>mit einer Politik, die sie sowieso gar nicht, also alles, was sie versprochen
+
+00:31:20.935 --> 00:31:24.195
+<v Linus Neumann>haben, ein völliger Unsinn und treibt auch das Land in Untergang.
+
+00:31:24.995 --> 00:31:30.015
+<v Linus Neumann>Die Frage ist halt jetzt, wie schnell man das den Wahlberechtigten da auch verdeutlicht,
+
+00:31:31.903 --> 00:31:36.335
+<v Linus Neumann>dass sie da letztendlich ihren Untergang besiegen.
+
+00:31:39.536 --> 00:31:44.775
+<v Linus Neumann>Aber mit anderen Worten, das ist nicht das Ende einer Auseinandersetzung,
+
+00:31:44.775 --> 00:31:48.778
+<v Linus Neumann>sondern das ist halt jetzt eine neue Etappe.
+
+00:31:49.521 --> 00:31:59.668
+<v Linus Neumann>Und die müssen wir alle kämpfen mit den Mitteln und Wegen, die uns zur Verfügung stehen.
+
+00:32:00.057 --> 00:32:04.804
+<v Linus Neumann>Ja, Zölle, wir können Zölle erheben gegen Sachsen-Anhalt.
+
+00:32:05.875 --> 00:32:06.900
+<v Tim Pritlove>Das hilft bestimmt.
+
+00:32:08.915 --> 00:32:14.254
+<v Tim Pritlove>Ja, ich meine, ich meine, dass ich das mal sagen würde, aber ich mache mir Sorgen um die CDU.
+
+00:32:15.387 --> 00:32:24.420
+<v Tim Pritlove>Weil die sich jetzt so dermaßen diskreditieren und einfach so selbst massakrieren und so wenig ich,
+
+00:32:25.929 --> 00:32:31.253
+<v Tim Pritlove>also ich kann mich wirklich, also es gab wenige Momente, wo politische Positionen
+
+00:32:31.253 --> 00:32:35.966
+<v Tim Pritlove>oder Entscheidungen der CDU mit meinen irgendwie deckungsgleich waren.
+
+00:32:36.454 --> 00:32:39.293
+<v Linus Neumann>Nein, niemals. Also selten, ja.
+
+00:32:39.753 --> 00:32:42.953
+<v Tim Pritlove>Selten. Ich will nicht sagen nie, weil,
+
+00:32:44.153 --> 00:32:49.383
+<v Tim Pritlove>es ist immer ein diverses Feld und es gibt keine klaren Wahrheiten und ich habe
+
+00:32:49.383 --> 00:32:54.003
+<v Tim Pritlove>sie nie gewählt und es sieht auch nicht so aus, als ob das nochmal passieren
+
+00:32:54.003 --> 00:32:57.021
+<v Tim Pritlove>wird, weil ich sie weder als Teil,
+
+00:32:58.093 --> 00:33:04.883
+<v Tim Pritlove>des Fortschritts verstehe, noch von irgendeinem ausgleichenden Element in der
+
+00:33:04.883 --> 00:33:08.983
+<v Tim Pritlove>Gesellschaft und schon gar nicht sehe ich sie als jemand, die bereit ist,
+
+00:33:09.256 --> 00:33:12.141
+<v Tim Pritlove>die wichtigen, Fragen anzugehen.
+
+00:33:12.553 --> 00:33:15.783
+<v Tim Pritlove>Aber mir ist natürlich auch klar, dass das für viele so eine politische Heimat
+
+00:33:15.783 --> 00:33:18.243
+<v Tim Pritlove>ist, dass kriegst du aus den Leuten so ohne weiteres nicht raus.
+
+00:33:18.243 --> 00:33:20.933
+<v Tim Pritlove>Das heißt, so eine CDU wird es in gewisser Hinsicht immer irgendwie geben,
+
+00:33:20.933 --> 00:33:25.553
+<v Tim Pritlove>beziehungsweise es wird immer diese Leute geben, die so denken,
+
+00:33:25.873 --> 00:33:29.608
+<v Tim Pritlove>wie es die Botschaften der CDU dann eben auch einfach abholt.
+
+00:33:29.985 --> 00:33:34.183
+<v Tim Pritlove>Und es ist halt einfach ein Problem, wenn die CDU noch nicht mal mehr in der
+
+00:33:34.183 --> 00:33:39.573
+<v Tim Pritlove>Lage ist, diese Leute einzusammeln und sie stattdessen dann halt zu den Rattenfängern schickt.
+
+00:33:39.573 --> 00:33:43.513
+<v Tim Pritlove>Und das ist Das ist das, was mich so beunruhigt. Und dass der Merz da einfach,
+
+00:33:44.373 --> 00:33:50.163
+<v Tim Pritlove>so völlig rückgratsfrei unterwegs ist, dabei aber so tut, als wäre es nicht
+
+00:33:50.163 --> 00:33:53.573
+<v Tim Pritlove>so, das finde ich einfach beschämend.
+
+00:33:56.381 --> 00:33:59.790
+<v Tim Pritlove>Das geht einfach so nicht und da muss einfach ein, wie sagt man so schön,
+
+00:33:59.790 --> 00:34:01.795
+<v Tim Pritlove>ein Ruck muss durch die CDU gehen.
+
+00:34:03.440 --> 00:34:07.750
+<v Tim Pritlove>Das kann einfach nicht konsequenzenfrei sein. Dass der immer noch Bundeskanzler
+
+00:34:07.750 --> 00:34:10.642
+<v Tim Pritlove>ist, ist einfach eine Frechheit.
+
+00:34:12.480 --> 00:34:15.170
+<v Tim Pritlove>Da muss einfach die CDU jetzt mal einen Reinigungsprozess,
+
+00:34:17.280 --> 00:34:22.520
+<v Tim Pritlove>anstreben und durchführen und zusehen, dass sie wieder klarkommen,
+
+00:34:22.520 --> 00:34:25.940
+<v Tim Pritlove>weil sie sind ja ganz offensichtlich nicht in der Lage, mit den Bedrohungen,
+
+00:34:25.940 --> 00:34:29.833
+<v Tim Pritlove>die dieses Land ausgesetzt ist, in irgendeiner Form ordentlich umzugehen.
+
+00:34:32.900 --> 00:34:35.840
+<v Linus Neumann>Und das Ganze ermöglicht von
+
+00:34:35.840 --> 00:34:43.020
+<v Linus Neumann>einer SPD, wo du auch denkst, wie weit steckt ihr da drin mit eurem Kopf,
+
+00:34:45.605 --> 00:34:49.025
+<v Linus Neumann>dass ihr nicht versteht, was für wahnsinnige...
+
+00:34:50.132 --> 00:34:58.635
+<v Linus Neumann>Potenziale Sicherheit für die SPD bieten, mit so einem beknackten Koalitionspartner, aber nein,
+
+00:35:01.698 --> 00:35:03.138
+<v Linus Neumann>das kann ich vorstellen.
+
+00:35:06.002 --> 00:35:13.235
+<v Tim Pritlove>Die CDU hat in der Landtagswahl von Mecklenburg-Vorpommern 4,9 Prozent erreicht.
+
+00:35:13.810 --> 00:35:15.534
+<v Tim Pritlove>Man muss man noch dazu eigentlich gar nicht sagen.
+
+00:35:16.613 --> 00:35:21.188
+<v Tim Pritlove>Und die SPD ist das, also Alles, was ich über die CDU gesagt habe,
+
+00:35:21.188 --> 00:35:23.371
+<v Tim Pritlove>gilt übrigens auch genauso für die SPD.
+
+00:35:23.910 --> 00:35:27.008
+<v Tim Pritlove>Da sehe ich auch, ehrlich gesagt, mittlerweile überhaupt gar keinen nennenswerten
+
+00:35:27.008 --> 00:35:30.528
+<v Tim Pritlove>Unterschied mehr bei der SPD. Also bei der CDU weiß ich zumindest noch,
+
+00:35:30.528 --> 00:35:35.224
+<v Tim Pritlove>wozu sie da ist, wie ich nämlich schon erwähnt habe, um diesen bestimmten Bevölkerungsteil,
+
+00:35:36.298 --> 00:35:38.202
+<v Tim Pritlove>abzuholen, der nicht weggeht.
+
+00:35:38.452 --> 00:35:40.646
+<v Tim Pritlove>Aber bei der SPD sehe ich ja noch nicht mal den.
+
+00:35:41.563 --> 00:35:45.428
+<v Tim Pritlove>Also die SPD ist einfach für überhaupt gar keinen Bevölkerungsteil mehr wirklich
+
+00:35:45.428 --> 00:35:48.518
+<v Tim Pritlove>zuständig. Ich verstehe gar nicht, warum es die überhaupt noch gibt.
+
+00:35:49.238 --> 00:35:54.246
+<v Tim Pritlove>Also da ist einfach ja auch null Progressivität zu verspüren.
+
+00:35:54.612 --> 00:35:59.698
+<v Tim Pritlove>Man merkt das jetzt auch in der ganzen Debatte um die Regierungsbildung in Berlin,
+
+00:35:59.698 --> 00:36:05.484
+<v Tim Pritlove>wo die sich auch völlig versteifen und es ist einfach nicht hilfreich, was ihr da macht.
+
+00:36:06.858 --> 00:36:11.938
+<v Tim Pritlove>Das führt zu gar nichts. Und ich wünsche mir natürlich, dass die Gesellschaft
+
+00:36:11.938 --> 00:36:17.750
+<v Tim Pritlove>das auch mal verstehen würde, aber naja, das ist natürlich ein Wunsch.
+
+00:36:21.483 --> 00:36:22.644
+<v Tim Pritlove>Regt mich einfach nur auf.
+
+00:36:23.045 --> 00:36:23.468
+<v Linus Neumann>Ja,
+
+00:36:25.928 --> 00:36:31.568
+<v Linus Neumann>also so Fußball, du sitzt ja wirklich so Oh! Oh, nein.
+
+00:36:32.408 --> 00:36:39.478
+<v Tim Pritlove>Oh Mann, der Trainer in einem normalen Bundesliga-Team überlebt so ein Trainer
+
+00:36:39.478 --> 00:36:41.533
+<v Tim Pritlove>einfach nicht solche Niederlagen.
+
+00:36:41.812 --> 00:36:48.308
+<v Tim Pritlove>Das ist einfach, da bist du mit 12 zu 0 vom Aufsteiger, vom Platz gefegt und,
+
+00:36:49.148 --> 00:36:51.686
+<v Tim Pritlove>dann sucht man sich einfach ein neues Trainerteam.
+
+00:36:52.408 --> 00:36:57.479
+<v Tim Pritlove>Mindestens, wenn man nicht gleich die ganze Sportabteilung feuert.
+
+00:36:57.820 --> 00:37:01.918
+<v Linus Neumann>Ja, vor allem du trittst an, um den Gegner zu halbieren. Und dann kriegst du
+
+00:37:01.918 --> 00:37:03.448
+<v Linus Neumann>selber irgendwie sechs rote Karten.
+
+00:37:03.808 --> 00:37:07.533
+<v Tim Pritlove>Und noch in der Pressekonferenz davon reden, dass man ja eigentlich die Meisterschaft anstrebt.
+
+00:37:07.846 --> 00:37:13.505
+<v Linus Neumann>Ja, genau. Wir haben einen klaren Auftrag für die Meisterschaft.
+
+00:37:13.796 --> 00:37:15.708
+<v Tim Pritlove>Ja, Krise heißt es. Der Wähler.
+
+00:37:17.516 --> 00:37:21.828
+<v Linus Neumann>Nein, es ist zum Heulen.
+
+00:37:22.308 --> 00:37:28.528
+<v Tim Pritlove>Ich wünsche mir einfach mal, es kann doch wohl nicht sein, dass es kein Personal
+
+00:37:28.528 --> 00:37:34.909
+<v Tim Pritlove>gibt, was mal voranschreitet. Warum haben wir nur diese Volltrottel am Start?
+
+00:37:35.751 --> 00:37:40.808
+<v Tim Pritlove>Also da muss ich die CDU auch als Partei mal fragen, was habt ihr euch eigentlich
+
+00:37:40.808 --> 00:37:44.203
+<v Tim Pritlove>dabei gedacht, Merz zu eurem Anführer zu machen?
+
+00:37:45.208 --> 00:37:52.444
+<v Tim Pritlove>Ein Typ ohne Erfahrung, der jeden Kontakt zur Realität offenbar verloren hat.
+
+00:37:52.717 --> 00:37:55.768
+<v Tim Pritlove>Und was soll das? Was fällt euch ein?
+
+00:37:56.768 --> 00:37:59.979
+<v Tim Pritlove>Ihr seid doch keine Partei, wenn ihr sowas macht.
+
+00:38:01.136 --> 00:38:08.543
+<v Tim Pritlove>Sucht gute Leute und macht euch mal darüber Gedanken, was die Aufgaben der Gegenwart sind.
+
+00:38:09.623 --> 00:38:12.983
+<v Tim Pritlove>Ich will jetzt keine Klimadiskussion anfangen, das erklärt sich ja schon,
+
+00:38:14.223 --> 00:38:20.373
+<v Tim Pritlove>von selbst, aber nicht mal in dem Bereich, der ureigen euer Teil ist,
+
+00:38:20.373 --> 00:38:25.673
+<v Tim Pritlove>nämlich irgendwie das konservative Gesellschaftspotenzial zu vertreten und zu
+
+00:38:25.673 --> 00:38:27.252
+<v Tim Pritlove>bündeln und mitzunehmen.
+
+00:38:27.495 --> 00:38:32.133
+<v Tim Pritlove>Nicht mal das gelingt euch mehr. Und das ist ja nun wirklich einfach die Kernaufgabe.
+
+00:38:32.732 --> 00:38:38.943
+<v Tim Pritlove>Und meiner Meinung nach auch die einzige, die ihr irgendwie halbwegs glaubhaft vertreten habt bisher.
+
+00:38:39.767 --> 00:38:45.462
+<v Tim Pritlove>Ich verstehe es einfach nicht. Reißt euch am Riemen. Es geht so nicht weiter mit euch.
+
+00:38:46.942 --> 00:38:49.959
+<v Linus Neumann>Und der Donald Trump,
+
+00:38:52.566 --> 00:38:58.653
+<v Linus Neumann>der hat aktuell, also dem geht es ja wirklich, würde man ja sagen,
+
+00:38:58.653 --> 00:39:03.247
+<v Linus Neumann>das geht jetzt runter mit dem.
+
+00:39:04.083 --> 00:39:06.543
+<v Tim Pritlove>Okay, wie schlägst du jetzt die Brücke zu Trump?
+
+00:39:09.824 --> 00:39:17.469
+<v Linus Neumann>Der hat nur noch 30% Zustimmung gehabt im Oktober 2026.
+
+00:39:18.283 --> 00:39:23.820
+<v Linus Neumann>Also 70% der US-Amerikaner sind mit Donald Trump unzufrieden.
+
+00:39:26.298 --> 00:39:32.700
+<v Linus Neumann>Im Vorsat-Trendbarometer November waren 88% der Deutschen unzufrieden mit März,
+
+00:39:33.589 --> 00:39:40.283
+<v Linus Neumann>und nur 11% zufrieden. Der hat schlechtere Zustimmungs- und Beliebtheitswerte. Als Trump?
+
+00:39:40.283 --> 00:39:40.683
+<v Tim Pritlove>Als Trump.
+
+00:39:43.143 --> 00:39:45.123
+<v Linus Neumann>Und zwar hat er die auch nochmal halbiert.
+
+00:39:45.123 --> 00:39:45.878
+<v Tim Pritlove>Oh Gott.
+
+00:39:47.063 --> 00:39:53.104
+<v Linus Neumann>Ja, also Trump hat 30% Zustimmung, März 11, 11, 11.
+
+00:39:54.834 --> 00:40:00.923
+<v Linus Neumann>Habe ich übrigens tatsächlich bei der Fun Facts Jahresendgala gelernt,
+
+00:40:00.923 --> 00:40:03.403
+<v Linus Neumann>die im Tempodrom stattgefunden hat.
+
+00:40:04.023 --> 00:40:05.933
+<v Linus Neumann>Auch irgendwie diese Woche war es wahrscheinlich. Lange Woche.
+
+00:40:07.727 --> 00:40:12.453
+<v Linus Neumann>Also du musst dir mal vorstellen. Und während, schau mal an,
+
+00:40:12.453 --> 00:40:18.103
+<v Linus Neumann>was in den USA gerade passiert mit jetzt gibt es Schwung.
+
+00:40:18.523 --> 00:40:21.793
+<v Linus Neumann>Leute, die haben eine Vision. Die haben eine Vision. Und die Vision ist nicht,
+
+00:40:21.793 --> 00:40:24.603
+<v Linus Neumann>ihr seid alles faule Schweine und wir werden den deutschen Verbrenner,
+
+00:40:25.063 --> 00:40:31.005
+<v Linus Neumann>Verbrenner ist hier der Wahnsinn hier Wurst, Wurst, Wurst, Wurst also ich meine.
+
+00:40:35.123 --> 00:40:40.809
+<v Linus Neumann>Wie wie weit abgeschottet von dieser Realität musst du,
+
+00:40:42.736 --> 00:40:48.325
+<v Linus Neumann>sein dass du dass du Friedrich Merz sein kannst ohne irgendwie so,
+
+00:40:48.738 --> 00:40:54.823
+<v Linus Neumann>dass irgendwann abends so, du sitzt so boah, ey Wer weiß,
+
+00:40:55.603 --> 00:41:00.273
+<v Linus Neumann>vielleicht mache ich das Vielleicht muss ich, also Vielleicht mache ich gar
+
+00:41:00.273 --> 00:41:04.167
+<v Linus Neumann>nicht Alles so richtig, vielleicht bin ich gar nicht der geilste Vielleicht, ähm,
+
+00:41:07.029 --> 00:41:08.579
+<v Linus Neumann>Vielleicht müsste ich mal mit jemandem reden,
+
+00:41:11.153 --> 00:41:11.685
+<v Linus Neumann>der mir hilft.
+
+00:41:17.333 --> 00:41:18.313
+<v Linus Neumann>Vielleicht sollte ich mal jemanden...
+
+00:41:18.313 --> 00:41:19.115
+<v Tim Pritlove>Such dir Hilfe.
+
+00:41:19.603 --> 00:41:23.184
+<v Linus Neumann>Es ist lange her, dass sich jemand getraut hat, mir zu widersprechen.
+
+00:41:23.875 --> 00:41:27.857
+<v Linus Neumann>Oder ist lange her, dass mir jemand widersprochen hat und ich nicht einfach nur beleidigt war.
+
+00:41:29.913 --> 00:41:33.973
+<v Linus Neumann>Vielleicht muss ich da mal mit jemandem reden. Aber dann auch, wie hast du...
+
+00:41:34.713 --> 00:41:38.273
+<v Linus Neumann>Also die CDU ist ja eine Organisation. Und in dieser Organisation,
+
+00:41:38.273 --> 00:41:41.183
+<v Linus Neumann>da sitzt, die haben ja alle ein Messer in der Tasche, weil die wissen,
+
+00:41:41.183 --> 00:41:43.993
+<v Linus Neumann>da oben wird die Luft dünn und die wollen da ja hin, aus welchem Grund auch immer.
+
+00:41:45.370 --> 00:41:48.733
+<v Linus Neumann>Das heißt, die warten ja auch alle da drauf, in so einer Partei warten alle da drauf,
+
+00:41:51.013 --> 00:41:55.383
+<v Linus Neumann>wie sagt man, Freund, Feind, Parteifreund oder sowas, das Schlimmste,
+
+00:41:55.383 --> 00:41:56.387
+<v Linus Neumann>was er haben kann, ist ein Parteifreund.
+
+00:41:57.908 --> 00:42:02.965
+<v Linus Neumann>Und du wartest halt darauf, dass sie irgendwie, wann zücken die die Messer?
+
+00:42:03.782 --> 00:42:08.172
+<v Linus Neumann>Oder wie hast du die, was hat der, hat der, hat der die alle unter Kontrolle?
+
+00:42:08.410 --> 00:42:12.868
+<v Linus Neumann>Oder sind die alle so dermaßen, ich weiß es nicht.
+
+00:42:13.524 --> 00:42:16.989
+<v Linus Neumann>Mir ist das unvorstellbar, dass man, also die,
+
+00:42:19.322 --> 00:42:24.879
+<v Linus Neumann>auch die Mechaniken und Prinzipien, die man der Strukturpartei unterstellt,
+
+00:42:25.510 --> 00:42:30.102
+<v Linus Neumann>würden ja irgendwann so bei 11% Zustimmung würdest du denken so, hm,
+
+00:42:32.454 --> 00:42:35.119
+<v Linus Neumann>11% reicht aber nicht für die nächste Wahl.
+
+00:42:35.924 --> 00:42:38.032
+<v Tim Pritlove>Nee, auch nicht 4,9%.
+
+00:42:40.587 --> 00:42:45.468
+<v Tim Pritlove>Also ich meine, allein schon mit diesem Ergebnis hätte er einfach zurücktreten müssen.
+
+00:42:45.468 --> 00:42:49.118
+<v Linus Neumann>Nein, das hat er als Auftrag. Er drückt sich der Verantwortung nicht.
+
+00:42:51.338 --> 00:42:52.688
+<v Tim Pritlove>Das ist schön formuliert.
+
+00:42:52.688 --> 00:42:53.507
+<v Linus Neumann>Ja.
+
+00:42:55.378 --> 00:43:01.912
+<v Tim Pritlove>Also es ist ein Trauerspiel und wir prangern das an. Also als digitale Coaches dieses Landes.
+
+00:43:02.231 --> 00:43:03.028
+<v Linus Neumann>Ja, sagen wir so.
+
+00:43:03.028 --> 00:43:04.318
+<v Tim Pritlove>Sagen wir einfach auswechseln.
+
+00:43:04.958 --> 00:43:10.289
+<v Linus Neumann>Auswechseln, ja. Wir könnten, wir würden, also dem muss jetzt mal jemand,
+
+00:43:10.486 --> 00:43:14.817
+<v Linus Neumann>also wenn der nicht freiwillig vom Platz kommt, dann muss denn jetzt halt,
+
+00:43:15.026 --> 00:43:17.243
+<v Linus Neumann>dann muss denn jetzt ein eigener Spieler Blut grätschen.
+
+00:43:18.858 --> 00:43:24.459
+<v Linus Neumann>Also der muss vom Platz, es geht nicht anders, wir müssen den da jetzt runterholen.
+
+00:43:29.812 --> 00:43:33.591
+<v Linus Neumann>So Tim, KI hat Verschlüsselung kaputt gemacht, habe ich jetzt gelesen im Internet.
+
+00:43:33.591 --> 00:43:35.041
+<v Linus Neumann>Geht alles bergab jetzt.
+
+00:43:36.481 --> 00:43:44.171
+<v Tim Pritlove>Die Welt war in Unruhe. Ich muss sagen, die letzten Monate waren ja was AI und
+
+00:43:44.171 --> 00:43:46.721
+<v Tim Pritlove>die Mathematik betrifft wirklich erstaunlich.
+
+00:43:48.392 --> 00:43:55.211
+<v Tim Pritlove>Ich verstehe Disclaimer, davon relativ wenig, aber die Mathematik...
+
+00:43:55.211 --> 00:43:57.001
+<v Linus Neumann>Aber du redest jetzt einfach erstmal ein bisschen mit.
+
+00:43:57.001 --> 00:44:03.398
+<v Tim Pritlove>Das machen wir ja generell so. Keine Ahnung, aber das hält uns Männer ja nicht davon ab.
+
+00:44:04.781 --> 00:44:06.251
+<v Linus Neumann>Ich erkläre euch das jetzt mal.
+
+00:44:06.251 --> 00:44:11.121
+<v Tim Pritlove>Ich erkläre euch das jetzt mal. So ist es einfach. Naja, aber es gibt ja zum
+
+00:44:11.121 --> 00:44:17.191
+<v Tim Pritlove>Beispiel diese Liste der Millenniums-Probleme der Mathematik,
+
+00:44:17.191 --> 00:44:20.111
+<v Tim Pritlove>so der großen Aufgaben, die ganz schwierig zu lösen sind.
+
+00:44:20.111 --> 00:44:24.807
+<v Tim Pritlove>Also Beweise, dass bestimmte Theorema dann halt wahr oder unwahr sind,
+
+00:44:26.160 --> 00:44:31.571
+<v Tim Pritlove>die dann, wenn sie mal von jemandem gelöst werden, was selten genug der Fall
+
+00:44:31.571 --> 00:44:33.950
+<v Tim Pritlove>war in den letzten Jahren,
+
+00:44:34.774 --> 00:44:38.771
+<v Tim Pritlove>dann kriegt man dann halt so eine Fields-Medaille vielleicht dafür,
+
+00:44:38.771 --> 00:44:43.899
+<v Tim Pritlove>weil das einfach ein herausragender Beitrag ist für die Mathematik und so weiter.
+
+00:44:44.531 --> 00:44:48.821
+<v Tim Pritlove>Jetzt gibt es den, oh Gott, jetzt habe ich seinen Namen nicht parat,
+
+00:44:48.821 --> 00:44:52.571
+<v Tim Pritlove>weil der kompliziert ist. Claude.
+
+00:44:53.381 --> 00:44:57.161
+<v Tim Pritlove>Nein, das meine ich natürlich nicht.
+
+00:44:57.501 --> 00:44:59.131
+<v Linus Neumann>Riemann, die Riemannsche Vermutung?
+
+00:44:59.131 --> 00:45:02.101
+<v Tim Pritlove>Die Riemannsche Vermutung, das ist natürlich jetzt genau,
+
+00:45:03.261 --> 00:45:10.101
+<v Tim Pritlove>eines dieser Millenniumsprobleme, die jetzt offenbar gelöst worden sind,
+
+00:45:10.101 --> 00:45:14.903
+<v Tim Pritlove>also die bewiesen werden konnte. wie es aussieht.
+
+00:45:16.435 --> 00:45:25.450
+<v Tim Pritlove>Und das Ganze ist die Initiative Arbeit von, wie heißt der, Levent Alpöge.
+
+00:45:25.450 --> 00:45:27.700
+<v Tim Pritlove>Ich weiß nicht ganz genau, wie man das richtig ausspricht. Das ist glaube ich
+
+00:45:27.700 --> 00:45:30.878
+<v Tim Pritlove>ein türkischer Name, genau. Genau.
+
+00:45:32.318 --> 00:45:38.920
+<v Tim Pritlove>Der arbeitet auch bei Anthropic, aber das ist jetzt nicht eine Arbeit von Anthropic.
+
+00:45:38.920 --> 00:45:44.640
+<v Tim Pritlove>Es ist auch nicht so, dass das von Claude eigenständig, also hier wurde nicht
+
+00:45:44.640 --> 00:45:52.245
+<v Tim Pritlove>die KI selbst verwendet, um den vollständigen Beweis zu erbringen, aber eben mit Hilfe von.
+
+00:45:53.760 --> 00:45:57.876
+<v Tim Pritlove>Und also der Event Alpöge ist halt ein sehr...
+
+00:45:59.385 --> 00:46:05.593
+<v Tim Pritlove>Gut ausgebildeter Mathematiker, der irgendwie auch eine renommierte Liste an
+
+00:46:05.953 --> 00:46:08.644
+<v Tim Pritlove>Doktorvätern und Lehrern gehabt hat und so.
+
+00:46:09.312 --> 00:46:15.373
+<v Tim Pritlove>Und ja, der hat also jetzt einen Beweis veröffentlicht in Form ursprünglich
+
+00:46:15.373 --> 00:46:19.500
+<v Tim Pritlove>irgendwie von Tausenden von Seiten.
+
+00:46:19.958 --> 00:46:25.096
+<v Tim Pritlove>Und das ist also ein wirklicher Durchbruch.
+
+00:46:25.874 --> 00:46:31.043
+<v Tim Pritlove>Und jetzt fallen die Klötzchen reihenweise um, hat man so den Eindruck.
+
+00:46:31.043 --> 00:46:35.641
+<v Tim Pritlove>Ein paar Wochen später kam dann eben die Nachricht, dass dann eben von Anthropic,
+
+00:46:36.594 --> 00:46:41.153
+<v Tim Pritlove>auch im Bereich der Kryptografie hier ein Fortschritt erzielt wurde.
+
+00:46:41.153 --> 00:46:45.343
+<v Tim Pritlove>Und alle waren schon in großer Angst, ob denn jetzt sozusagen die Kryptografie
+
+00:46:45.343 --> 00:46:47.603
+<v Tim Pritlove>des Internets komplett gebrochen ist.
+
+00:46:47.603 --> 00:46:51.903
+<v Tim Pritlove>Weil schon bei dieser Riemannschen Vermutung ging es ja um Primzahlen und Primzahlen
+
+00:46:51.903 --> 00:46:55.233
+<v Tim Pritlove>sind ein bisschen so die Basis auch vieler Verschlüsselungsverfahren.
+
+00:46:55.233 --> 00:46:57.271
+<v Tim Pritlove>Deswegen waren dann alle in Aufruhr.
+
+00:46:57.410 --> 00:47:01.805
+<v Tim Pritlove>War dann aber nicht ganz so schlimm, weil es ging im Prinzip nur um die Absicherung,
+
+00:47:02.454 --> 00:47:08.040
+<v Tim Pritlove>der Kryptografie im theoretischen Quantenzeitalter, wenn wir ganz viele Quantencomputer haben.
+
+00:47:09.753 --> 00:47:14.793
+<v Linus Neumann>Vielleicht, also du hast jetzt die Riemannsche Vermutung und ihre Bedeutung nicht erklärt, aber...
+
+00:47:16.038 --> 00:47:17.213
+<v Tim Pritlove>Kann das auch nicht erklären.
+
+00:47:17.213 --> 00:47:22.473
+<v Linus Neumann>Kannst du auch nicht, okay gut. Ich würde vielleicht kurz auf diese ganze Kryptografie-Geschichte
+
+00:47:22.793 --> 00:47:29.176
+<v Linus Neumann>mal eingehen, ja, weil das, also da war natürlich, also das ist...
+
+00:47:30.533 --> 00:47:35.868
+<v Linus Neumann>Das ist fundamental, aber ich würde es gerne einmal einordnen.
+
+00:47:35.868 --> 00:47:41.171
+<v Linus Neumann>Das wurde ich in der vergangenen Woche öfter gefragt. Ich habe einmal einen,
+
+00:47:41.659 --> 00:47:46.678
+<v Linus Neumann>Gastbeitrag in der FAZ geschrieben und dann auch ein Interview mit Netzpolitik.org
+
+00:47:46.678 --> 00:47:49.147
+<v Linus Neumann>mit dem Markus Reuter dazu geführt.
+
+00:47:49.711 --> 00:47:54.628
+<v Linus Neumann>Und ich finde das mal ganz wichtig, das so einmal kurz ein bisschen aufzurollen.
+
+00:47:54.628 --> 00:47:57.698
+<v Linus Neumann>Also was ist eigentlich Kryptografie?
+
+00:47:58.018 --> 00:48:03.598
+<v Linus Neumann>Also Kryptografie ist der Versuch, etwas zu verschlüsseln. Man will nur mit
+
+00:48:03.598 --> 00:48:05.448
+<v Linus Neumann>dem Schlüssel entschlüsseln. Okay, gut.
+
+00:48:06.295 --> 00:48:09.807
+<v Linus Neumann>Jetzt ist aber die Frage, wann ist denn eine Verschlüsselung sicher?
+
+00:48:11.154 --> 00:48:15.189
+<v Linus Neumann>Und wann ist sie gebrochen? Was macht denn die Verschlüsselung sicher?
+
+00:48:15.966 --> 00:48:21.588
+<v Linus Neumann>Und das ist eine mathematische Eigenschaft. Nämlich, dass du wie so eine Falltürfunktion
+
+00:48:21.588 --> 00:48:23.178
+<v Linus Neumann>hast, die, wenn du den Schlüssel hast.
+
+00:48:26.752 --> 00:48:29.806
+<v Linus Neumann>Eine super einfach zu lösende mathematische Aufgabe ist.
+
+00:48:29.962 --> 00:48:34.068
+<v Linus Neumann>Nämlich verschlüssele oder entschlüssele das. Und wenn du einen Schlüssel hast,
+
+00:48:34.068 --> 00:48:36.778
+<v Linus Neumann>ist das ein Algorithmus, der läuft möglichst effizient durch.
+
+00:48:36.778 --> 00:48:38.425
+<v Linus Neumann>Das muss auch nicht kompliziert sein.
+
+00:48:40.526 --> 00:48:46.227
+<v Linus Neumann>Aber die Operation rückgängig zu machen ohne den Schlüssel, Das soll möglichst,
+
+00:48:47.719 --> 00:48:49.849
+<v Linus Neumann>unmöglich sein. Aber es ist,
+
+00:48:51.921 --> 00:48:56.205
+<v Linus Neumann>Und diese Unmöglichkeit ist ja immer an eine praktische,
+
+00:48:58.295 --> 00:49:03.229
+<v Linus Neumann>Gegebenheit gebunden. Also das Entschlüsseln ohne Schlüssel,
+
+00:49:03.595 --> 00:49:07.792
+<v Linus Neumann>es soll keine Möglichkeit geben, das zu tun.
+
+00:49:08.222 --> 00:49:14.172
+<v Linus Neumann>Und da kommt die erste eigentlich spannende theoretische Grundlage,
+
+00:49:14.445 --> 00:49:19.785
+<v Linus Neumann>du kannst nicht beweisen, dass es keine andere Möglichkeit gibt, du kannst nur sagen,
+
+00:49:21.080 --> 00:49:23.471
+<v Linus Neumann>nach dem, was wir bis heute über die Mathematik wissen,
+
+00:49:25.050 --> 00:49:30.465
+<v Linus Neumann>gibt es keinen einfacheren Weg, das rückgängig zu machen als folgenden.
+
+00:49:33.188 --> 00:49:38.801
+<v Linus Neumann>Und idealerweise ist es, du musst einfach alle Schlüssel durchprobieren.
+
+00:49:39.715 --> 00:49:41.275
+<v Linus Neumann>Das hieß halt, du hast keinen,
+
+00:49:43.277 --> 00:49:45.622
+<v Linus Neumann>wie auch immer gearteten Weg,
+
+00:49:48.199 --> 00:49:52.704
+<v Linus Neumann>diesen Verschlüsselungsalgorithmus rückgängig zu machen. Und in der Kryptografieforschung,
+
+00:49:55.055 --> 00:50:03.960
+<v Linus Neumann>kommt es dann immer wieder zu, sagen wir mal, Durchbrüchen oder Funden,
+
+00:50:04.210 --> 00:50:06.095
+<v Linus Neumann>dass man sagt, okay, dieser Algorithmus,
+
+00:50:07.735 --> 00:50:12.295
+<v Linus Neumann>das Problem, diesen Verschlüsselungsalgorithmus rückgängig zu machen und auf
+
+00:50:12.295 --> 00:50:16.795
+<v Linus Neumann>den Schlüssel zu kommen, Das Problem ist jetzt nicht mehr, was weiß ich.
+
+00:50:19.448 --> 00:50:27.875
+<v Linus Neumann>2 hoch 64 kompliziert, sondern das ist jetzt nur noch, was weiß ich, 2 hoch 58 kompliziert,
+
+00:50:28.386 --> 00:50:32.316
+<v Linus Neumann>was jetzt erstmal lächerlich klingt, aber ungefähr der Unterschied ist zwischen,
+
+00:50:34.075 --> 00:50:37.475
+<v Linus Neumann>eigentlich nicht möglich und in greifbarer Nähe.
+
+00:50:37.475 --> 00:50:44.255
+<v Linus Neumann>Ja, weil es eben um ein paar Größenordnungen kleiner, dann wird es auf einmal
+
+00:50:44.255 --> 00:50:45.639
+<v Linus Neumann>realistisch durchführbar.
+
+00:50:46.010 --> 00:50:53.645
+<v Linus Neumann>Und das heißt, es gibt eine ganze Menge Kryptografien, die dann theoretische
+
+00:50:53.645 --> 00:50:56.535
+<v Linus Neumann>Schwächen haben, die aber praktisch nicht relevant sind.
+
+00:50:56.895 --> 00:51:02.065
+<v Linus Neumann>Wo du sagst, es ist einfacher als man dachte, aber auch der neue einfache Weg
+
+00:51:02.065 --> 00:51:03.326
+<v Linus Neumann>ist immer noch so kompliziert.
+
+00:51:06.920 --> 00:51:10.525
+<v Linus Neumann>Dass es nicht Menschen möglich ist, mit den Ressourcen, die wir haben,
+
+00:51:10.861 --> 00:51:15.140
+<v Linus Neumann>das in einen praktischen Angriff zu überführen. und die,
+
+00:51:16.789 --> 00:51:23.138
+<v Linus Neumann>Die Kryptografie-Verfahren, die jetzt hier in Frage stehen und in Zweifel stehen,
+
+00:51:23.138 --> 00:51:25.537
+<v Linus Neumann>also RSA und elliptische Kurven,
+
+00:51:26.784 --> 00:51:31.718
+<v Linus Neumann>von denen ist schon recht lange bekannt, dass sie unter der Annahme,
+
+00:51:31.718 --> 00:51:37.419
+<v Linus Neumann>dass es einen Quantencomputer ausreichender Größe, also ausreichender Anzahl Kubits gibt,
+
+00:51:38.161 --> 00:51:43.025
+<v Linus Neumann>dass es dann einen Algorithmus gibt ich glaube 1999 oder was von Shore,
+
+00:51:44.610 --> 00:51:48.889
+<v Linus Neumann>postuliert, den man mit diesen Computern umsetzen kann die es noch nicht gibt,
+
+00:51:49.713 --> 00:51:55.718
+<v Linus Neumann>der dann in der Lage ist, diese Verschlüsselung zu brechen also nicht nur gibt
+
+00:51:55.718 --> 00:51:58.488
+<v Linus Neumann>es diesen Algorithmus, aber du brauchst halt auch noch die Maschine mit der
+
+00:51:58.488 --> 00:52:01.015
+<v Linus Neumann>du den tatsächlich umsetzen kannst,
+
+00:52:01.880 --> 00:52:05.938
+<v Linus Neumann>und das wissen die Kryptografin und Kryptografen eben jetzt so seit,
+
+00:52:06.518 --> 00:52:15.568
+<v Linus Neumann>wie gesagt, mindestens 25, 30 Jahren und deswegen gibt es diesen Zweig der PQ-Kryptographie,
+
+00:52:15.568 --> 00:52:20.288
+<v Linus Neumann>der Post-Quanten-Kryptographie, also wo die Kryptografen und Kryptografen.
+
+00:52:22.900 --> 00:52:27.897
+<v Linus Neumann>Neue Verschlüsselungsalgorithmen postulieren, die Eigenschaften,
+
+00:52:28.820 --> 00:52:32.013
+<v Linus Neumann>deren Eigenschaften so gestaltet sind, dass sie auch unter der Annahme,
+
+00:52:32.465 --> 00:52:36.108
+<v Linus Neumann>dass es einen Quantencomputer ausreichender Größe gibt, Man auf diesem keinen
+
+00:52:36.108 --> 00:52:40.325
+<v Linus Neumann>Algorithmus implementieren kann, der zum Knacken dieser Kryptografie geeignet ist.
+
+00:52:41.097 --> 00:52:45.509
+<v Linus Neumann>Oder der es nennenswert den Aufwand verringert und diese Kryptografie ihm knackbar macht.
+
+00:52:47.163 --> 00:52:52.388
+<v Linus Neumann>Und was du gerade sagtest, Tim, die haben sich da eh schon mit Primzahlen auseinandergesetzt,
+
+00:52:54.068 --> 00:52:59.368
+<v Linus Neumann>da wird man natürlich auch nervös, weil die Multiplikation von Primzahlen in
+
+00:52:59.368 --> 00:53:05.948
+<v Linus Neumann>der RSA-Verschlüsselung die fundamentale Bedeutung hat.
+
+00:53:07.308 --> 00:53:15.908
+<v Linus Neumann>Da werden sehr, sehr, sehr große Primzahlen miteinander multipliziert und der
+
+00:53:15.908 --> 00:53:21.575
+<v Linus Neumann>Gedanke ist, dass wenn du dieses Produkt siehst, eine sehr, sehr große Zahl,
+
+00:53:22.432 --> 00:53:29.648
+<v Linus Neumann>du nicht weißt, durch Multiplikation welcher Zahlen dieses Produkt zustande gekommen ist.
+
+00:53:30.542 --> 00:53:33.189
+<v Linus Neumann>Man muss es also in seine Faktoren zerlegen.
+
+00:53:34.130 --> 00:53:39.228
+<v Linus Neumann>Und diese Aufgabe ist im Kleinen überschaubar.
+
+00:53:39.888 --> 00:53:44.561
+<v Linus Neumann>Wenn ich jetzt irgendwie, keine Ahnung, sowas sagen würde.
+
+00:53:48.038 --> 00:53:50.424
+<v Linus Neumann>Ich nehme mal ein Beispiel, was weiß ich.
+
+00:53:54.541 --> 00:53:59.621
+<v Linus Neumann>Wenn die Zahl jetzt zum Beispiel 77 wäre und man würde sagen,
+
+00:53:59.621 --> 00:54:03.201
+<v Linus Neumann>guck mal, hier ist die 77, ist dieses Produkt und jetzt ist die Frage,
+
+00:54:03.921 --> 00:54:07.511
+<v Linus Neumann>aus welcher Multiplikation von Primzahlen bist du da drauf gekommen?
+
+00:54:07.511 --> 00:54:10.501
+<v Linus Neumann>Dann würdest du anfangen mit der 2, stellst du fest, okay, nee,
+
+00:54:10.821 --> 00:54:12.081
+<v Linus Neumann>ist nicht durch 2 teilbar.
+
+00:54:12.081 --> 00:54:15.261
+<v Linus Neumann>Dann bist du irgendwann bei der 7 und stellst fest, ah ja, wenn man die 77 durch
+
+00:54:15.261 --> 00:54:19.241
+<v Linus Neumann>7 teilt, kommt eine 11 raus und die Aufgabe ist gelöst.
+
+00:54:19.241 --> 00:54:24.551
+<v Linus Neumann>Aber du musst also diese Primfaktorzerlegung vornehmen und das Problem ist,
+
+00:54:24.551 --> 00:54:29.271
+<v Linus Neumann>dass du dann eben in dieser Menge Zahlen dann doch relativ viele Primzahlen
+
+00:54:29.271 --> 00:54:32.672
+<v Linus Neumann>zur Auswahl hast, beziehungsweise wir ja auch nicht wissen,
+
+00:54:33.194 --> 00:54:36.393
+<v Linus Neumann>wie sich die Primzahlen über den Zahlenraum verteilen.
+
+00:54:37.542 --> 00:54:42.471
+<v Linus Neumann>Primzahlen werden ja immer wieder gefunden, das ist ja wirklich ein faszinierendes
+
+00:54:42.471 --> 00:54:43.509
+<v Linus Neumann>Ding, aber ich schweife ab.
+
+00:54:43.765 --> 00:54:46.691
+<v Linus Neumann>Wir können nicht vorhersagen, wo eine Primzahl ist.
+
+00:54:49.164 --> 00:54:54.371
+<v Linus Neumann>Und diese beiden, letztendlich diese beiden, auf diesen beiden Annahmen A,
+
+00:54:54.812 --> 00:54:56.455
+<v Linus Neumann>du findest keinen einfachen Weg,
+
+00:54:57.947 --> 00:55:04.501
+<v Linus Neumann>ein Produkt in seine Primfaktoren zu zerlegen und B, dafür darf es natürlich
+
+00:55:04.501 --> 00:55:07.041
+<v Linus Neumann>auch nicht möglich sein, dass du vorhersagst, wo Primzahlen sind,
+
+00:55:07.041 --> 00:55:08.065
+<v Linus Neumann>weil dann könntest du ja,
+
+00:55:09.881 --> 00:55:13.225
+<v Linus Neumann>also Teil des Problems ist auch, dass du vielleicht nicht alle Primzahlen kennst.
+
+00:55:14.688 --> 00:55:19.871
+<v Linus Neumann>Wenn sich daran etwas ändern würde, dann könnte potenziell diese gesamte Kryptografie-Idee,
+
+00:55:20.509 --> 00:55:25.605
+<v Linus Neumann>knacken, in sich zusammenfallen. Das heißt, dann ändert sich eine Grundannahme,
+
+00:55:25.814 --> 00:55:29.611
+<v Linus Neumann>die man über die Mathematik hatte, die stellt sich dann als falsch heraus.
+
+00:55:30.749 --> 00:55:36.281
+<v Linus Neumann>Und weil du eben nur beweisen kannst, dass es einen effizienten Hinweg gibt,
+
+00:55:37.180 --> 00:55:40.631
+<v Linus Neumann>und du nur sagen kannst, es scheint keinen anderen keinen einfachen Rückweg
+
+00:55:40.631 --> 00:55:43.247
+<v Linus Neumann>zu geben, du aber nicht beweisen kannst, dass es keinen gibt,
+
+00:55:43.531 --> 00:55:44.841
+<v Linus Neumann>wäre das immer theoretisch,
+
+00:55:45.783 --> 00:55:51.171
+<v Linus Neumann>musst du immer damit, musst du davon ausgehen, dass die Menschheit eine Eigenschaft
+
+00:55:51.171 --> 00:55:52.384
+<v Linus Neumann>der Mathematik entdeckt,
+
+00:55:53.476 --> 00:55:57.249
+<v Linus Neumann>die deinen Kryptografie-Algorithmus.
+
+00:55:58.763 --> 00:55:59.463
+<v Tim Pritlove>Kaputt macht.
+
+00:55:59.463 --> 00:56:03.563
+<v Linus Neumann>Kaputt macht. Dann stellt sich aber immer noch die Frage, ist er theoretisch
+
+00:56:03.563 --> 00:56:07.933
+<v Linus Neumann>kaputt? Mit anderen Worten, die Annahmen über seine Komplexität und Schwierigkeit,
+
+00:56:07.933 --> 00:56:12.271
+<v Linus Neumann>die du getroffen hast, sind um ein paar Größenordnungen falsch?
+
+00:56:12.411 --> 00:56:17.793
+<v Linus Neumann>Oder sind sie praktisch kaputt, weil die Kryptografie jetzt in den Bereich kommt,
+
+00:56:18.313 --> 00:56:21.076
+<v Linus Neumann>wo der Angriff auch technisch möglich wird?
+
+00:56:21.517 --> 00:56:26.666
+<v Linus Neumann>Und das ist, denke ich, der entscheidende Punkt in dieser Diskussion. Ich will das an,
+
+00:56:29.073 --> 00:56:32.433
+<v Linus Neumann>einem Beispiel machen, was wir hier auch schon öfter mal behandelt haben,
+
+00:56:32.433 --> 00:56:35.803
+<v Linus Neumann>wo ich mich ja beruflich viel mit auseinandergesetzt habe damals und zwar die
+
+00:56:35.803 --> 00:56:40.143
+<v Linus Neumann>Verschlüsselung von GSM, die 2G-Verschlüsselung.
+
+00:56:40.143 --> 00:56:43.313
+<v Linus Neumann>Also Leute gehen hin, sagen, wir bauen hier einen Mobilfunkstandard,
+
+00:56:44.593 --> 00:56:45.773
+<v Linus Neumann>wie verschlüsseln wir denn da?
+
+00:56:45.773 --> 00:56:50.073
+<v Linus Neumann>Definieren wir einen Verschlüsselungsalgorithmus und den nennen wir dann A51
+
+00:56:50.073 --> 00:56:53.909
+<v Linus Neumann>und damit verschlüsseln wir das alles. So wunderbar. So jetzt ist jedes Handy-Telefonat,
+
+00:56:54.368 --> 00:56:56.684
+<v Linus Neumann>in der Luft damit verschlüsselbar.
+
+00:56:57.253 --> 00:56:59.033
+<v Linus Neumann>Und dann gab es.
+
+00:57:01.537 --> 00:57:05.973
+<v Linus Neumann>Eine Reihe, also erstmal so kleinere kryptografische Schwächen,
+
+00:57:06.653 --> 00:57:10.893
+<v Linus Neumann>in dem Algorithmus, dann eine Reihe an Implementierung, wo am Ende dann,
+
+00:57:11.533 --> 00:57:15.653
+<v Linus Neumann>genau dieser Aspekt kam, die effektive Schlüssellänge ist nicht mehr 64 Bit,
+
+00:57:15.653 --> 00:57:21.053
+<v Linus Neumann>sondern etwas unter 60, wo du dann sagst, okay, jetzt kommst du in den Bereich,
+
+00:57:21.053 --> 00:57:23.392
+<v Linus Neumann>wo der Angriff praktisch möglich wird.
+
+00:57:24.286 --> 00:57:29.793
+<v Linus Neumann>Und dann passierte erstmal Jahrzehnte
+
+00:57:29.793 --> 00:57:34.311
+<v Linus Neumann>nichts oder ungefähr ein Jahrzehnt nichts in der Öffentlichkeit,
+
+00:57:36.442 --> 00:57:42.027
+<v Linus Neumann>Bis dann die Implementierung des Angriffs auf diese Verschlüsselung,
+
+00:57:43.362 --> 00:57:45.731
+<v Linus Neumann>sag ich mal, so greifbar war.
+
+00:57:50.751 --> 00:57:53.590
+<v Linus Neumann>Dass man davon ausgehen musste, dass jeder, der möchte, diesen Aufwand leisten kann.
+
+00:57:54.931 --> 00:57:58.011
+<v Linus Neumann>Heute würde ich sagen, also dürfte eigentlich kein Problem sein,
+
+00:57:58.011 --> 00:57:59.807
+<v Linus Neumann>das mit einem normalen Laptop zu machen.
+
+00:58:01.589 --> 00:58:04.021
+<v Linus Neumann>Vor ungefähr, weiß nicht, 10,
+
+00:58:04.021 --> 00:58:10.779
+<v Linus Neumann>15 Jahren, als Luca und Carsten das auf dem Congress präsentiert haben,
+
+00:58:11.951 --> 00:58:19.851
+<v Linus Neumann>war das dann noch so Rainbow Tables von 2 Terabyte vor kalkulieren auf Grafikkarten
+
+00:58:19.851 --> 00:58:21.911
+<v Linus Neumann>über mehrere Monate, das heißt, du warst irgendwie,
+
+00:58:23.051 --> 00:58:27.581
+<v Linus Neumann>so ein Invest von vielleicht 50.000 Euro oder so, dass du die Fähigkeit hast
+
+00:58:27.581 --> 00:58:31.693
+<v Linus Neumann>zu knacken, die hast du dann aber dauerhaft, die kannst du halt quasi,
+
+00:58:31.954 --> 00:58:32.951
+<v Linus Neumann>über die verfügst du jetzt.
+
+00:58:32.951 --> 00:58:38.171
+<v Linus Neumann>Das heißt, es ist letztendlich, jeder, der den Telefonat abhören will,
+
+00:58:38.171 --> 00:58:41.225
+<v Linus Neumann>macht das und dann eben auch ein paar Jahre später waren ja dann,
+
+00:58:42.311 --> 00:58:45.911
+<v Linus Neumann>die Diskussionen um die Antennen und das Abhören von Angela Merkels Handy und
+
+00:58:45.911 --> 00:58:48.671
+<v Linus Neumann>so, die Antennen in der US-Botschaft wo man gesehen hat, ja klar,
+
+00:58:48.671 --> 00:58:49.911
+<v Linus Neumann>das wird dann natürlich auch gemacht.
+
+00:58:49.911 --> 00:58:56.503
+<v Linus Neumann>Aber wichtig ist, das war diese eine gebrochene Kryptografie.
+
+00:58:58.337 --> 00:59:02.802
+<v Linus Neumann>Bedeutet nicht, dass alles massenhaft sofort entschlüsselt wird,
+
+00:59:02.802 --> 00:59:04.560
+<v Linus Neumann>weil es immer noch einen Preis haben wird.
+
+00:59:04.862 --> 00:59:08.742
+<v Linus Neumann>Da können wir hoffentlich schon noch gut genug auf die Kryptografinnen und Kryptografen
+
+00:59:08.742 --> 00:59:13.842
+<v Linus Neumann>vertrauen, dass es jetzt nicht so ist, dass jeder so klick entschlüsselt,
+
+00:59:13.842 --> 00:59:18.582
+<v Linus Neumann>sondern das wird dann schon mit einem Aufwand verbunden sein.
+
+00:59:18.994 --> 00:59:25.162
+<v Linus Neumann>Und ich denke, dieser ökonomische Aspekt ist wichtig im Kopf zu behalten.
+
+00:59:25.162 --> 00:59:32.342
+<v Linus Neumann>Und ich hatte auch in dem Interview mal, wir haben tatsächlich Unmengen an bekannter
+
+00:59:32.342 --> 00:59:33.942
+<v Linus Neumann>schlechter Kryptografie im Einsatz.
+
+00:59:33.942 --> 00:59:37.142
+<v Linus Neumann>Also so richtig unglaublich schlechter Kryptografie.
+
+00:59:37.142 --> 00:59:43.590
+<v Linus Neumann>Zum Beispiel bei Zugangskontrollsystemen, wenn du mit MyFair oder solchen Karten,
+
+00:59:44.602 --> 00:59:46.632
+<v Linus Neumann>Zugangskontrolle machst oder Hotelzimmer,
+
+00:59:47.402 --> 00:59:50.662
+<v Linus Neumann>da hast du ja sehr häufig, wird dann auf den Schlüssel geschrieben,
+
+00:59:50.662 --> 00:59:52.742
+<v Linus Neumann>dass der jetzt irgendwie für dieses Zimmer gültig ist.
+
+00:59:52.742 --> 00:59:57.622
+<v Linus Neumann>Und wenn du mit dem Flipper Zero Zugriff auf diesen Schlüssel hast,
+
+00:59:57.622 --> 01:00:00.562
+<v Linus Neumann>hast du den eigentlich in einer Minute oder so, hast du den kopiert,
+
+01:00:00.562 --> 01:00:04.999
+<v Linus Neumann>kommt ein bisschen drauf an, welche Art Schlüssel das ist, einige in Sekunden,
+
+01:00:05.586 --> 01:00:07.089
+<v Linus Neumann>kann auch mal eine Minute dauern.
+
+01:00:08.331 --> 01:00:12.122
+<v Linus Neumann>So, trotzdem sind die im Einsatz und jetzt denkt man sich, warum haben die Leute
+
+01:00:12.122 --> 01:00:14.642
+<v Linus Neumann>denn diese unsicheren Schlüsselkarten im Einsatz das ist ja Irrsinn.
+
+01:00:16.457 --> 01:00:20.538
+<v Linus Neumann>Aber wenn du sagst wir machen unser Hotel mit mechanischen Schlüssel,
+
+01:00:21.385 --> 01:00:25.832
+<v Linus Neumann>dann hat jeder Gast der jemals in dem Zimmer war kann mit einem Stück Knete
+
+01:00:25.832 --> 01:00:28.758
+<v Linus Neumann>den Schlüssel kopieren und hat einen,
+
+01:00:29.599 --> 01:00:33.932
+<v Linus Neumann>immerwährenden Zugang du kannst im Prinzip sogar diese alte Schlüsseltafel im
+
+01:00:33.932 --> 01:00:36.925
+<v Linus Neumann>Hotel fotografieren, hast du alle Schlüssel heutzutage,
+
+01:00:38.063 --> 01:00:43.026
+<v Linus Neumann>Während diese Hotelzimmer-Wegwerfkarten-Kryptoschlüssel,
+
+01:00:43.903 --> 01:00:46.062
+<v Linus Neumann>die sind sowieso nur für einen Zeitraum gültig.
+
+01:00:46.722 --> 01:00:50.062
+<v Linus Neumann>Da steht ja drauf, du öffnest den übrigens bis 12 Uhr.
+
+01:00:51.816 --> 01:00:56.147
+<v Linus Neumann>Das heißt, die haben eine Lebensdauer.
+
+01:00:57.429 --> 01:01:00.984
+<v Linus Neumann>Zweitens, wer in dein Hotelzimmer möchte, geht unten an die Rezeption und sagt,
+
+01:01:00.984 --> 01:01:02.915
+<v Linus Neumann>ich bin der Herr Prittler, ich habe den Schlüssel vergessen.
+
+01:01:04.349 --> 01:01:07.624
+<v Linus Neumann>Ich bin ja noch einer von den Doofen, die dann, ich vergesse andauernd den Hotelzimmer-Schlüssel,
+
+01:01:07.624 --> 01:01:10.188
+<v Linus Neumann>ich gebe dann immer noch meinen Ausweis, aber die sagen, das sind die alle,
+
+01:01:10.385 --> 01:01:12.384
+<v Linus Neumann>brauchen sie mir nicht zugeben, ich gebe einfach so den Schlüssel.
+
+01:01:12.924 --> 01:01:17.404
+<v Linus Neumann>Das heißt, der Angriff ist zwar praktisch möglich, aber es ist immer noch zu
+
+01:01:17.404 --> 01:01:21.391
+<v Linus Neumann>teuer, an deinen Schlüssel zu kommen und den zu kopieren.
+
+01:01:21.612 --> 01:01:23.504
+<v Linus Neumann>Weil man eben unten einfach reinmarschieren kann. Das heißt,
+
+01:01:23.504 --> 01:01:26.889
+<v Linus Neumann>es ist immer noch gut genug für den Anwendungszweck.
+
+01:01:28.124 --> 01:01:32.044
+<v Linus Neumann>Trotzdem müssen natürlich jetzt eine ganze Menge, und das ist ja letztendlich,
+
+01:01:32.044 --> 01:01:35.814
+<v Linus Neumann>das sind hier die Verlautbarungen, es wurden Durchbrüche in der Kryptografie
+
+01:01:35.814 --> 01:01:39.524
+<v Linus Neumann>angekündigt und es wurde gesagt, es wäre jetzt wirklich an der Zeit, dass ihr mal die,
+
+01:01:40.764 --> 01:01:44.404
+<v Linus Neumann>Postquanten- Kryptomigration jetzt mal langsam durchführt. Und.
+
+01:01:46.475 --> 01:01:50.365
+<v Linus Neumann>Mehr sagen wir nicht, aber wird jetzt echt Zeit. Und das finde ich dann auch
+
+01:01:50.365 --> 01:01:55.895
+<v Linus Neumann>sehr spannend, wie weit bestimmte Ökosysteme halt schon sind.
+
+01:01:56.195 --> 01:02:02.281
+<v Linus Neumann>Cloudflare, die ja bedauerlicherweise einen großen Teil des Web-Traffics abfrühstücken,
+
+01:02:02.975 --> 01:02:10.755
+<v Linus Neumann>weil sie als Content-Delivery-Netzwerk und als Proxys und so halt für sehr,
+
+01:02:10.755 --> 01:02:13.535
+<v Linus Neumann>sehr viele Webseiten besuche,
+
+01:02:14.815 --> 01:02:16.954
+<v Linus Neumann>die Go-To-Adresse liefern.
+
+01:02:17.906 --> 01:02:22.272
+<v Linus Neumann>Wir haben gesagt, es ist heute schon von den Browser-Verbindungen irgendwie über 70 Prozent.
+
+01:02:25.715 --> 01:02:30.085
+<v Linus Neumann>Postquanten-Kryptografie verwenden. Und das ist relativ einfach,
+
+01:02:30.085 --> 01:02:33.635
+<v Linus Neumann>weil Cloudflare, die müssen dafür nur ihre Web-Server upgraden und sagen,
+
+01:02:34.575 --> 01:02:39.905
+<v Linus Neumann>bietet mal auch diese Verschlüsselung an, potenziell noch die Zertifikate auch mit den Keys machen.
+
+01:02:39.905 --> 01:02:42.305
+<v Linus Neumann>Aber für die einfach überhaupt keine Herausforderung.
+
+01:02:42.688 --> 01:02:45.852
+<v Linus Neumann>Und dann gibt es irgendwie jetzt nicht so viele Browser,
+
+01:02:47.375 --> 01:02:53.135
+<v Linus Neumann>Firefox, Chrome, Safari und das war dann eigentlich, ein paar Mobile-Varianten
+
+01:02:53.135 --> 01:02:58.588
+<v Linus Neumann>noch und so, die müssen auch nur diese Krypto auch sprechen können und auswählen, dann bist du fertig.
+
+01:02:59.139 --> 01:03:03.534
+<v Linus Neumann>Wenn du einen Messenger nimmst, Threema, Signal, was auch immer.
+
+01:03:05.106 --> 01:03:08.921
+<v Linus Neumann>Noch einfacher, weil die kontrollieren ja das Ökosystem. Die machen ein Update
+
+01:03:08.921 --> 01:03:14.209
+<v Linus Neumann>und sagen, alles klar, Threema kann jetzt auch die und die Krypto.
+
+01:03:14.627 --> 01:03:18.971
+<v Linus Neumann>Leider müssen wir jetzt noch, wir bleiben natürlich backwards compatible und,
+
+01:03:19.651 --> 01:03:22.649
+<v Linus Neumann>zeigen vielleicht eine Warnung an und sagen, du hast noch nicht die neue Krypto.
+
+01:03:22.905 --> 01:03:26.062
+<v Linus Neumann>Da müssen beide auf der neuen App-Version sein, fertig.
+
+01:03:27.363 --> 01:03:35.741
+<v Linus Neumann>Also auch kein Problem. Problem wird es da, wo du komplexe Infrastrukturen und
+
+01:03:35.741 --> 01:03:39.623
+<v Linus Neumann>dann leider ja föderierte hast, zum Beispiel E-Mail,
+
+01:03:40.811 --> 01:03:48.261
+<v Linus Neumann>PGP-Keys oder sowas, S-MIM-Zertifikate, das kriegst du dann vielleicht noch
+
+01:03:48.261 --> 01:03:51.802
+<v Linus Neumann>hin über Ablauf oder sowas, aber ...
+
+01:03:53.566 --> 01:03:58.614
+<v Linus Neumann>Du bist halt darauf angewiesen, dass die andere Seite mitmacht. Und das macht es dir.
+
+01:04:00.926 --> 01:04:07.385
+<v Linus Neumann>Sehr viel komplexer, auf die neue Kryptografie zu migrieren.
+
+01:04:07.664 --> 01:04:12.029
+<v Linus Neumann>Und wenn du jetzt irgendwie mal weggehst von, ich bin irgendeine Privatperson,
+
+01:04:12.586 --> 01:04:16.563
+<v Linus Neumann>wo, Spoiler, ihr werdet die Letzten sein, die jemand angreift.
+
+01:04:16.748 --> 01:04:23.874
+<v Linus Neumann>Also wenn jetzt irgendein Geheimdienst die Möglichkeit hat, bestimmte Kryptografie zu knacken.
+
+01:04:24.234 --> 01:04:28.414
+<v Linus Neumann>Dann werden die eine ganze Menge Sachen als erstes knacken, bevor sie sich irgendwann
+
+01:04:28.414 --> 01:04:30.582
+<v Linus Neumann>für eure dämliche Messenger-Kommunikation interessieren.
+
+01:04:31.204 --> 01:04:33.827
+<v Linus Neumann>Also es sind andere, die sich gerade Sorgen machen müssen.
+
+01:04:35.179 --> 01:04:43.004
+<v Linus Neumann>Zum Beispiel, Bitcoin hat ja gut gelitten, weil Zweifel daran aufkamen,
+
+01:04:43.004 --> 01:04:46.476
+<v Linus Neumann>dass unter Umständen die Kryptografie dahinter hält.
+
+01:04:49.477 --> 01:04:52.954
+<v Linus Neumann>Und Das wäre natürlich für so einen Bitcoin erstmal schlecht.
+
+01:04:52.954 --> 01:04:55.479
+<v Tim Pritlove>Das wäre der Tod.
+
+01:04:57.534 --> 01:04:57.834
+<v Linus Neumann>Aber,
+
+01:04:59.894 --> 01:05:03.674
+<v Linus Neumann>in den komplexen Systemen, wo mehrere miteinander reden, was weiß ich,
+
+01:05:03.674 --> 01:05:08.334
+<v Linus Neumann>so internationales Finanzsystem, große Konzerne mit ihren,
+
+01:05:08.794 --> 01:05:12.924
+<v Linus Neumann>VPN-Infrastrukturen und so, da hast du halt wirklich auf einmal ein Thema,
+
+01:05:12.924 --> 01:05:16.854
+<v Linus Neumann>dass die Migration nicht irgendwie ist, klack, wir unterstützen das jetzt auch und der Rest,
+
+01:05:17.514 --> 01:05:19.894
+<v Linus Neumann>passiert von alleine, sondern dass du wirklich,
+
+01:05:20.887 --> 01:05:24.317
+<v Linus Neumann>planen musst, Inventur machen musst, gucken musst und dann natürlich auch triagieren musst,
+
+01:05:24.938 --> 01:05:32.502
+<v Linus Neumann>wo hast du dein größtes Risiko und was ist für einen Angreifer am ehesten interessant.
+
+01:05:32.880 --> 01:05:39.704
+<v Linus Neumann>Aber was mir in dieser gesamten Debatte total unter die Räder kommt,
+
+01:05:39.704 --> 01:05:45.993
+<v Linus Neumann>ist, dass der entscheidende Wert oder das unterschätzt wird,
+
+01:05:48.589 --> 01:05:56.803
+<v Linus Neumann>Der Verschlüsselungsteil von Kryptografie wird überbewertet in seiner Bedeutung
+
+01:05:57.151 --> 01:05:59.942
+<v Linus Neumann>gegenüber dem Signaturaspekt,
+
+01:06:01.777 --> 01:06:08.029
+<v Linus Neumann>von Kryptografie, den ich um einiges genialer finde und der auch,
+
+01:06:09.429 --> 01:06:15.489
+<v Linus Neumann>für die Sicherheit von Systemen, wie ich finde, eine mindestens genauso hohe,
+
+01:06:15.489 --> 01:06:18.025
+<v Linus Neumann>wenn nicht sogar höhere Bedeutung hat.
+
+01:06:19.354 --> 01:06:22.733
+<v Linus Neumann>Also die digitale Signatur.
+
+01:06:25.629 --> 01:06:29.449
+<v Linus Neumann>Das finde ich auf jeden Fall faszinierender als Verschlüsselung und,
+
+01:06:31.529 --> 01:06:40.066
+<v Linus Neumann>würde das mal versuchen so zu erklären. Wir haben ja in den asymmetrischen Verschlüsselungssystemen
+
+01:06:40.316 --> 01:06:43.404
+<v Linus Neumann>den öffentlichen Schlüssel und den privaten Schlüssel.
+
+01:06:45.767 --> 01:06:53.056
+<v Linus Neumann>Und der öffentliche Schlüssel, der darf öffentlich sein, das ist eine Prüfziffer
+
+01:06:53.056 --> 01:06:58.676
+<v Linus Neumann>über eben eine Reihe von Bits, an die man verschlüsselt.
+
+01:06:58.676 --> 01:07:01.938
+<v Linus Neumann>Und wenn du jetzt verschlüsselst an diesen öffentlichen Schlüssel,
+
+01:07:03.064 --> 01:07:11.180
+<v Linus Neumann>dann kann die Eignerin des privaten Schlüssels zu diesem öffentlichen Schlüssel das entschlüsseln.
+
+01:07:12.648 --> 01:07:17.486
+<v Linus Neumann>Der klassische Vergleich ist irgendwie Vorhänge, Schloss und Schlüssel oder
+
+01:07:17.486 --> 01:07:18.556
+<v Linus Neumann>Briefkasten und Schlüssel.
+
+01:07:19.440 --> 01:07:26.516
+<v Linus Neumann>Man kann nicht aus dem Schloss auf den Schlüssel schließen und trotzdem funktioniert
+
+01:07:26.516 --> 01:07:29.750
+<v Linus Neumann>es. Also ich weiß, das ist der Briefkasten von Tim Pritlaff.
+
+01:07:30.896 --> 01:07:32.986
+<v Linus Neumann>Der kann auch sagen, wo der ist. Den kann ich mir auch angucken.
+
+01:07:32.986 --> 01:07:36.286
+<v Linus Neumann>Aber ich kann nicht aus dem Briefkasten darauf schließen, wie man ihn aufmacht.
+
+01:07:36.286 --> 01:07:37.517
+<v Linus Neumann>So muss man sich das vorstellen.
+
+01:07:38.498 --> 01:07:44.056
+<v Linus Neumann>Das wäre jetzt der katastrophale Durchbruch, der dann jetzt irgendwie mit der Primfaktorzerlegung,
+
+01:07:44.756 --> 01:07:48.366
+<v Linus Neumann>wenn da irgendwas an RSA kaputt wäre und es wäre doch möglich,
+
+01:07:48.366 --> 01:07:51.176
+<v Linus Neumann>aus dem öffentlichen Schlüssel auf den privaten zu schließen,
+
+01:07:51.176 --> 01:07:54.009
+<v Linus Neumann>das wäre sehr schlecht. Das wäre der Verschlüsselungsfall.
+
+01:07:54.520 --> 01:07:59.441
+<v Linus Neumann>Es gibt aber auch das Umgekehrte, du signierst etwas mit dem privaten Schlüssel.
+
+01:08:01.258 --> 01:08:04.602
+<v Linus Neumann>Und man kann mit dem öffentlichen Schlüssel verifizieren,
+
+01:08:06.134 --> 01:08:13.652
+<v Linus Neumann>dass du die Person mit dem, dass das mit dem von der Eignerin des privaten Schlüssels signiert wurde.
+
+01:08:14.099 --> 01:08:16.845
+<v Linus Neumann>Klingt jetzt erstmal verrückt, ist aber so.
+
+01:08:17.228 --> 01:08:25.336
+<v Linus Neumann>Und damit delegieren wir im digitalen Vertrauen.
+
+01:08:26.736 --> 01:08:31.576
+<v Linus Neumann>Wir schaffen damit Vertrauensanker, weil durch die Signatur belegst du, okay,
+
+01:08:32.176 --> 01:08:36.586
+<v Linus Neumann>ich bin im Besitz des privaten Schlüssels, ich bürge für was auch immer hier
+
+01:08:36.586 --> 01:08:41.346
+<v Linus Neumann>gerade steht Und das, was hier steht, ist nicht ein einziges Bit dran verändert
+
+01:08:41.346 --> 01:08:43.530
+<v Linus Neumann>worden, weil dann würde die Signatur nicht mehr passen.
+
+01:08:45.195 --> 01:08:48.689
+<v Linus Neumann>Und damit werden Zertifikate signiert.
+
+01:08:49.629 --> 01:08:57.540
+<v Linus Neumann>Wenn du jetzt, wenn euer Podcatcher sich mit logbuchnetzpolitik.de verbindet,
+
+01:08:57.860 --> 01:09:00.380
+<v Linus Neumann>dann guckt er erstmal, was weiß ich, DNS,
+
+01:09:01.280 --> 01:09:03.740
+<v Linus Neumann>wo ist logbuchnetzpolitik.de, dann kriegt er eine IP-Adresse zurück,
+
+01:09:04.101 --> 01:09:09.000
+<v Linus Neumann>dann meldet er sich dort an und sagt, ich würde gerne eine TLS-Verbindung herstellen,
+
+01:09:09.000 --> 01:09:10.317
+<v Linus Neumann>also eine verschlüsselte Verbindung.
+
+01:09:10.584 --> 01:09:18.140
+<v Linus Neumann>Und dann sagt der Server, jo, hier ist logbuchnetzpolitik.de hier ist der private
+
+01:09:18.140 --> 01:09:20.255
+<v Linus Neumann>Schlüssel, an den du jetzt bitte verschlüsselst.
+
+01:09:20.960 --> 01:09:23.037
+<v Linus Neumann>Der öffentliche Schlüssel, an den du jetzt bitte verschlüsselst.
+
+01:09:23.310 --> 01:09:24.731
+<v Linus Neumann>Und jetzt weißt du ja gar nicht,
+
+01:09:26.020 --> 01:09:28.940
+<v Linus Neumann>oder jetzt weiß zumindest euer Podcatcher nicht, was ist denn vielleicht,
+
+01:09:28.940 --> 01:09:33.740
+<v Linus Neumann>will die NSA ja auch Logbuchnetzpolitik hören, hat sich jetzt auf die Verbindung
+
+01:09:33.997 --> 01:09:36.760
+<v Linus Neumann>geschaltet und will das jetzt abhören.
+
+01:09:38.373 --> 01:09:45.160
+<v Linus Neumann>Und dafür gibt es die Signatur auf dem Zertifikat, das Zertifikat.
+
+01:09:47.280 --> 01:09:51.364
+<v Linus Neumann>Den öffentlichen Schlüsse, den Logbuch-Netzpolitik eurem Podcatcher anbietet,
+
+01:09:51.908 --> 01:09:55.757
+<v Linus Neumann>da gibt es dann eine Certificate Authority, die den signiert hat und sagt,
+
+01:09:55.891 --> 01:10:00.854
+<v Linus Neumann>das ist wirklich Logbuch-Netzpolitik, ich habe mich dessen vergewissert,
+
+01:10:01.661 --> 01:10:08.453
+<v Linus Neumann>und in eurem Podcatcher wiederum ist diese Certificate Authority als der Vertraust du hinterlegt.
+
+01:10:08.772 --> 01:10:12.917
+<v Linus Neumann>Und sie macht dann genau das, aha, dieser öffentliche Schlüssel für Logbuch-Netzpolitik
+
+01:10:13.248 --> 01:10:19.372
+<v Linus Neumann>ist signiert mit dem privaten Schlüssel dieser CA, die bei mir verankert ist als Vertrauen.
+
+01:10:19.830 --> 01:10:24.887
+<v Linus Neumann>Der vertraue ich. Und ohne diese ganze Public-Private-Key-Signal,
+
+01:10:26.402 --> 01:10:32.661
+<v Linus Neumann>Kryptografie und die digitalen Signaturen könnten wir über die Ferne kein Vertrauen
+
+01:10:32.661 --> 01:10:37.741
+<v Linus Neumann>aufbauen. Oder alles Vertrauen, was wir haben, wäre hinfällig,
+
+01:10:37.741 --> 01:10:40.113
+<v Linus Neumann>wenn wir nicht mehr an die digitalen Signaturen glauben können.
+
+01:10:40.595 --> 01:10:46.191
+<v Linus Neumann>Und das ist der, wie ich finde, unterschätzte Aspekt.
+
+01:10:46.539 --> 01:10:51.631
+<v Linus Neumann>Stattdessen wird immer so, ja, Harvest now, Decrypt later, die Geheimdienste
+
+01:10:51.631 --> 01:10:55.671
+<v Linus Neumann>sammeln alles und die werden das dann irgendwann in 15 Jahren entschlüsseln.
+
+01:10:55.671 --> 01:10:57.689
+<v Linus Neumann>Mag sein, vielleicht machen sie das.
+
+01:10:58.723 --> 01:11:02.583
+<v Linus Neumann>Ich würde davon ausgehen, dass sie es auch dann.
+
+01:11:04.451 --> 01:11:10.401
+<v Linus Neumann>Ökonomisch orientiert machen und das als erstes knacken, was für sie gewinnbringend
+
+01:11:10.401 --> 01:11:15.471
+<v Linus Neumann>ist, weil ich davon ausgehen würde, dass zumindest zu Beginn,
+
+01:11:16.931 --> 01:11:21.331
+<v Linus Neumann>der Möglichkeit des Knackens, dass ein unglaublich teurer Vorgang sein wird, also müssen wir hoffen.
+
+01:11:24.114 --> 01:11:28.270
+<v Linus Neumann>Und dass es dann eben immer billiger wird. Ich würde aber eben auch davon ausgehen,
+
+01:11:28.398 --> 01:11:34.383
+<v Linus Neumann>dass die Information, die du irgendwann mal vor 15 Jahren verschlüsselt hast,
+
+01:11:35.468 --> 01:11:39.253
+<v Linus Neumann>sehr viel weniger noch interessant sein wird.
+
+01:11:40.066 --> 01:11:45.311
+<v Linus Neumann>Wenn also jetzt wir hingehen und für die Privatperson passiert das einfach von
+
+01:11:45.311 --> 01:11:49.531
+<v Linus Neumann>sich aus. Dein Messenger wird geupdatet, dein Browser wird geupdatet und irgendwann,
+
+01:11:50.293 --> 01:11:51.315
+<v Linus Neumann>ist das Thema für dich durch.
+
+01:11:51.721 --> 01:11:54.301
+<v Linus Neumann>Dann kannst du, vielleicht hast du noch irgendeine alte verschlüsselte Festplatte,
+
+01:11:54.301 --> 01:11:57.161
+<v Linus Neumann>die nicht mit der richtigen Krypto ist und dann kannst du dir überlegen,
+
+01:11:57.161 --> 01:12:01.701
+<v Linus Neumann>ob du die jetzt neu verschlüsselst oder wie groß du das Risiko einschätzt,
+
+01:12:01.701 --> 01:12:04.751
+<v Linus Neumann>dass dir die jemand klaut und die Möglichkeit hat, das zu knacken.
+
+01:12:04.751 --> 01:12:12.689
+<v Linus Neumann>Und das wirst du in zehn Jahren anders bewerten als in 30, aber wir reden da von Zeiträumen, die,
+
+01:12:16.044 --> 01:12:21.042
+<v Linus Neumann>überschaubar klingen oder lang klingen. Aber wenn man jetzt sagt,
+
+01:12:21.042 --> 01:12:25.552
+<v Linus Neumann>bis 2030 musst du alles migriert haben auf Postquanten-Krypto.
+
+01:12:25.552 --> 01:12:30.302
+<v Linus Neumann>Das sind die Richtlinien schon vor diesen Veröffentlichungen.
+
+01:12:30.302 --> 01:12:36.199
+<v Linus Neumann>Es ist nicht so, als wäre das plötzlich so, uiuiui, was, wir müssen auf Postquanten-Krypto migrieren?
+
+01:12:36.356 --> 01:12:41.388
+<v Linus Neumann>Das kann doch wohl nicht wahr sein. Ich meine, dass wir das machen müssen würden.
+
+01:12:44.971 --> 01:12:49.840
+<v Linus Neumann>Ist seit mehreren Jahrzehnten klar. Es muss jetzt halt nur gemacht werden.
+
+01:12:50.131 --> 01:12:54.577
+<v Linus Neumann>Und da steht dann doch der Zielkonflikt, weil wenn du dir jetzt mal so,
+
+01:12:56.162 --> 01:12:59.931
+<v Linus Neumann>egal welches Unternehmen oder Infrastruktur oder sonst was, dir anschaust und
+
+01:12:59.931 --> 01:13:04.782
+<v Linus Neumann>sagst so, sag mal Leute, wie sieht das denn aus mit der Postquanten-Kryptomigration?
+
+01:13:05.321 --> 01:13:09.409
+<v Linus Neumann>Wann macht er das denn? Freitag oder Montag erst? Dann werden die sagen,
+
+01:13:09.984 --> 01:13:16.171
+<v Linus Neumann>Junge, wir sind gerade, haben wir hier erstens mit den ganzen Scheiß-Schwachstellen-Regen zu tun.
+
+01:13:16.171 --> 01:13:19.561
+<v Linus Neumann>Wir haben hier fünf Criticals die Woche in irgendwelchen Software-Libraries,
+
+01:13:19.561 --> 01:13:22.737
+<v Linus Neumann>von denen wir nie gehört haben, müssen die ganze Zeit durch die Infrastruktur durchpatchen.
+
+01:13:23.144 --> 01:13:28.741
+<v Linus Neumann>Währenddessen prügeln irgendwelche Artics KI-Agenten auf unserer Infrastruktur
+
+01:13:28.741 --> 01:13:31.421
+<v Linus Neumann>rum und wir kriegen die da nicht mehr rausgekratzt. Und jetzt sollen wir auch
+
+01:13:31.421 --> 01:13:36.971
+<v Linus Neumann>noch irgendwelche Kryptografie da machen. Das ist ein bisschen viel. Ich will Urlaub.
+
+01:13:37.441 --> 01:13:40.491
+<v Linus Neumann>Ich will auch mal einfach meine Ruhe haben. Ihr könnt auch mal sagen, das ist schön.
+
+01:13:43.937 --> 01:13:50.991
+<v Linus Neumann>Und wenn man jetzt vernünftig, wenn man jetzt sich strategisch vernünftig verhalten
+
+01:13:50.991 --> 01:13:53.240
+<v Linus Neumann>würde, dann ist das alles noch kein großes Problem.
+
+01:13:54.048 --> 01:14:01.051
+<v Linus Neumann>Noch. Aber das würde eben auch heißen, dass wir irgendwann einmal die Luft zum
+
+01:14:01.051 --> 01:14:03.481
+<v Linus Neumann>Atmen finden, dass wir das jetzt auch wirklich machen müssen.
+
+01:14:04.091 --> 01:14:08.961
+<v Linus Neumann>Und wie gesagt, das ist super einfach in kleinen, wenig komplexen Systemen,
+
+01:14:08.961 --> 01:14:13.981
+<v Linus Neumann>in den Monokulturen überhaupt gar kein Problem, in den zentralisierten Monokulturen
+
+01:14:13.981 --> 01:14:18.151
+<v Linus Neumann>noch weniger, aber in den komplexeren.
+
+01:14:20.571 --> 01:14:23.401
+<v Linus Neumann>Systemen und Infrastrukturen, die Leute sich da so aufgebaut haben,
+
+01:14:23.401 --> 01:14:28.605
+<v Linus Neumann>ist das dann doch eine Migration, die Jahre in Anspruch nehmen wird.
+
+01:14:29.823 --> 01:14:34.401
+<v Linus Neumann>Und die du eigentlich nur sinnvoll hinkriegst, wenn du eine Priorisierung und
+
+01:14:34.401 --> 01:14:38.125
+<v Linus Neumann>eine Triage danach vornimmst oder sagst, okay, wo...
+
+01:14:40.214 --> 01:14:46.082
+<v Linus Neumann>Wo müssen wir überhaupt damit rechnen, dass es, sagen wir, in fünf Jahren gibt
+
+01:14:46.082 --> 01:14:47.678
+<v Linus Neumann>es einen Quantencomputer oder so.
+
+01:14:49.962 --> 01:14:53.672
+<v Linus Neumann>Wo ist das Risiko, also würde das jemand in fünf Jahren, wenn er sagt,
+
+01:14:53.672 --> 01:14:57.782
+<v Linus Neumann>ein Knackvorgang ist, sagen wir mal, oder was weiß ich, der Computer hat bis
+
+01:14:57.782 --> 01:15:01.232
+<v Linus Neumann>dahin so und so viele Milliarden gekostet und ein Knackvorgang kostet so und
+
+01:15:01.232 --> 01:15:04.262
+<v Linus Neumann>so viel, verwende ich diese Fähigkeit jetzt hier oder da?
+
+01:15:04.262 --> 01:15:07.022
+<v Linus Neumann>Man wird ja auf jeden Fall nicht so viele von diesen Computern haben.
+
+01:15:07.022 --> 01:15:11.812
+<v Linus Neumann>Also auf jeden Fall wird auf die eine oder andere Weise zu Beginn die Fähigkeit
+
+01:15:11.812 --> 01:15:14.722
+<v Linus Neumann>zu knacken limitiert sein. Sie wird nicht unendlich sein.
+
+01:15:15.205 --> 01:15:20.272
+<v Linus Neumann>Sie wird mit einem Preis oder mindestens mit einem vorangegangenen Investment
+
+01:15:20.272 --> 01:15:24.128
+<v Linus Neumann>verbunden sein, wo man auf einen Return hofft.
+
+01:15:24.784 --> 01:15:29.362
+<v Linus Neumann>Und da ist dann das individuelle Threat-Model sehr unterschiedlich. Wenn du jetzt,
+
+01:15:32.862 --> 01:15:36.951
+<v Linus Neumann>eine Bank oder eine Blockchain bist, würde ich mir darüber mehr Gedanken machen, als wenn du sagst.
+
+01:15:40.582 --> 01:15:46.267
+<v Linus Neumann>Meine Signal-Kommunikation, die übrigens schon längst auf Postquanten-Krypto migriert sind. Also das,
+
+01:15:48.742 --> 01:15:55.162
+<v Linus Neumann>ist also eine Herausforderung von Threat Modeling, Inventur,
+
+01:15:56.002 --> 01:16:00.072
+<v Linus Neumann>Priorisierung und dann natürlich hoffentlich auch die richtige nächste Kryptografie
+
+01:16:00.072 --> 01:16:05.034
+<v Linus Neumann>wählen, weil ganz ehrlich, das war in meiner Wahrnehmung auch einer der Inhibitoren,
+
+01:16:05.394 --> 01:16:09.922
+<v Linus Neumann>dass man da früher mal auf Postquanten-Krypto gegangen ist, weil sich da eben auch die Gelehrten,
+
+01:16:10.851 --> 01:16:13.062
+<v Linus Neumann>sicherlich sehr lange drüber gezankt haben.
+
+01:16:14.082 --> 01:16:18.112
+<v Linus Neumann>Was denn jetzt ein belastbarer Algorithmus
+
+01:16:18.112 --> 01:16:25.224
+<v Linus Neumann>ist, der den Annahmen über die Mathematik, die wir bisher haben,
+
+01:16:27.104 --> 01:16:29.341
+<v Linus Neumann>Und den Annahmen über Maschinen, die wir noch nicht gebaut haben,
+
+01:16:29.341 --> 01:16:32.276
+<v Linus Neumann>von denen wir aber relativ sicher sind, dass wir sie bauen können.
+
+01:16:35.201 --> 01:16:43.205
+<v Linus Neumann>Trotzt. Das ist schon ein extrem spannendes Feld und ich schließe mit,
+
+01:16:43.390 --> 01:16:47.941
+<v Linus Neumann>selbst dann, wenn das alles entschlüsselt werden kann, ist euer Problem immer
+
+01:16:47.941 --> 01:16:50.171
+<v Linus Neumann>noch eher, dass ihr auf irgendeinen Link klickt und,
+
+01:16:51.064 --> 01:16:57.578
+<v Linus Neumann>eure Pins eingebt, gibt, weil Verschlüsselung in den vielen, also Verschlüsselung,
+
+01:16:58.838 --> 01:17:03.819
+<v Linus Neumann>in vielen Fällen von der Sicherheit her nur die Wirkung hat,
+
+01:17:04.021 --> 01:17:05.868
+<v Linus Neumann>dass die Angriffsfläche woanders hin verlegt wird.
+
+01:17:06.036 --> 01:17:11.006
+<v Linus Neumann>Das wird, wie gesagt, dieser Datenstrom ist verschlüsselt, den zu entschlüsseln
+
+01:17:11.284 --> 01:17:18.407
+<v Linus Neumann>stellt eine Hürde dar, diese Hürde ist unüberwindbar oder teuer überwindbar, bis hin zu,
+
+01:17:19.503 --> 01:17:24.536
+<v Linus Neumann>kein Geld der Welt kann das machen oder von mir aus kostet halt viel oder wenig.
+
+01:17:25.588 --> 01:17:28.381
+<v Linus Neumann>Also suchst du dir einen einfacheren Weg. Du gehst nämlich einfach unten an
+
+01:17:28.381 --> 01:17:31.741
+<v Linus Neumann>die Rezeption und fragst nach dem Schlüssel. Oder du haust den Leuten halt einfach
+
+01:17:31.741 --> 01:17:35.641
+<v Linus Neumann>so lange mit einem Knüppel auf den Finger, bis sie dir den Key verraten.
+
+01:17:37.181 --> 01:17:41.361
+<v Linus Neumann>Was das Problem der Blockchain-Wahle ist.
+
+01:17:43.221 --> 01:17:44.899
+<v Linus Neumann>Aber ich sehe, ich,
+
+01:17:46.159 --> 01:17:47.384
+<v Linus Neumann>I digress, Tim.
+
+01:17:49.086 --> 01:17:52.882
+<v Tim Pritlove>Ja, also das ist richtig, du hast jetzt auch viel auf,
+
+01:17:54.007 --> 01:17:59.637
+<v Tim Pritlove>dieses Bedrohungspotenzial von, oh was ist, wenn jetzt unsere Krypto jetzt nicht
+
+01:17:59.637 --> 01:18:04.087
+<v Tim Pritlove>mehr sicher ist in diesem Moment, kann ich jetzt irgendwie in Realtime oder
+
+01:18:04.087 --> 01:18:07.807
+<v Tim Pritlove>nur mit wenig Verzögerung irgendwie abgehört werden, das ist so ein bisschen das eine.
+
+01:18:07.807 --> 01:18:14.457
+<v Tim Pritlove>Das andere ist ja, sind Daten, die schon lange verschlüsselt vorliegen und bisher
+
+01:18:14.457 --> 01:18:19.107
+<v Tim Pritlove>sicher waren, in Zukunft dann auf einmal entschlüsselbar.
+
+01:18:20.747 --> 01:18:25.993
+<v Tim Pritlove>Blockchain das Problem, aber sagen wir mal auch so geheime Dokumente, hinterlegte Sachen.
+
+01:18:26.278 --> 01:18:30.742
+<v Tim Pritlove>Es gibt ja oft so Veröffentlichungen von, hier ist ein Dokument,
+
+01:18:30.981 --> 01:18:35.707
+<v Tim Pritlove>es ist verschlüsselt, speichert das schon mal ab, weil wenn ich mal den Key veröffentliche, dann,
+
+01:18:38.207 --> 01:18:43.457
+<v Tim Pritlove>seid ihr alle in Gefahr. Das ist hier so meine Totmann-Schaltung und so.
+
+01:18:43.457 --> 01:18:46.167
+<v Linus Neumann>Ja, aber das ist auch schon lange her, dass Wikileaks das gemacht hat, oder?
+
+01:18:47.929 --> 01:18:52.857
+<v Tim Pritlove>Ist ja egal, Aber es kann ja irgendwelche Dokumente geben, die halt da sind,
+
+01:18:52.857 --> 01:18:56.047
+<v Tim Pritlove>beziehungsweise gibt es sicherlich auch verschiedene,
+
+01:18:56.927 --> 01:19:01.997
+<v Tim Pritlove>Organisationen, die auch einfach mal so auf Verdacht, einfach mal kryptografisch
+
+01:19:01.997 --> 01:19:08.187
+<v Tim Pritlove>verschlüsselten und derzeit nicht entschlüsselbaren Kommunikationsvorgänge einfach
+
+01:19:08.187 --> 01:19:10.551
+<v Tim Pritlove>mitschreiben, mal auf eine Platte legen und sagen,
+
+01:19:11.462 --> 01:19:16.142
+<v Tim Pritlove>Wer weiß, vielleicht können wir das in zehn Jahren entschlüsseln und dann haben
+
+01:19:16.142 --> 01:19:22.912
+<v Tim Pritlove>wir auch interessante Erkenntnisse, die den Aufwand, der dann zu treiben ist, für uns wert ist,
+
+01:19:23.452 --> 01:19:28.372
+<v Tim Pritlove>weil es dann erstmal nur Festplattenkosten sind. Okay, das ist heutzutage das Thema.
+
+01:19:29.312 --> 01:19:32.342
+<v Tim Pritlove>Aber da muss jetzt erstmal noch kein Computer reingesagt.
+
+01:19:32.342 --> 01:19:35.462
+<v Tim Pritlove>Wir warten einfach mal, bis die Quantenwelt da ist.
+
+01:19:35.462 --> 01:19:38.522
+<v Tim Pritlove>Und das ist ja eigentlich die Idee von Post-Quanten-Verschlüsseln.
+
+01:19:38.522 --> 01:19:43.807
+<v Tim Pritlove>Also man sichert sich quasi für einen theoretischen Fall in der Zukunft ab, dass man sagt,
+
+01:19:44.695 --> 01:19:50.448
+<v Tim Pritlove>unserer Meinung nach, nach unseren mathematischen Analysen verbessert das,
+
+01:19:51.237 --> 01:19:56.485
+<v Tim Pritlove>unsere Kryptografie auf eine Art und Weise, wo wir davon ausgehen,
+
+01:19:56.874 --> 01:20:04.107
+<v Tim Pritlove>dass das selbst bei großen Fortschritten in diesem Bereich dann trotzdem noch sicher sein könnte.
+
+01:20:05.987 --> 01:20:12.251
+<v Linus Neumann>Ich für diesen Harvest Now Decrypt Later, da ist eine, ein Aspekt ist relativ wichtig.
+
+01:20:12.454 --> 01:20:14.747
+<v Linus Neumann>Das muss erstmal in die fremden Hände gelangen.
+
+01:20:16.452 --> 01:20:20.662
+<v Linus Neumann>Also das darf man nicht vergessen. Meine, was weiß ich hier,
+
+01:20:20.662 --> 01:20:25.150
+<v Linus Neumann>voll verschlüsselte Festplatte, die muss auch erstmal jemand kriegen.
+
+01:20:25.817 --> 01:20:28.392
+<v Tim Pritlove>Aber Internetkommunikation ist halt Internetkommunikation.
+
+01:20:29.643 --> 01:20:32.596
+<v Linus Neumann>Internetkommunikation ist Internetkommunikation. Es gibt auch sehr viel von.
+
+01:20:32.904 --> 01:20:35.332
+<v Linus Neumann>Stimmt, aber wenn du weißt.
+
+01:20:35.332 --> 01:20:39.672
+<v Tim Pritlove>Dass es von einer sehr interessanten, wertvollen Quelle kommt und du kannst
+
+01:20:39.672 --> 01:20:42.262
+<v Tim Pritlove>das mitschreiben, dann schreibst du erstmal mit und dann guckst du mal später
+
+01:20:42.262 --> 01:20:45.252
+<v Tim Pritlove>und wenn dann halt diese Krypto schon ein bisschen auf die Zukunft ist.
+
+01:20:45.252 --> 01:20:47.892
+<v Linus Neumann>Dann passt das. Aber das machst du mit der interessanten Quelle.
+
+01:20:49.199 --> 01:20:51.972
+<v Linus Neumann>Das machst du ja nicht mit dem Gesamtinternet. Also ich möchte,
+
+01:20:52.812 --> 01:20:56.322
+<v Linus Neumann>worum es mir mit dem Argument geht.
+
+01:20:56.322 --> 01:20:58.614
+<v Tim Pritlove>Ist Du willst die Massenpanik jetzt verhindern.
+
+01:20:59.372 --> 01:20:59.937
+<v Linus Neumann>Du kannst,
+
+01:21:01.771 --> 01:21:08.200
+<v Linus Neumann>Also, für Harvest Now, Decrypt Later, musst du erstmal now harvisten.
+
+01:21:09.300 --> 01:21:13.890
+<v Linus Neumann>Und das ist auch gar nicht so einfach, weil die Daten sind ja verschlüsselt.
+
+01:21:13.890 --> 01:21:15.738
+<v Linus Neumann>Du weißt ja gar nicht, ob das interessant ist.
+
+01:21:17.108 --> 01:21:22.230
+<v Linus Neumann>Du müsstest also erstmal, oder du musst, nicht du müsstest, du musst erstmal
+
+01:21:22.230 --> 01:21:28.341
+<v Linus Neumann>sagen, wo erwarte ich denn einen Datenstrom, den ich knacken möchte?
+
+01:21:29.653 --> 01:21:34.490
+<v Linus Neumann>Und wie grenze ich den möglichst so ein, dass ich da nicht am Ende 180.000 Millionen
+
+01:21:34.490 --> 01:21:40.400
+<v Linus Neumann>Katzenfotos habe, sondern wirklich das, was interessiert.
+
+01:21:41.794 --> 01:21:42.283
+<v Linus Neumann>Und.
+
+01:21:45.029 --> 01:21:51.066
+<v Linus Neumann>Wenn ich davon ausgehe, dass ich das in zehn Jahren erst verschlüsseln kann,
+
+01:21:51.311 --> 01:21:53.493
+<v Linus Neumann>dass es sich immer noch für mich lohnt,
+
+01:21:54.381 --> 01:22:00.377
+<v Linus Neumann>das zu machen, mit anderen Worten, diese Information ist auch in zehn Jahren noch wertvoll.
+
+01:22:00.795 --> 01:22:04.624
+<v Linus Neumann>Und zwar, die ist in zehn Jahren noch so wertvoll, dass es sich jetzt lohnt,
+
+01:22:04.624 --> 01:22:09.428
+<v Linus Neumann>massenhaft die Scheiße wegzuspeichern, zu katalogisieren, um sie dann irgendwann einmal zu knacken.
+
+01:22:11.000 --> 01:22:17.606
+<v Linus Neumann>Während ich gleichzeitig sage, Das ist der beste und einzige Weg, den ich habe.
+
+01:22:19.238 --> 01:22:23.094
+<v Linus Neumann>Und ich habe keine andere Handlungsmöglichkeit heute, an diese Information zu
+
+01:22:23.094 --> 01:22:28.323
+<v Linus Neumann>kommen, die so wertvoll ist, dass sie es in zehn Jahren immer noch für mich ist.
+
+01:22:29.430 --> 01:22:33.464
+<v Linus Neumann>Und die meisten Informationen, für die meisten Informationen würde ich sagen,
+
+01:22:33.464 --> 01:22:37.731
+<v Linus Neumann>die haben auf jeden Fall eine, deren Wert unterliegt einer Inflation.
+
+01:22:39.374 --> 01:22:44.574
+<v Linus Neumann>Und für die Informationen, wo du sagen würdest, was selbst in zehn Jahren unterliegen,
+
+01:22:45.914 --> 01:22:47.414
+<v Linus Neumann>ist die Inflation immer noch so.
+
+01:22:49.714 --> 01:22:55.304
+<v Linus Neumann>Spannend. In zehn Jahren ist das noch spannend für mich. Warum würdest du nicht
+
+01:22:55.304 --> 01:23:00.504
+<v Linus Neumann>innerhalb dieser zehn Jahre auch alles andere versuchen, da dran zu kommen?
+
+01:23:00.853 --> 01:23:04.694
+<v Linus Neumann>Beispielsweise, keine Ahnung, irgendeine nette Lady da hinschicken und das so
+
+01:23:04.694 --> 01:23:06.907
+<v Linus Neumann>machen, wie du mit Jensen Wang gemacht hast.
+
+01:23:07.168 --> 01:23:13.604
+<v Linus Neumann>Also du musst ja immer überlegen, was sind die anderen Möglichkeiten, die ich habe.
+
+01:23:13.604 --> 01:23:19.446
+<v Linus Neumann>Und ich würde davon ausgehen, dass das Harvest Now Decrypt Later eigentlich,
+
+01:23:21.135 --> 01:23:25.914
+<v Linus Neumann>sagen wir mal, nur dann sinnvoll ist, wenn du sagst, die Informationen bringen
+
+01:23:25.914 --> 01:23:27.461
+<v Linus Neumann>mir in 10, 15 Jahren immer noch was.
+
+01:23:28.756 --> 01:23:32.111
+<v Linus Neumann>Das heißt, diesen Aufwand zu betreiben lohnt sich.
+
+01:23:35.397 --> 01:23:39.257
+<v Linus Neumann>Und du entweder sagst, ich betreibe auch jeden anderen Aufwand,
+
+01:23:39.257 --> 01:23:46.792
+<v Linus Neumann>um dran zu kommen, oder jeder andere Aufwand, dran zu kommen, bringt mir nichts.
+
+01:23:47.737 --> 01:23:50.275
+<v Linus Neumann>Ich finde keinen anderen Weg, an diese Information zu kommen.
+
+01:23:50.490 --> 01:23:56.097
+<v Linus Neumann>Sagen wir irgendeine militärische Funkverbindung, eine geheime Funkverbindung oder sowas.
+
+01:23:57.334 --> 01:24:01.487
+<v Linus Neumann>Nur dann würdest du das tun. Also nur dann ist es ökonomisch sinnvoll.
+
+01:24:01.487 --> 01:24:05.762
+<v Linus Neumann>Bis dahin, in diesen 10, 15 Jahren, wirst du auch alle anderen Wege gehen.
+
+01:24:06.267 --> 01:24:09.487
+<v Linus Neumann>Und wenn jetzt die Leute sagen, ja, Harvest Now, Decrypt Later ist unser größtes
+
+01:24:09.487 --> 01:24:16.647
+<v Linus Neumann>Problem, dann würde ich sagen, dann vergesst ihr wahrscheinlich,
+
+01:24:16.647 --> 01:24:18.783
+<v Linus Neumann>dass ihr gerade noch ein ganz anderes habt.
+
+01:24:19.375 --> 01:24:24.205
+<v Linus Neumann>Weil wenn deine Informationen von Harvest Now, Decrypt Later bedroht sind,
+
+01:24:24.472 --> 01:24:28.314
+<v Linus Neumann>dann sind sie heute von noch ganz anderen Angriffen bedroht,
+
+01:24:28.703 --> 01:24:31.237
+<v Linus Neumann>die du dich heute verteidigen musst.
+
+01:24:31.277 --> 01:24:31.663
+<v Tim Pritlove>Ja.
+
+01:24:35.499 --> 01:24:40.334
+<v Linus Neumann>Kurz noch zu den Coins, um das wenigstens kurz zu Ende zu erklären.
+
+01:24:40.334 --> 01:24:43.024
+<v Linus Neumann>Ich hatte ja gerade schon gesagt, Signaturen,
+
+01:24:48.204 --> 01:24:54.255
+<v Linus Neumann>das Signieren einer beispielsweise Willensbekundung oder auch eines Softwarepaketes, dass sehr viel,
+
+01:24:55.924 --> 01:25:01.334
+<v Linus Neumann>also eigentlich alles, was wir an Vertrauensankern in Computern und in Software
+
+01:25:01.334 --> 01:25:03.926
+<v Linus Neumann>haben, ist immer mit Signaturen am Ende gesichert.
+
+01:25:04.964 --> 01:25:08.454
+<v Linus Neumann>Und so funktioniert auch eine, nehmen wir das klassische Beispiel,
+
+01:25:08.454 --> 01:25:12.877
+<v Linus Neumann>Bitcoin-Transaktion. Eine Bitcoin-Transaktion ist, ich schreibe.
+
+01:25:17.376 --> 01:25:21.254
+<v Linus Neumann>In die Blockchain rein eine Willensbekundung.
+
+01:25:21.491 --> 01:25:26.264
+<v Linus Neumann>Und diese Willensbekundung ist, ich möchte, dass von meinem Geld irgendwas an
+
+01:25:26.264 --> 01:25:28.183
+<v Linus Neumann>diese andere Adresse geht.
+
+01:25:29.118 --> 01:25:37.790
+<v Linus Neumann>Und angenommen, diese Signaturen könnten gefälscht werden, dann sind auch deine Bitcoins weg.
+
+01:25:39.474 --> 01:25:44.124
+<v Linus Neumann>Und was da jetzt gerade, das fand ich auch durchaus, also wirklich ganz interessant,
+
+01:25:44.890 --> 01:25:49.975
+<v Linus Neumann>was du halt massenhaft gesehen hast, die Bitcoin, die Wallet-Adressen,
+
+01:25:50.370 --> 01:25:55.060
+<v Linus Neumann>die haben quasi große Mengen Bitcoins an Wallets gesendet,
+
+01:25:57.569 --> 01:26:01.464
+<v Linus Neumann>von die noch nie eine Transaktion gemacht hatten. Mit anderen Worten,
+
+01:26:01.782 --> 01:26:07.614
+<v Linus Neumann>der tatsächliche Public-Key und Private-Key, mit dem diese Wallet-Adresse auch
+
+01:26:07.614 --> 01:26:11.838
+<v Linus Neumann>wiederum signiert, ist gar nicht öffentlich.
+
+01:26:12.778 --> 01:26:18.838
+<v Linus Neumann>Und dadurch war quasi der Versuch zu verhindern, dass wenn jetzt irgendwo irgendwas fällt…,
+
+01:26:20.916 --> 01:26:26.371
+<v Linus Neumann>dass jemand in der Lage ist, dann diese große Summe Bitcoin,
+
+01:26:26.371 --> 01:26:30.243
+<v Linus Neumann>also wenn du jetzt in der Lage wärst, Bitcoin-Schlüsse zu knacken,
+
+01:26:31.281 --> 01:26:34.707
+<v Linus Neumann>dann würdest du natürlich ein Wallet nehmen, wo relativ viel Guthaben drauf ist.
+
+01:26:35.189 --> 01:26:40.441
+<v Linus Neumann>Und wenn von diesem Wallet aber noch nicht mal der öffentliche Schlüssel bekannt
+
+01:26:40.441 --> 01:26:43.301
+<v Linus Neumann>ist, dann hast du natürlich.
+
+01:26:46.508 --> 01:26:50.990
+<v Linus Neumann>Die Angriffsfläche verringert für den Fall, dass sich Wege finden,
+
+01:26:51.280 --> 01:26:55.617
+<v Linus Neumann>wie man aus dem Öffentlichen auf den privaten Schlüssel schließen kann.
+
+01:26:55.878 --> 01:26:57.242
+<v Linus Neumann>Ich finde es aber gleichzeitig,
+
+01:26:59.245 --> 01:27:09.020
+<v Linus Neumann>würde ich sagen, dass wenn ein Bitcoin-Schlüsselpaar geknackt wird,
+
+01:27:09.160 --> 01:27:13.386
+<v Linus Neumann>also wirklich kryptografisch geknackt wird, dann ist dein Problem nicht das eine Wallet.
+
+01:27:13.925 --> 01:27:17.581
+<v Linus Neumann>Dein Problem ist, dass Bitcoin dann nichts mehr wert ist. Also wenn du das jetzt
+
+01:27:17.581 --> 01:27:20.931
+<v Linus Neumann>machen würdest, sagen wir mal keine Ahnung, nimmst du das initiale Wallet da
+
+01:27:20.931 --> 01:27:24.371
+<v Linus Neumann>von Satoshi Nakamoto, weil das ist auf jeden Fall ganz gut was wert,
+
+01:27:24.371 --> 01:27:25.348
+<v Linus Neumann>da sind ja ein paar Bitcoins drin.
+
+01:27:26.393 --> 01:27:29.371
+<v Linus Neumann>Und jetzt gehst du hin und knackst, dir gelingt es den Schlüssel zu knacken.
+
+01:27:29.371 --> 01:27:31.002
+<v Linus Neumann>Und jetzt verfügst du über diese Bitcoins.
+
+01:27:32.338 --> 01:27:36.061
+<v Linus Neumann>Ja, was machst du denn jetzt? Jetzt hast du ein Problem, du hast erstens eine
+
+01:27:36.061 --> 01:27:37.295
+<v Linus Neumann>riesige Menge Bitcoins,
+
+01:27:38.661 --> 01:27:42.751
+<v Linus Neumann>das ist schon mal ein Problem, das andere Problem ist, die sind nichts mehr
+
+01:27:42.751 --> 01:27:46.415
+<v Linus Neumann>wert, weil keiner mehr in Bitcoin vertrauen wird, das System,
+
+01:27:46.653 --> 01:27:52.138
+<v Linus Neumann>das Vertrauen in das System bricht zusammen und das glaube ich, das wäre die viel,
+
+01:27:55.721 --> 01:27:59.641
+<v Linus Neumann>dringendere Konsequenz, insofern macht es auch wahrscheinlich wenig Sinn,
+
+01:27:59.641 --> 01:28:03.691
+<v Linus Neumann>sein Geld jetzt in irgendwelche andere Wallets zu legen, weil wenn das Vertrauen
+
+01:28:03.691 --> 01:28:09.881
+<v Linus Neumann>an Bitcoin in dem Ausmaß erschüttert wird, dann kannst du deine Coins auch egal.
+
+01:28:10.541 --> 01:28:11.550
+<v Tim Pritlove>Egal wie die heißen.
+
+01:28:14.941 --> 01:28:15.821
+<v Linus Neumann>Aber deswegen war mir das,
+
+01:28:18.039 --> 01:28:20.140
+<v Linus Neumann>wichtig, mal ein bisschen darüber zu sprechen.
+
+01:28:22.609 --> 01:28:29.337
+<v Linus Neumann>Ich muss selber sagen, dass ich es immer faszinierend fand und finde,
+
+01:28:32.251 --> 01:28:36.488
+<v Linus Neumann>dass es diesen öffentlichen und den privaten Schlüsse gibt, du nicht von dem
+
+01:28:36.488 --> 01:28:39.617
+<v Linus Neumann>einen auf das andere schließen kannst, aber mit dem einen,
+
+01:28:41.817 --> 01:28:45.028
+<v Linus Neumann>eine mathematische Operation, die mit dem anderen durchgeführt wurde,
+
+01:28:45.028 --> 01:28:48.948
+<v Linus Neumann>verifizieren kannst. Also diese Signatur ist echt, ich weiß,
+
+01:28:48.948 --> 01:28:50.978
+<v Linus Neumann>dass sie echt ist, aber ich kenne den privaten Schlüssel nicht,
+
+01:28:50.978 --> 01:28:53.567
+<v Linus Neumann>hier kann man sehen, dass sie mithilfe dieses privaten Schlüssels gemacht wurde,
+
+01:28:53.845 --> 01:28:56.298
+<v Linus Neumann>aber ich komme in Gottes Namen nicht dahin.
+
+01:28:59.638 --> 01:29:05.818
+<v Linus Neumann>Und ich sage mal, es wäre für die IT-Sicherheit sehr gut, wenn die grundsätzliche
+
+01:29:05.818 --> 01:29:10.338
+<v Linus Neumann>Möglichkeit von asymmetrischer Kryptografie in irgendeiner Weise erhalten bleibt.
+
+01:29:10.778 --> 01:29:15.988
+<v Tim Pritlove>Das wäre schon ein echtes Drama. Wenn das auf einmal nicht mehr funktionieren
+
+01:29:15.988 --> 01:29:21.478
+<v Tim Pritlove>würde, dann hätten wir wirklich ein Problem. Dann ist einfach wirklich kaum
+
+01:29:21.838 --> 01:29:24.187
+<v Tim Pritlove>zu sagen, dann bricht eigentlich alles zusammen.
+
+01:29:26.238 --> 01:29:27.960
+<v Linus Neumann>Das wäre wirklich schlecht, ja.
+
+01:29:29.765 --> 01:29:34.369
+<v Tim Pritlove>Naja, noch ist nicht so weit, Leute. Noch ist nicht so weit.
+
+01:29:34.926 --> 01:29:39.778
+<v Linus Neumann>Und alles, was wir gerade besprochen haben, bezieht sich eigentlich nur auf
+
+01:29:39.778 --> 01:29:46.288
+<v Linus Neumann>die asymmetrische Kryptografie, der eben in der Anwendung von Kryptografie so
+
+01:29:46.288 --> 01:29:48.916
+<v Linus Neumann>eine unglaubliche Bedeutung zukommt.
+
+01:29:49.299 --> 01:29:54.268
+<v Linus Neumann>Die tatsächlichen, also nur um das kurz der Vollständigkeit halber zu erwähnen,
+
+01:29:54.268 --> 01:29:56.738
+<v Linus Neumann>weil sonst natürlich bei den vielen Vereinfachungen, die ich gerade gemacht
+
+01:29:56.738 --> 01:30:01.058
+<v Linus Neumann>habe, auch zurecht Kommentare kommen, der tatsächliche Datenstrom ist in der
+
+01:30:01.058 --> 01:30:02.459
+<v Linus Neumann>Regel symmetrisch verschlüsselt,
+
+01:30:03.598 --> 01:30:08.238
+<v Linus Neumann>also mit einem Krypto-Algorithmus, wo ein einmaliger Key reinkommt und dann
+
+01:30:08.238 --> 01:30:10.313
+<v Linus Neumann>hast du eine symmetrische Verschlüsselung,
+
+01:30:11.598 --> 01:30:13.175
+<v Linus Neumann>was weiß ich, AES oder hast du nicht gesehen?
+
+01:30:16.360 --> 01:30:20.854
+<v Linus Neumann>Die asymmetrische Verschlüsselung verschlüsselt nur diesen Schlüssel,
+
+01:30:21.694 --> 01:30:27.913
+<v Linus Neumann>um ihn dann nachher in einer symmetrischen Verschlüsselung anzuwenden.
+
+01:30:28.440 --> 01:30:32.776
+<v Linus Neumann>Das nur der Vollständigkeit halber.
+
+01:30:35.912 --> 01:30:39.581
+<v Linus Neumann>Ja, Kryptokalypse, Tim, mal nächste Woche.
+
+01:30:41.763 --> 01:30:44.711
+<v Tim Pritlove>Ja, hat man auch nicht auf der Bingo-Karte.
+
+01:30:47.449 --> 01:30:50.929
+<v Linus Neumann>Ich finde schon die mathematischen,
+
+01:30:53.918 --> 01:30:59.219
+<v Linus Neumann>oder auch die theoretischen mathematischen Gefüge hinter Kryptografie dann doch
+
+01:30:59.219 --> 01:31:02.889
+<v Linus Neumann>sehr spannend und diese Idee mit dem, oder allein der Gedanke,
+
+01:31:02.889 --> 01:31:05.369
+<v Linus Neumann>du kannst nach allem menschlichen Ermessen gibt,
+
+01:31:06.189 --> 01:31:10.108
+<v Linus Neumann>es keine mathematische Operation oder keinen Algorithmus, der das rückgängig
+
+01:31:10.434 --> 01:31:12.013
+<v Linus Neumann>machen kann, effizient, aber ich kann es,
+
+01:31:13.474 --> 01:31:17.787
+<v Linus Neumann>nicht, Ich kann es nicht abschließend beweisen, nach allem, was wir über die Mathematik wissen.
+
+01:31:18.216 --> 01:31:22.109
+<v Linus Neumann>Und es wäre natürlich schon sehr, es wäre auf jeden Fall, sag ich mal,
+
+01:31:26.509 --> 01:31:31.109
+<v Linus Neumann>ein, wie nennt man das denn, ein Oha-Moment, wenn jetzt Claude sagt,
+
+01:31:31.449 --> 01:31:33.716
+<v Linus Neumann>wissen wir was? Guck mal hier.
+
+01:31:35.597 --> 01:31:39.236
+<v Linus Neumann>Das wäre, dann wäre auf jeden Fall was los.
+
+01:31:39.916 --> 01:31:44.321
+<v Linus Neumann>Da würde ich sogar sagen, da gäbe es dann auch einen Vortrag drüber beim Kongress.
+
+01:31:46.770 --> 01:31:48.303
+<v Linus Neumann>Wenn eine Krypto geknackt wird.
+
+01:31:48.680 --> 01:31:51.374
+<v Linus Neumann>Da kann man auch einen Latebreaker reinlassen. Findest du nicht auch?
+
+01:31:54.215 --> 01:31:54.717
+<v Tim Pritlove>Juti.
+
+01:31:55.483 --> 01:31:57.625
+<v Linus Neumann>Das war der, ich, Kongress, Tim, das war die Überleitung.
+
+01:31:57.625 --> 01:31:59.505
+<v Tim Pritlove>Achso. Ja, Entschuldigung.
+
+01:31:59.505 --> 01:32:00.455
+<v Linus Neumann>Ich gucke den erwartungsvoll an.
+
+01:32:00.995 --> 01:32:05.491
+<v Tim Pritlove>Du hast jetzt so einen Monolog gehalten, da muss ich erstmal meine Systeme wieder hochfahren.
+
+01:32:06.606 --> 01:32:08.150
+<v Linus Neumann>Für den Tim war das alles kryptisch.
+
+01:32:09.395 --> 01:32:12.514
+<v Tim Pritlove>Ja, Kongress findet statt. Es gibt einen Fahrplan.
+
+01:32:13.942 --> 01:32:14.785
+<v Linus Neumann>Ist er jetzt öffentlich?
+
+01:32:14.785 --> 01:32:17.901
+<v Tim Pritlove>Unter fahrplan-events. ccc.de.
+
+01:32:18.232 --> 01:32:18.987
+<v Linus Neumann>Ja.
+
+01:32:19.755 --> 01:32:24.420
+<v Tim Pritlove>Man kann leider nicht thematisch suchen, aber immerhin sieht es halbwegs schick aus.
+
+01:32:26.655 --> 01:32:28.129
+<v Linus Neumann>Was kannst du nicht thematisch suchen?
+
+01:32:29.285 --> 01:32:32.975
+<v Tim Pritlove>Man kann jetzt nicht bestimmte Gruppen ausblenden, einblenden,
+
+01:32:34.886 --> 01:32:40.395
+<v Tim Pritlove>Tracks oder was auch immer, aber ich hoffe, dass es da bald wieder schöne Software,
+
+01:32:41.115 --> 01:32:45.823
+<v Tim Pritlove>gibt für die Endgeräte, die einem das dann ermöglicht, aber jetzt auf der Webseite,
+
+01:32:46.189 --> 01:32:47.553
+<v Tim Pritlove>sehe ich da keine Möglichkeit.
+
+01:32:48.000 --> 01:32:53.315
+<v Linus Neumann>Okay, aber das ist ja eine nur ein Renderer von,
+
+01:32:55.315 --> 01:32:56.795
+<v Linus Neumann>dem Sagenrum Schedule Xml.
+
+01:32:56.935 --> 01:32:58.555
+<v Tim Pritlove>Das geben wir jetzt dann vielleicht ein bisschen einfacher machen,
+
+01:32:58.555 --> 01:33:03.295
+<v Tim Pritlove>aber es auch nicht anhört auf, dass man das auf so einer Webseite irgendwie ganz gut machen kann.
+
+01:33:03.755 --> 01:33:06.595
+<v Tim Pritlove>Ich bin schon mit groß sind und Platz hat für User.
+
+01:33:06.595 --> 01:33:12.015
+<v Linus Neumann>Oh je, oh je. Du kannst es doch einfach mal Vibe coden, dann machst du einen
+
+01:33:12.015 --> 01:33:14.365
+<v Linus Neumann>Pull-Request auf Codeberg.
+
+01:33:14.365 --> 01:33:15.834
+<v Tim Pritlove>Ha, ha, ha, ha, ha.
+
+01:33:22.057 --> 01:33:22.095
+<v Tim Pritlove>Mhm.
+
+01:33:25.149 --> 01:33:27.349
+<v Linus Neumann>Ja, aber da könnt ihr euch schon mal umschauen, was ihr da,
+
+01:33:29.649 --> 01:33:30.282
+<v Linus Neumann>sehen wollt.
+
+01:33:32.469 --> 01:33:37.739
+<v Linus Neumann>Es gibt Unmengen an Vorträgen und auch Speakerinnen und natürlich auch sehr
+
+01:33:37.739 --> 01:33:43.564
+<v Linus Neumann>viele Leute, die ihr hier als Hörerinnen des Podcasts auch schon bei uns erlebt habt.
+
+01:33:45.352 --> 01:33:52.115
+<v Linus Neumann>Sei es Anke Domscheit-Berg, Anne Semsrott und die sind jetzt nur bei A angefangen. Bianca Kastel,
+
+01:33:54.649 --> 01:34:01.542
+<v Linus Neumann>Camilla Troncoso, die wir in dem ganzen Privacy-Bereich und Corona-Contact-Tracing,
+
+01:34:02.509 --> 01:34:03.719
+<v Linus Neumann>immer wieder behandelt haben.
+
+01:34:03.719 --> 01:34:07.899
+<v Linus Neumann>Christopher Kunz war ja erst vor kurzem noch bei uns in der Sendung.
+
+01:34:07.899 --> 01:34:12.257
+<v Linus Neumann>Daniel Domscheit-Berg, Elena, sorry.
+
+01:34:13.708 --> 01:34:18.433
+<v Linus Neumann>Elenos von der LNP 500.
+
+01:34:19.879 --> 01:34:25.858
+<v Linus Neumann>Enno Lenzer hatten wir noch gar nicht in der Sendung. Der wird sicherlich auch sehr vielen bekannt.
+
+01:34:26.444 --> 01:34:28.697
+<v Tim Pritlove>Den hatte ich schon in UKW auf jeden Fall.
+
+01:34:28.859 --> 01:34:35.219
+<v Linus Neumann>Stimmt, in UKW hast du den regelmäßig. Felix Domke wird ja hier immer regelmäßig.
+
+01:34:35.219 --> 01:34:37.429
+<v Linus Neumann>Er war noch nicht in der Sendung. Ich versuche uns jetzt mal.
+
+01:34:40.452 --> 01:34:44.969
+<v Linus Neumann>Hauptsächlich auf Sendungsgäste zu beziehen. Aber einer der Vorträge,
+
+01:34:44.969 --> 01:34:49.670
+<v Linus Neumann>die mir, ich war ja in dem Programmkomitee für Security,
+
+01:34:51.086 --> 01:34:56.849
+<v Linus Neumann>einer der Vorträge, auf die ich da sehr gespannt bin, ist auf jeden Fall von Gabriella Burg über,
+
+01:34:59.429 --> 01:35:00.003
+<v Linus Neumann>quasi.
+
+01:35:02.785 --> 01:35:09.692
+<v Linus Neumann>LLMs in Security Research, aber eben mit den,
+
+01:35:10.863 --> 01:35:17.202
+<v Linus Neumann>Local- und Open-Source- und Open-Weight-Modellen und dem ganzen Umgang damit
+
+01:35:17.202 --> 01:35:23.135
+<v Linus Neumann>und wer weiß, seit wie vielen Jahrzehnten Gabriela sich mit,
+
+01:35:23.952 --> 01:35:27.906
+<v Linus Neumann>Coding, Code Security, IT Security auseinandersetzt und,
+
+01:35:29.972 --> 01:35:35.402
+<v Linus Neumann>davon, glaube ich, sehr gespannt sein. Kai Biermann, mit dem ich ja auch schon
+
+01:35:35.402 --> 01:35:36.870
+<v Linus Neumann>mal einen Vortrag gehalten habe.
+
+01:35:37.217 --> 01:35:41.833
+<v Linus Neumann>Kantorkel, auch lange nicht mehr in der Sendung gewesen, müssen wir mal wieder einladen.
+
+01:35:42.118 --> 01:35:46.089
+<v Linus Neumann>Katharina Nokun, Khaleesi, ich mache auch einen kleinen.
+
+01:35:46.738 --> 01:35:50.222
+<v Linus Neumann>Dann haben wir Markus Beckedahl, Martin Schiersig war ja auch schon bei uns
+
+01:35:50.222 --> 01:35:51.792
+<v Linus Neumann>in der Sendung. Martin und,
+
+01:35:54.001 --> 01:35:56.426
+<v Linus Neumann>Bianca natürlich beide zu,
+
+01:35:58.783 --> 01:36:02.035
+<v Linus Neumann>ID-Thematiken. Ja, wir kriegen jetzt alles schön.
+
+01:36:02.464 --> 01:36:06.032
+<v Linus Neumann>Übrigens auch kryptografische Identitäten, wenn wir mal schauen,
+
+01:36:06.753 --> 01:36:14.618
+<v Linus Neumann>was da so zu sagen ist. Steini hat ein Auto zerforscht.
+
+01:36:15.339 --> 01:36:17.332
+<v Tim Pritlove>Das, ja, das wird's.
+
+01:36:18.044 --> 01:36:19.952
+<v Linus Neumann>Open Source Auto jetzt.
+
+01:36:19.952 --> 01:36:26.148
+<v Tim Pritlove>Jetzt schon den Talk, dein Auto, dein Recht auf Reparatur und Privatsphäre, das ist irre.
+
+01:36:26.280 --> 01:36:28.512
+<v Linus Neumann>Das wird sicherlich super.
+
+01:36:31.510 --> 01:36:31.872
+<v Linus Neumann>Denn,
+
+01:36:35.411 --> 01:36:37.841
+<v Linus Neumann>Svea Windwehr sollte man auch erwähnen. Die war auch noch nicht bei uns in der
+
+01:36:37.841 --> 01:36:40.691
+<v Linus Neumann>Sendung wieder, aber sicherlich bald mal bei uns in der Sendung sein.
+
+01:36:41.311 --> 01:36:44.862
+<v Linus Neumann>Die behandelt mit Khaleesi zusammen den Kids Act.
+
+01:36:45.477 --> 01:36:51.341
+<v Linus Neumann>Thomas, natürlich Thomas Lohninger, er ist vor kurzem bei uns in der Sendung
+
+01:36:51.341 --> 01:36:54.132
+<v Linus Neumann>gewesen. Natürlich wird er auch wieder dort sein.
+
+01:36:54.620 --> 01:36:59.728
+<v Linus Neumann>Und dann gibt es einen Vortrag sogar schon an Tag 1.
+
+01:37:00.599 --> 01:37:05.051
+<v Linus Neumann>Haben wir Dude gemacht. What did we do?
+
+01:37:05.511 --> 01:37:12.031
+<v Linus Neumann>Das ist dann so der Talk zu ein Jahr Digital Independence Day.
+
+01:37:12.531 --> 01:37:14.518
+<v Linus Neumann>Es ist ja noch nicht einmal ein Jahr her.
+
+01:37:16.450 --> 01:37:21.677
+<v Linus Neumann>Dass Marc-Uwe Kling und die Chaos-Community, ganz viele Leute auf die Bühne
+
+01:37:21.677 --> 01:37:25.553
+<v Linus Neumann>gekommen, die zum Digital Independence Day aufgerufen haben.
+
+01:37:25.959 --> 01:37:36.087
+<v Linus Neumann>Und ich muss sagen, wirklich krass, was da entstanden ist in so kurzer Zeit.
+
+01:37:36.087 --> 01:37:44.221
+<v Linus Neumann>Wir haben gerade heute uns nochmal auch angeschaut, was da alles,
+
+01:37:44.512 --> 01:37:48.064
+<v Linus Neumann>also was da so passiert ist. Wir haben.
+
+01:37:50.531 --> 01:37:55.442
+<v Linus Neumann>Wir können uns nur ganz kurz raussuchen, ja, steht das hier überhaupt? Ja, genau,
+
+01:37:57.550 --> 01:38:07.968
+<v Linus Neumann>1950 Digital Independence Day Veranstaltungen haben einfach nur in 2026 stattgefunden.
+
+01:38:08.572 --> 01:38:14.023
+<v Linus Neumann>Und die wurden ausgerichtet von 426 unterschiedlichen Gruppen.
+
+01:38:15.950 --> 01:38:21.610
+<v Linus Neumann>Das ist schon, also das ist heftig. Das finde ich wirklich krass.
+
+01:38:22.452 --> 01:38:33.267
+<v Linus Neumann>Und ich bin sehr gespannt auf den Vortrag von Uhu, Specht und Alex Tonn über
+
+01:38:33.267 --> 01:38:37.117
+<v Linus Neumann>eben die Erfahrung damit. Es gibt dann auch ein Assembly,
+
+01:38:39.337 --> 01:38:46.077
+<v Linus Neumann>in dem Seabase-Kontext, wo sich dann die DIT-Community trifft und das muss ich
+
+01:38:46.077 --> 01:38:47.777
+<v Linus Neumann>sagen, finde ich dann wirklich doch,
+
+01:38:49.526 --> 01:38:56.537
+<v Linus Neumann>recht beeindruckend, was da von so unglaublich vielen Menschen in diesem Jahr,
+
+01:38:57.057 --> 01:38:59.837
+<v Linus Neumann>hochgezogen und geleistet wurde.
+
+01:39:00.157 --> 01:39:03.197
+<v Linus Neumann>Die, der ist in Hamburg, hatte ich ja auch erwähnt und das,
+
+01:39:05.797 --> 01:39:14.817
+<v Linus Neumann>macht ja dann doch Freude, wenn man da mal so sieht, was da für eine Energie sich gebündelt hat.
+
+01:39:18.335 --> 01:39:20.042
+<v Tim Pritlove>Ja, soviel zum Kongress.
+
+01:39:22.405 --> 01:39:24.628
+<v Tim Pritlove>Dann haben wir noch unseren dritten Salon.
+
+01:39:25.330 --> 01:39:25.649
+<v Linus Neumann>Ja.
+
+01:39:26.044 --> 01:39:31.309
+<v Tim Pritlove>An diesem kommenden Sonntag. Genau, wir nehmen ja heute am Freitag auf.
+
+01:39:31.309 --> 01:39:36.616
+<v Tim Pritlove>Und am Sonntag ein Ticket gibt es noch, habe ich gerade gesehen.
+
+01:39:36.738 --> 01:39:37.138
+<v Linus Neumann>Was?
+
+01:39:37.370 --> 01:39:41.859
+<v Tim Pritlove>Ja, also falls jemand noch dabei sein möchte.
+
+01:39:41.859 --> 01:39:46.749
+<v Linus Neumann>Ja, stimmt, aber da hast du doch wieder die Teilnehmerinnenzahl hochgeschraubt.
+
+01:39:46.759 --> 01:39:53.967
+<v Linus Neumann>Weil ich war überrascht, wie hoch es, also ich glaube, da stand jetzt irgendwie über 25.
+
+01:39:54.721 --> 01:39:55.929
+<v Tim Pritlove>Ja, 30 war das Limit.
+
+01:39:55.929 --> 01:39:57.059
+<v Linus Neumann>Achso, oh, okay.
+
+01:40:00.124 --> 01:40:00.819
+<v Tim Pritlove>Kannst mal sehen.
+
+01:40:00.819 --> 01:40:03.044
+<v Linus Neumann>Also einen noch, müsste alleine kommen.
+
+01:40:06.499 --> 01:40:12.767
+<v Tim Pritlove>Genau, oder eine Mail schreiben. Gut, ich denke, das war's für heute.
+
+01:40:14.759 --> 01:40:17.259
+<v Linus Neumann>Sehen wir, schaffen wir noch eine Sendung vorm Kongress?
+
+01:40:17.259 --> 01:40:21.417
+<v Tim Pritlove>An mir wird es nicht scheitern, Linus.
+
+01:40:22.177 --> 01:40:30.159
+<v Linus Neumann>Da bin ich gespannt. Na, dann versuchen wir das. Da bin ich mal gespannt, ob wir vielleicht am 15.
+
+01:40:30.298 --> 01:40:31.939
+<v Tim Pritlove>Keine Termine in der Sendung.
+
+01:40:35.419 --> 01:40:38.639
+<v Tim Pritlove>Wir gucken mal. Okay, Leute, das war's von uns.
+
+01:40:39.499 --> 01:40:44.271
+<v Tim Pritlove>Viel Spaß am Gerät und dann bis zum nächsten Mal. Ciao, ciao.

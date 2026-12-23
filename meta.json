@@ -1,6 +1,13 @@
 {
   "episodes": [
     {
+      "number": 567,
+      "title": "LNP567 Ausreichend deutsch",
+      "url": "https://logbuch-netzpolitik.de/lnp567-ausreichend-deutsch",
+      "date": "2026-12-23",
+      "has_transcript": true
+    },
+    {
       "number": 566,
       "title": "LNP566 Anonyme Informatiker",
       "url": "https://logbuch-netzpolitik.de/lnp566-anonyme-informatiker",
@@ -3973,15 +3980,15 @@
   "speakers": [
     {
       "name": "Linus Neumann",
-      "cue_count": 236307
+      "cue_count": 236916
     },
     {
       "name": "Tim Pritlove",
-      "cue_count": 138137
+      "cue_count": 138337
     },
     {
       "name": "Thomas Lohninger",
-      "cue_count": 23253
+      "cue_count": 24038
     },
     {
       "name": "Andre Meister",

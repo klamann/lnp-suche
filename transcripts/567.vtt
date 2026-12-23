@@ -1,0 +1,4790 @@
+WEBVTT
+
+NOTE
+Podcast: Logbuch:Netzpolitik
+Episode: LNP567 Ausreichend deutsch
+Publishing Date: 2026-12-23T05:02:34+01:00
+Podcast URL: https://logbuch-netzpolitik.de
+Episode URL: https://logbuch-netzpolitik.de/lnp567-ausreichend-deutsch
+
+00:00:00.858 --> 00:00:02.013
+<v Tim Pritlove>Guten Morgen, Linus.
+
+00:00:02.350 --> 00:00:03.314
+<v Linus Neumann>Guten Morgen, Tim.
+
+00:00:04.115 --> 00:00:08.416
+<v Tim Pritlove>Du, jetzt kommt Weihnachten, da kann man nichts einkaufen. Hast du Vorräte angelegt?
+
+00:00:09.078 --> 00:00:12.584
+<v Linus Neumann>Drei Monate, IPs und Ports ohne Ende.
+
+00:00:34.637 --> 00:00:41.215
+<v Tim Pritlove>Logbuch Netzpolitik Nummer 567 vom 21. Dezember 2026 und das ist dann jetzt
+
+00:00:41.215 --> 00:00:44.216
+<v Tim Pritlove>wirklich die letzte Sendung dieses Jahres.
+
+00:00:44.680 --> 00:00:51.234
+<v Tim Pritlove>Weihnachten steht vor der Tür und was für Daten hast du denn so zurückgelegt, Linus?
+
+00:00:53.165 --> 00:00:55.384
+<v Linus Neumann>Einfach nur immer so die privatesten.
+
+00:00:58.796 --> 00:01:01.420
+<v Tim Pritlove>Ja, welche sind das? Kannst du da mal ein bisschen genauer werden?
+
+00:01:01.530 --> 00:01:03.463
+<v Linus Neumann>Ich habe da großen Vorrat angelegt.
+
+00:01:05.805 --> 00:01:09.553
+<v Linus Neumann>Man weiß ja nie, wie man den Staat noch weiter unterstützen kann,
+
+00:01:11.725 --> 00:01:12.711
+<v Linus Neumann>in seinen Bemühungen.
+
+00:01:13.657 --> 00:01:14.905
+<v Tim Pritlove>Ja, das Staatstragende.
+
+00:01:18.539 --> 00:01:21.215
+<v Tim Pritlove>Wie heißt es in meinem Lieblingsfilm Brasil so schön? irgendwie,
+
+00:01:21.215 --> 00:01:25.885
+<v Tim Pritlove>die Leute müssen einfach mehr für ihre Verhöre bezahlen.
+
+00:01:30.085 --> 00:01:30.345
+<v Linus Neumann>Ja, ja.
+
+00:01:32.245 --> 00:01:34.305
+<v Tim Pritlove>So, wir haben Thomas mit dabei. Hallo Thomas.
+
+00:01:35.344 --> 00:01:36.627
+<v Thomas Lohninger>Hallo. Schönen Tag.
+
+00:01:37.283 --> 00:01:40.345
+<v Tim Pritlove>Genau. Ihr ahnt es schon. Wir reden über Österreich.
+
+00:01:42.647 --> 00:01:44.195
+<v Thomas Lohninger>Es gibt gute Nachrichten.
+
+00:01:44.195 --> 00:01:44.965
+<v Tim Pritlove>Ach, gute Nachrichten.
+
+00:01:44.965 --> 00:01:47.755
+<v Linus Neumann>Was weihnachtlich ist, wir haben uns gedacht, was weihnachtlich ist,
+
+00:01:47.755 --> 00:01:48.925
+<v Linus Neumann>da können wir gute Nachrichten.
+
+00:01:50.865 --> 00:01:53.804
+<v Tim Pritlove>Das verstört die Leute doch nur wenn wir über gute Nachrichten berichten.
+
+00:01:55.267 --> 00:01:57.615
+<v Linus Neumann>Ja, besser als wenn wir Last Christmas singen.
+
+00:01:59.776 --> 00:02:00.455
+<v Thomas Lohninger>Bitte nicht singen.
+
+00:02:02.412 --> 00:02:06.915
+<v Tim Pritlove>Stellt es jetzt einfach euch vor, wir würden das tun. Das ist schon schlimm genug.
+
+00:02:06.915 --> 00:02:07.315
+<v Linus Neumann>Glaube ich.
+
+00:02:11.090 --> 00:02:16.233
+<v Tim Pritlove>Ja, naja, also wollen wir anfangen?
+
+00:02:17.273 --> 00:02:22.115
+<v Linus Neumann>Ja, also ich warte darauf, dass, also wir können das ja mal ein bisschen spannend
+
+00:02:22.115 --> 00:02:23.815
+<v Linus Neumann>machen. Es gibt ja nicht oft gute Nachrichten.
+
+00:02:25.315 --> 00:02:34.879
+<v Linus Neumann>Ihr könnt ja jetzt mal raten Weihnachtsrätsel und je nachdem ob ihr jetzt recht habt oder nicht,
+
+00:02:36.214 --> 00:02:41.505
+<v Linus Neumann>müsst ihr den linke Keks essen oder den selbstgebackenen das kann ja,
+
+00:02:41.505 --> 00:02:44.985
+<v Linus Neumann>das ist bei den meistens der selbstgebackene besser, ich war aber auch schon
+
+00:02:44.985 --> 00:02:47.675
+<v Linus Neumann>bei Leuten, wo ich dann lieber den,
+
+00:02:49.421 --> 00:02:56.239
+<v Linus Neumann>den Keks gegessen habe den industriell gefertigten Zuckerkeks.
+
+00:02:58.166 --> 00:02:59.892
+<v Tim Pritlove>Der rote Keks oder der blaue Keks?
+
+00:03:04.291 --> 00:03:11.342
+<v Thomas Lohninger>Ja, also was ist passiert? Es gab in Österreich ein kleines Weihnachtswunder
+
+00:03:11.342 --> 00:03:15.512
+<v Thomas Lohninger>und zwar hat der Verfassungsgerichtshof am 18.
+
+00:03:15.512 --> 00:03:22.402
+<v Thomas Lohninger>Dezember 2026 entschieden, dass der Staatstrojaner oder Bundestrojaner,
+
+00:03:22.402 --> 00:03:27.633
+<v Thomas Lohninger>wie wir in Österreich sagen, verfassungswidrig ist und dieses Gesetz aufgehoben.
+
+00:03:28.872 --> 00:03:35.102
+<v Thomas Lohninger>Das ist der fünfte Anlauf zur Legalisierung von so einer Spionagesoftware von
+
+00:03:35.102 --> 00:03:36.938
+<v Thomas Lohninger>staatlichen Hacking in Österreich.
+
+00:03:37.547 --> 00:03:44.119
+<v Thomas Lohninger>Dieses Thema verfolgt uns schon seit 2016, wo wir den ersten Anlauf verhindern konnten.
+
+00:03:44.757 --> 00:03:52.152
+<v Thomas Lohninger>Und jetzt eben gerade wirklich den letztgültigen schon beschlossenen Gesetzestext,
+
+00:03:52.152 --> 00:03:55.878
+<v Thomas Lohninger>der eigentlich mit dem nächsten Jahr in Kraft hätte treten sollen,
+
+00:03:56.587 --> 00:03:59.501
+<v Thomas Lohninger>den hat das Gerichtshof zur Gänze aufgehoben.
+
+00:04:00.180 --> 00:04:02.112
+<v Thomas Lohninger>Und das freut uns natürlich riesig.
+
+00:04:03.052 --> 00:04:09.002
+<v Thomas Lohninger>Wir haben da schon sehr lange dran gearbeitet und es geschafft überhaupt,
+
+00:04:09.002 --> 00:04:13.552
+<v Thomas Lohninger>dass es so eine Klage gibt, die das Gesetz noch bevor es in Kraft tritt,
+
+00:04:13.552 --> 00:04:16.811
+<v Thomas Lohninger>überhaupt mal prüfen lässt auf seine Verfassungskonformität.
+
+00:04:17.583 --> 00:04:21.332
+<v Thomas Lohninger>Und das war die ganze Zeit eine Zitterpartie.
+
+00:04:21.712 --> 00:04:25.583
+<v Thomas Lohninger>Wir hatten im Juni 2026 auch eine mündliche Verhandlung.
+
+00:04:27.112 --> 00:04:32.682
+<v Thomas Lohninger>Das war gerade der Hochsommer in Wien. Es gibt im Verfassungsgericht keine Klimaanlage
+
+00:04:32.682 --> 00:04:35.288
+<v Thomas Lohninger>und es war aber bis zum Bersten voll.
+
+00:04:36.312 --> 00:04:38.192
+<v Thomas Lohninger>Es gab ganz viele kritische Nachfragen,
+
+00:04:38.732 --> 00:04:42.632
+<v Thomas Lohninger>vom Panel der RichterInnen an die Bundesregierung und auch an uns.
+
+00:04:43.230 --> 00:04:47.312
+<v Thomas Lohninger>Und ja, dann kam jetzt doch dieses relativ überraschende Urteil.
+
+00:04:47.312 --> 00:04:49.532
+<v Thomas Lohninger>Also gehofft haben wir natürlich drauf, dass wir das schaffen,
+
+00:04:49.532 --> 00:04:52.232
+<v Thomas Lohninger>aber so ganz sicher kann man sich da nie sein.
+
+00:04:53.952 --> 00:04:58.302
+<v Thomas Lohninger>Ganz wichtig ist, dass diese Aufhebung, also worum ging es umsprünglich?
+
+00:04:58.302 --> 00:05:02.496
+<v Thomas Lohninger>Das war nicht für die Strafverfolgung, sondern das war wirklich für den nachrichtendienstlichen Bereich.
+
+00:05:02.833 --> 00:05:07.652
+<v Thomas Lohninger>In Österreich gibt es seit einigen Jahren den Inlandsgeheimdienst DSN,
+
+00:05:07.652 --> 00:05:12.052
+<v Thomas Lohninger>Direktion für Staatsschutz und Nachrichtendienst und denen hätte dieses Gesetz
+
+00:05:12.052 --> 00:05:16.033
+<v Thomas Lohninger>erlaubt, gegen Terrorverdächtige und auch zur Spionageabwehr,
+
+00:05:16.792 --> 00:05:18.355
+<v Thomas Lohninger>einen Staatstrojaner einzusetzen.
+
+00:05:18.913 --> 00:05:23.732
+<v Thomas Lohninger>Und wir haben es eben geschafft, das aufheben zu lassen mit dem Argument,
+
+00:05:23.732 --> 00:05:28.522
+<v Thomas Lohninger>dass einfach so eine eingreiffsintensive Maßnahme einen viel stärkeren Rechtsschutz
+
+00:05:28.522 --> 00:05:31.260
+<v Thomas Lohninger>braucht, als dieses Gesetz ihn vorgesehen hätte.
+
+00:05:32.312 --> 00:05:36.972
+<v Thomas Lohninger>Es fehlt auch die Unabhängigkeit, der technische Sachverstand beim Rechtsschutz,
+
+00:05:36.972 --> 00:05:42.132
+<v Thomas Lohninger>der ist auch nur einmalig und nicht über die komplette Lebensdauer von so einer
+
+00:05:42.132 --> 00:05:44.490
+<v Thomas Lohninger>Spionagesoftware, die ja die ganze Zeit Updates bekommt.
+
+00:05:45.732 --> 00:05:50.566
+<v Thomas Lohninger>Das zweite große Argument war, dass es hier ja um hochsensible Daten geht.
+
+00:05:50.781 --> 00:05:54.072
+<v Thomas Lohninger>Wir wissen alle, wie viel von unserem Leben auf unserem Smartphone sich wiederfindet.
+
+00:05:54.769 --> 00:05:57.677
+<v Thomas Lohninger>Dem hat das Gesetz einfach nicht ausreichend Rechnung getragen.
+
+00:05:58.130 --> 00:06:01.654
+<v Thomas Lohninger>Und zuletzt, und das ist vielleicht gerade auch für andere Länder das Spannendste,
+
+00:06:01.886 --> 00:06:06.292
+<v Thomas Lohninger>war es die Frage der Hersteller von so einer Spionagesoftware.
+
+00:06:06.292 --> 00:06:09.382
+<v Thomas Lohninger>Also Stichwort Finnfischer und DSIAF.
+
+00:06:09.392 --> 00:06:12.892
+<v Thomas Lohninger>Da gibt es ja viele Firmen in Deutschland, Österreich und vielen anderen Ländern,
+
+00:06:13.089 --> 00:06:17.222
+<v Thomas Lohninger>die so eine Spionagesoftware herstellen und dann an Staaten verkaufen und die
+
+00:06:17.222 --> 00:06:22.632
+<v Thomas Lohninger>sind auch nicht ausreichend vertrauenswürdig und vor allem Das sind doch lupenreinig.
+
+00:06:22.632 --> 00:06:26.772
+<v Linus Neumann>Wieso sind die denn nicht vertrauenswürdig? Das sind irgendwelche Shell Companies
+
+00:06:27.212 --> 00:06:30.249
+<v Linus Neumann>auf den, also das kann ich mir jetzt aber überhaupt nicht vorstellen.
+
+00:06:30.655 --> 00:06:34.302
+<v Linus Neumann>Wie kommt man denn zu dem Ergebnis? Nur weil die da ab und zu mal bei einer
+
+00:06:34.302 --> 00:06:38.122
+<v Linus Neumann>Ermordung eines Journalisten eine entscheidende Rolle gespielt haben oder also
+
+00:06:38.122 --> 00:06:40.657
+<v Linus Neumann>das reicht jetzt schon irgendwie um nicht mehr vertrauenswürdig zu sein?
+
+00:06:42.950 --> 00:06:47.744
+<v Thomas Lohninger>Das war wirklich eines der Hauptargumente und da haben wir auch ganz viel ins Feld geführt.
+
+00:06:47.744 --> 00:06:50.535
+<v Thomas Lohninger>Es gibt ja jetzt schon zig Gerichtsverfahren überall auf der Welt,
+
+00:06:51.254 --> 00:06:54.414
+<v Thomas Lohninger>zum Beispiel auch gegen die NSO Group, die Pegasus gemacht haben,
+
+00:06:54.414 --> 00:06:58.134
+<v Thomas Lohninger>von dir angesprochen. Bei der Ermordung von Kamal Khashoggi haben die ja eine
+
+00:06:58.134 --> 00:06:59.545
+<v Thomas Lohninger>tragende Rolle gespielt.
+
+00:07:00.206 --> 00:07:06.191
+<v Thomas Lohninger>Und all diese internationalen Fälle, die auch dank von Citizen Lab und Amnesty,
+
+00:07:07.514 --> 00:07:09.883
+<v Thomas Lohninger>ja schon zum Glück sehr gut aufgearbeitet sind,
+
+00:07:10.914 --> 00:07:14.914
+<v Thomas Lohninger>konnte man einfach klar machen, nee, nee, also nur wenn der Staat gewisse Daten
+
+00:07:14.914 --> 00:07:19.584
+<v Thomas Lohninger>nicht sieht, das reicht nicht, wenn diese viel zu weit reichenden Überwachungsbefugnisse
+
+00:07:19.584 --> 00:07:24.448
+<v Thomas Lohninger>dann aber bei diesen Überwachungsfirmen vorliegen und die diese Daten sehen können.
+
+00:07:25.110 --> 00:07:29.707
+<v Thomas Lohninger>Also dieses Innenverhältnis zwischen Staat und seinen Dienstleistern war ein Hauptargument.
+
+00:07:30.456 --> 00:07:32.825
+<v Thomas Lohninger>Man muss auch dazu sagen, mit anderen Argumenten.
+
+00:07:33.678 --> 00:07:40.074
+<v Linus Neumann>Ich würde vielleicht ganz kurz, weil ich nicht weiß, ob du schon heute Nachrichten gelesen hast.
+
+00:07:40.574 --> 00:07:45.543
+<v Linus Neumann>In Griechenland ist ja genau dieses Binnenverhältnis Staat und Dienstleister,
+
+00:07:46.394 --> 00:07:47.384
+<v Linus Neumann>seit längerer Zeit Thema.
+
+00:07:47.384 --> 00:07:50.694
+<v Linus Neumann>Ich glaube es gibt 22 oder so, das ist jetzt wirklich lange her,
+
+00:07:50.694 --> 00:07:56.426
+<v Linus Neumann>dass sie da den Predator oder lange her, also einige Jahre her, dass sie da eben einen,
+
+00:07:58.150 --> 00:08:06.394
+<v Linus Neumann>Staatstrojaner-Skandal in Griechenland haben, wo 90 Personen mit Predator abgehört
+
+00:08:06.394 --> 00:08:13.017
+<v Linus Neumann>wurden, Oppositionspolitiker, Journalisten und Militärs, ja, und der,
+
+00:08:14.457 --> 00:08:18.906
+<v Linus Neumann>Und Ministerpräsident Mitsotakis hat da immer gesagt, naja, wir waren daran
+
+00:08:18.906 --> 00:08:23.263
+<v Linus Neumann>nicht beteiligt oder so und jetzt wurden eben auch.
+
+00:08:26.146 --> 00:08:32.528
+<v Linus Neumann>Die Dienstleister, die das gemacht haben, angehört und verurteilt und so weiter, Berufungsprozess.
+
+00:08:32.859 --> 00:08:36.968
+<v Linus Neumann>Und jetzt sagt eben einer, der im ersten Prozess verurteilten,
+
+00:08:38.257 --> 00:08:46.145
+<v Linus Neumann>sagt, naja, der griechische Geheimdienst EYP war der einzige Kunde dieser Software
+
+00:08:46.331 --> 00:08:51.466
+<v Linus Neumann>und da haben sie die 2020 installiert, also quasi für die bereitgestellt.
+
+00:08:51.466 --> 00:08:58.356
+<v Linus Neumann>Jetzt hast du also quasi genau diese Situation, dass die Regierung einen massenhaften,
+
+00:08:58.356 --> 00:09:03.664
+<v Linus Neumann>rechtswidrigen, völlig irrsinnigen Einsatz dieser Späßsoftware vorgenommen hat gegen,
+
+00:09:04.820 --> 00:09:07.130
+<v Linus Neumann>politische Gegner im eigenen Land.
+
+00:09:09.765 --> 00:09:14.226
+<v Linus Neumann>Und das ist natürlich auch für den Staat schwierig, wenn du Dienstleister hast,
+
+00:09:14.226 --> 00:09:16.969
+<v Linus Neumann>auf die du dich nicht verlassen kannst, also wenn du Verfassungs-
+
+00:09:17.683 --> 00:09:20.746
+<v Linus Neumann>und Rechtsbruch begehen möchtest als Regierung, da brauchst du natürlich einen
+
+00:09:20.746 --> 00:09:24.336
+<v Linus Neumann>vertrauenswürdigen Dienstleister, der nicht irgendwie, nur weil er mal irgendwie
+
+00:09:24.336 --> 00:09:26.420
+<v Linus Neumann>ein paar Jahre in den Knast gehen muss für die Scheiße,
+
+00:09:27.186 --> 00:09:32.382
+<v Linus Neumann>auf einmal sinkt also das ist ein Risiko das kannst du als Staat nicht eingehen,
+
+00:09:33.186 --> 00:09:36.317
+<v Linus Neumann>dass du sowas outsourcest an nicht vertrauenswürdige Dienstleister,
+
+00:09:37.686 --> 00:09:39.005
+<v Linus Neumann>das kann ich schon gut nachvollziehen.
+
+00:09:39.957 --> 00:09:43.543
+<v Thomas Lohninger>Es waren wirklich auch genau die von dir zitierten Fälle, die glaube ich auch,
+
+00:09:44.217 --> 00:09:47.880
+<v Thomas Lohninger>zumindest den Hintergrund geliefert haben für diese doch sehr mutige Entscheidung heute.
+
+00:09:48.309 --> 00:09:54.013
+<v Thomas Lohninger>Weil nichts ist so invasiv wie ein Staatstrojaner. Das ist halt einfach für
+
+00:09:54.013 --> 00:09:58.880
+<v Thomas Lohninger>das betroffene Leben ein enormer Vertrauensbruch. Das merkt man ja auch.
+
+00:09:59.298 --> 00:10:03.173
+<v Thomas Lohninger>In Ungarn gab es ja auch Journalistinnen, wo man jetzt weiß,
+
+00:10:03.173 --> 00:10:07.143
+<v Thomas Lohninger>dass die von so einer Spionage betroffen waren. Und die sind natürlich für immer
+
+00:10:07.143 --> 00:10:08.545
+<v Thomas Lohninger>verbrannt, auch bei jeder Quelle.
+
+00:10:08.842 --> 00:10:11.783
+<v Thomas Lohninger>Ja, wenn das bei OppositionspolitikerInnen, bei AktivistInnen,
+
+00:10:12.143 --> 00:10:15.442
+<v Thomas Lohninger>bei ganz vielen Menschen ist einfach klar, dass das beruflich harte Konsequenzen hat.
+
+00:10:15.976 --> 00:10:20.150
+<v Thomas Lohninger>Und deswegen finde ich es so wichtig, dass Österreich da jetzt nicht nur,
+
+00:10:20.684 --> 00:10:25.653
+<v Thomas Lohninger>auf das hört, was die Regierung angeblich mit diesem Werkzeug machen will,
+
+00:10:25.653 --> 00:10:28.329
+<v Thomas Lohninger>sondern einfach, was ist das reale Missbrauchspotenzial,
+
+00:10:28.799 --> 00:10:33.283
+<v Thomas Lohninger>und wenn etwas eine hohe Eingriffsintensität hat, muss halt eben auch ein dementsprechend
+
+00:10:33.283 --> 00:10:35.843
+<v Thomas Lohninger>hoher Rechtsschutz vorhanden sein.
+
+00:10:35.843 --> 00:10:39.783
+<v Thomas Lohninger>Und die bestehenden Rechtsschutzinstrumente, da gibt es in Österreich den Rechtsschutzbeauftragten,
+
+00:10:39.823 --> 00:10:43.473
+<v Thomas Lohninger>das ist mehr oder weniger pensionierte Richterin, Richter im Innenministerium,
+
+00:10:43.473 --> 00:10:44.733
+<v Thomas Lohninger>die schaut über alles drüber und
+
+00:10:44.733 --> 00:10:48.750
+<v Thomas Lohninger>gibt den Stempel drauf und das reicht natürlich in dieser Stelle nicht.
+
+00:10:49.255 --> 00:10:54.583
+<v Thomas Lohninger>Also diese Gesamtgemengelage hat dazu geführt, dass es jetzt zum Glück zu diesem
+
+00:10:54.583 --> 00:11:01.149
+<v Thomas Lohninger>Urteil kam und das ist aber doch in der Kommunikation, hat der Verfassungsgerichtshof klar gesagt,
+
+00:11:02.031 --> 00:11:05.843
+<v Thomas Lohninger>Denkbar ist es schon, im Prinzip kann das verfassungskonform sein.
+
+00:11:05.883 --> 00:11:10.002
+<v Linus Neumann>Das ist auch der Titel der Pressemitteilung, deswegen, also ich habe das ja,
+
+00:11:12.163 --> 00:11:18.973
+<v Linus Neumann>etwas näher verfolgt, diese Situation und war dann, einerseits habe ich mich
+
+00:11:18.973 --> 00:11:26.290
+<v Linus Neumann>natürlich gefreut, als die Runde machte ich ja, die Beschwerde war erfolgreich.
+
+00:11:26.604 --> 00:11:35.195
+<v Linus Neumann>Und dann ist aber die Pressemitteilung des österreichischen Verfassungsgerichtshofes VFGH verabschiedet.
+
+00:11:37.423 --> 00:11:42.088
+<v Linus Neumann>Die Überwachung von Messenger-Diensten ist grundsätzlich verfassungsrechtlich zulässig.
+
+00:11:42.657 --> 00:11:47.046
+<v Linus Neumann>Regelungen über die Rolle des Rechtsschutzbeauftragten und die Softwarebeschaffung
+
+00:11:47.220 --> 00:11:49.083
+<v Linus Neumann>sind verfassungswidrig.
+
+00:11:49.304 --> 00:11:50.923
+<v Linus Neumann>Ist aber nur der Untertitel. Das heißt,
+
+00:11:54.111 --> 00:11:55.103
+<v Linus Neumann>mit ihrem Titel,
+
+00:11:57.603 --> 00:11:58.958
+<v Linus Neumann>erwecken sie ja den Anschein,
+
+00:12:01.460 --> 00:12:03.306
+<v Linus Neumann>dass es jetzt kein besonderer Erfolg wäre.
+
+00:12:04.542 --> 00:12:05.183
+<v Thomas Lohninger>Ganz genau.
+
+00:12:05.223 --> 00:12:08.783
+<v Linus Neumann>Aus eurer Sicht oder aus der Sicht der Gegner einer solchen Ermächtigung.
+
+00:12:09.691 --> 00:12:13.203
+<v Thomas Lohninger>Da ist eine Schere drinnen. Die ersten Medienberichte waren dann auch gleich
+
+00:12:13.203 --> 00:12:15.955
+<v Thomas Lohninger>so, ja, ja, da muss man nur reparieren und dann geht's ja eh.
+
+00:12:16.709 --> 00:12:22.085
+<v Thomas Lohninger>Das ist aber nicht, was im Urteilsspruch drinnen steht. Also die relevante Ermächtigungsbestimmung,
+
+00:12:22.242 --> 00:12:27.216
+<v Thomas Lohninger>die den Einsatz so einer Software erlaubt, wurde zur Gänze als verfassungswidrig aufgehoben.
+
+00:12:28.643 --> 00:12:31.599
+<v Thomas Lohninger>In der Kommunikation hat der Verfassungsgerichtshof dann aber gesagt,
+
+00:12:31.733 --> 00:12:34.815
+<v Thomas Lohninger>grundsätzlich wäre es zulässig.
+
+00:12:35.465 --> 00:12:39.545
+<v Thomas Lohninger>Aber das hilft halt nichts, weil du brauchst ein neues Gesetz, das dann eben diesen
+
+00:12:39.975 --> 00:12:44.223
+<v Thomas Lohninger>theoretischen Weg auch wirklich geht, ausgestaltet und eine Lösung findet,
+
+00:12:44.223 --> 00:12:46.733
+<v Thomas Lohninger>die dann auch diesen abstrakten Kriterien,
+
+00:12:46.733 --> 00:12:50.859
+<v Thomas Lohninger>die der VfGH mit seinem Urteil aufgestellt hat, auch genüge tut.
+
+00:12:51.358 --> 00:12:54.690
+<v Thomas Lohninger>Und da kommt natürlich wieder die politische Komponente ins Spiel.
+
+00:12:55.743 --> 00:12:59.665
+<v Thomas Lohninger>Wir haben ja hier geklagt mit der gesamten Opposition, also den Grünen und der FPÖ.
+
+00:13:00.066 --> 00:13:04.243
+<v Thomas Lohninger>Und die Liberalen, die NEOS, waren immer in unserer jetzigen Dreierkoalition
+
+00:13:04.243 --> 00:13:08.268
+<v Thomas Lohninger>so ein bisschen das Zünglein an der Waage, die sich am schwersten getan haben mit dieser Maßnahme.
+
+00:13:08.634 --> 00:13:14.653
+<v Thomas Lohninger>Die haben auch eine ihrer renommiertesten und vertrauenswürdigsten Menschenrechtlerinnen
+
+00:13:14.653 --> 00:13:16.894
+<v Thomas Lohninger>unter den Nationalratsabgeordneten verloren.
+
+00:13:17.446 --> 00:13:20.933
+<v Thomas Lohninger>Die ist zurückgetreten, nachdem das beschlossen wurde, weil sie einfach gesagt
+
+00:13:20.933 --> 00:13:22.833
+<v Thomas Lohninger>hat, da will sie nichts mehr damit zu tun haben.
+
+00:13:23.564 --> 00:13:29.183
+<v Thomas Lohninger>Und deswegen haben die Neos jetzt auch schon die Flucht nach vorne angetreten und gesagt….
+
+00:13:30.525 --> 00:13:34.051
+<v Thomas Lohninger>Das ist jetzt zweimal probiert worden, also es ist fünfmal probiert worden,
+
+00:13:34.051 --> 00:13:36.672
+<v Thomas Lohninger>es ist zweimal vom Verfassungsgerichtshof aufgehoben worden,
+
+00:13:37.107 --> 00:13:38.860
+<v Thomas Lohninger>ein drittes Mal gibt es mit uns nicht.
+
+00:13:39.162 --> 00:13:45.559
+<v Thomas Lohninger>Und dadurch hat die jetzige Koalition, wenn sie so erhalten bleibt,
+
+00:13:45.751 --> 00:13:48.305
+<v Thomas Lohninger>keine Möglichkeit dieses Gesetz zu beschließen.
+
+00:13:48.676 --> 00:13:52.868
+<v Thomas Lohninger>Da ist was zu erwähnen, es gibt in Österreich theoretisch eine Mehrheit von
+
+00:13:53.204 --> 00:13:57.552
+<v Thomas Lohninger>SPÖ, Sozialdemokraten und Konservativen, die ist aber nur ein Mandat.
+
+00:13:58.284 --> 00:13:59.551
+<v Thomas Lohninger>Das heißt, da reicht dann eine
+
+00:13:59.551 --> 00:14:03.566
+<v Thomas Lohninger>Person, die abweicht und dann hätte die Regierung keine Mehrheit mehr.
+
+00:14:03.734 --> 00:14:07.212
+<v Thomas Lohninger>Deswegen hat man eine Dreierkoalition gebildet, wo die Liberalen dabei sind.
+
+00:14:07.781 --> 00:14:12.372
+<v Thomas Lohninger>Und theoretisch könnte man jetzt eine Regierungskrise auslösen,
+
+00:14:12.808 --> 00:14:17.759
+<v Thomas Lohninger>wenn SPÖ und ÖVP darauf beharren. Nein, wir wollen aber überwachen und wir machen da ein Gesetz.
+
+00:14:19.089 --> 00:14:23.931
+<v Thomas Lohninger>Ich glaube nicht, dass das gangbar ist, weil das braucht Einstimmigkeit im Ministerrat.
+
+00:14:23.931 --> 00:14:27.610
+<v Thomas Lohninger>Das heißt, da müssen alle Regierungsmitglieder, auch die zwei Liberalen, zustimmen.
+
+00:14:28.133 --> 00:14:29.898
+<v Thomas Lohninger>Und das werden sie, glaube ich, nicht tun.
+
+00:14:30.461 --> 00:14:33.861
+<v Thomas Lohninger>Und das heißt, politisch gesehen, das war auch unsere Forderung,
+
+00:14:33.861 --> 00:14:37.231
+<v Thomas Lohninger>gleich in dem Moment, dass das Urteil kam, ist das jetzt zu beerdigen.
+
+00:14:37.231 --> 00:14:43.371
+<v Thomas Lohninger>Und ich hoffe auch, dass wir nach zehn Jahren und fünf Anläufen aufhören können,
+
+00:14:43.371 --> 00:14:48.251
+<v Thomas Lohninger>über Stadtstreuaner zu reden und einfach zu anderen Sicherheitsthemen kommen.
+
+00:14:48.251 --> 00:14:52.161
+<v Thomas Lohninger>Es gibt ja genügend, die sinnvoll werden und vielleicht nicht die ganze Zeit
+
+00:14:52.161 --> 00:14:53.958
+<v Thomas Lohninger>vom Verfassungsgerichtshof aufgehoben werden.
+
+00:14:55.371 --> 00:15:02.481
+<v Thomas Lohninger>Aber ja, es ist eine wirklich lange Debatte jetzt schon in Österreich und Vorratsdatenspeicherung
+
+00:15:02.481 --> 00:15:04.361
+<v Thomas Lohninger>haben wir 2014 beerdigt.
+
+00:15:04.767 --> 00:15:07.241
+<v Thomas Lohninger>Das, was bei euch immer noch die Vorratsdatenspeicherung ist,
+
+00:15:07.241 --> 00:15:09.661
+<v Thomas Lohninger>war bei uns jetzt halt lange der Staatstreuaner.
+
+00:15:10.704 --> 00:15:14.504
+<v Thomas Lohninger>Und für uns waren immer, das muss ich auch dazu sagen, die ganzen Argumente
+
+00:15:14.504 --> 00:15:16.167
+<v Thomas Lohninger>rund um Sicherheitslücken entscheidend.
+
+00:15:17.032 --> 00:15:20.045
+<v Thomas Lohninger>Da ist der Verfassungsgerichtshof uns leider nicht gefolgt.
+
+00:15:20.288 --> 00:15:24.534
+<v Thomas Lohninger>Wir haben immer gesagt, ein Bundestreuerner ist keine Massenüberwachung,
+
+00:15:24.534 --> 00:15:25.780
+<v Thomas Lohninger>aber es ist eine Massengefährdung,
+
+00:15:26.384 --> 00:15:29.504
+<v Thomas Lohninger>weil ich muss ja Lücken in gängigen Smartphones offen halten,
+
+00:15:29.504 --> 00:15:34.659
+<v Thomas Lohninger>mit Steuergeld finanziert, damit ich die Handys von Verdächtigen hacken kann
+
+00:15:35.083 --> 00:15:38.817
+<v Thomas Lohninger>und das gefährdet immer alle Menschen, die ähnliche Telefone haben.
+
+00:15:39.385 --> 00:15:43.924
+<v Thomas Lohninger>Und das Argument hat der VfGH abgewiesen. Er sagt, grundsätzlich,
+
+00:15:44.377 --> 00:15:48.974
+<v Thomas Lohninger>wichtiges Wort hier, ist die Verwendung von Sicherheitslücken für die Spionage zulässig.
+
+00:15:49.434 --> 00:15:55.390
+<v Thomas Lohninger>Er hat auch gesagt, dass grundsätzlich die Überwachung von Dritten zulässig sein kann.
+
+00:15:56.114 --> 00:16:00.174
+<v Thomas Lohninger>Wie auch bei einer normalen Abhöraktion hast du ja vielleicht auch unbeteiligte
+
+00:16:00.174 --> 00:16:02.890
+<v Thomas Lohninger>Dritte, die mit der Zielperson kommunizieren.
+
+00:16:03.818 --> 00:16:09.404
+<v Thomas Lohninger>Die Art von Streuverlust unter Anführungszeichen hat er auch als grundsätzlich
+
+00:16:09.404 --> 00:16:11.550
+<v Thomas Lohninger>legitim gesehen. Das ist der Wermutstropfen.
+
+00:16:15.634 --> 00:16:18.574
+<v Linus Neumann>Wie, darf ich fragen, wie habt, also,
+
+00:16:19.834 --> 00:16:24.214
+<v Linus Neumann>gleich frage ich nochmal, wer seid denn ihr, aber wie wurde denn dagegen,
+
+00:16:24.614 --> 00:16:28.584
+<v Linus Neumann>also auf welches Rechtsgut bezieht man sich, denn wenn man sagt,
+
+00:16:28.584 --> 00:16:30.834
+<v Linus Neumann>der Staat soll keine Sicherheitslücken offen halten.
+
+00:16:31.444 --> 00:16:36.633
+<v Linus Neumann>Weil, also das Argument finde ich eigentlich eines der wichtigsten,
+
+00:16:38.421 --> 00:16:42.868
+<v Linus Neumann>dass man sagt, okay, irgendwie muss der Staatstrojaner ja aufs Handy drauf.
+
+00:16:44.023 --> 00:16:46.084
+<v Linus Neumann>Das geht im Zweifelsfall über eine Sicherheitslücke.
+
+00:16:49.799 --> 00:16:53.064
+<v Linus Neumann>Gefährdet aber alle und kann auch von anderen Staaten und anderen Bösen und
+
+00:16:53.064 --> 00:16:54.298
+<v Linus Neumann>so weiter ausgenutzt werden.
+
+00:16:54.931 --> 00:16:58.274
+<v Linus Neumann>Also wollen wir die gerne geschlossen haben. Ich glaube, ich weiß gar nicht
+
+00:16:58.274 --> 00:17:02.181
+<v Linus Neumann>genau, worüber man da in Deutschland argumentieren würde, aber im Zweifelsfall irgendwie,
+
+00:17:03.568 --> 00:17:06.654
+<v Linus Neumann>Fürsorgepflicht oder sowas, dass du ja nicht quasi sagen kannst,
+
+00:17:06.654 --> 00:17:11.684
+<v Linus Neumann>ich bringe alle in eine und das muss man schon sagen, unbestimmte,
+
+00:17:11.684 --> 00:17:13.344
+<v Linus Neumann>unkontrollierbare Gefahr.
+
+00:17:16.119 --> 00:17:21.976
+<v Linus Neumann>Denn diese sehr theoretische Vorstellung, dass ich die Einzige bin,
+
+00:17:22.144 --> 00:17:27.206
+<v Linus Neumann>als österreichischer Staat, die über diese Sicherheitslücke Bescheid weiß,
+
+00:17:27.936 --> 00:17:29.753
+<v Linus Neumann>die ist ja sowieso schon mal sehr schwierig.
+
+00:17:30.584 --> 00:17:34.275
+<v Linus Neumann>Noch dazu, wenn du die bei einem Dienstleister kaufst,
+
+00:17:36.474 --> 00:17:39.401
+<v Linus Neumann>der bekanntermaßen nicht nur einen Kunden hat.
+
+00:17:42.211 --> 00:17:45.795
+<v Linus Neumann>Und wenn du dann in die Geschichte schaust, wenn wir an sowas gucken wie Eternal
+
+00:17:45.795 --> 00:17:51.345
+<v Linus Neumann>Blue und so, wo dann Sicherheitslücken, die die NSA kannte und in ihrem Giftschrank
+
+00:17:51.345 --> 00:17:53.298
+<v Linus Neumann>gehalten hat und für Angriffe genutzt hat,
+
+00:17:54.415 --> 00:17:57.155
+<v Linus Neumann>veröffentlicht werden und dann von Kriminellen ausgenutzt werden und so weiter.
+
+00:17:57.155 --> 00:17:58.848
+<v Linus Neumann>Da gibt es ja diese gesamte Präzedenz.
+
+00:17:59.655 --> 00:18:04.235
+<v Linus Neumann>Wie kommt ein Verfassungsgerichtshof, also wie habt ihr argumentiert und wie
+
+00:18:04.235 --> 00:18:08.746
+<v Linus Neumann>kommt so ein Gerichtshof zu dem Schluss, nee, nee, das geht wohl so?
+
+00:18:10.626 --> 00:18:16.015
+<v Thomas Lohninger>Ja, das ist ein guter Punkt. Wir verlinken auch vielleicht nochmal unsere Anklageschrift,
+
+00:18:16.515 --> 00:18:21.015
+<v Thomas Lohninger>also die Verfassungsbeschwerde heißt es offiziell, die da mit unserem Anwalt
+
+00:18:21.015 --> 00:18:24.575
+<v Thomas Lohninger>Michael Rohreger, der schon beide Verfahren jetzt gewonnen hat,
+
+00:18:25.055 --> 00:18:26.542
+<v Thomas Lohninger>wir gemeinsam ausgearbeitet haben.
+
+00:18:27.094 --> 00:18:32.415
+<v Thomas Lohninger>Und konkret ist es das Fernmeldegeheimnis, Artikel 10a Staatsgrundgesetz in Österreich,
+
+00:18:33.075 --> 00:18:38.095
+<v Thomas Lohninger>gemeinsam mit Artikel 8 EMRK, also dem Recht auf Schutz des Privat- und Familienlebens,
+
+00:18:38.095 --> 00:18:43.925
+<v Thomas Lohninger>die sicherlich so die hauptragenden Säulen sind und dann aber auch Datenschutz,
+
+00:18:43.925 --> 00:18:46.587
+<v Thomas Lohninger>was ja auch ein Grundrecht ist, Legalitätsprinzip.
+
+00:18:47.214 --> 00:18:51.675
+<v Thomas Lohninger>Da haben wir viele Grundrechte zusammengenommen und das ist durchaus ein Argument,
+
+00:18:51.675 --> 00:18:55.474
+<v Thomas Lohninger>wo wir sagen, wir wollen da vielleicht auch neues Recht schaffen.
+
+00:18:56.363 --> 00:19:01.227
+<v Thomas Lohninger>Dass es eben so eine positive Schutzpflicht des Staates gibt und im Fairmeldegeheimnis
+
+00:19:01.227 --> 00:19:04.588
+<v Thomas Lohninger>ist das ja auch etwas, wo der Staat sich selber verpflichtet, dass er,
+
+00:19:07.187 --> 00:19:11.032
+<v Thomas Lohninger>die Confidentiality, also die, was ist das deutsche Wort?
+
+00:19:11.142 --> 00:19:11.747
+<v Linus Neumann>Vertraulichkeit.
+
+00:19:12.657 --> 00:19:17.951
+<v Thomas Lohninger>Genau, die Vertraulichkeit der Kommunikation zu wahren hat. Aus dem heraus argumentieren wir das.
+
+00:19:18.305 --> 00:19:21.877
+<v Thomas Lohninger>Und da gibt es sicherlich auch Unterschiede. Ich glaube in Deutschland gibt
+
+00:19:21.877 --> 00:19:24.637
+<v Thomas Lohninger>es ja auch dieses eine Grundrecht, auf das ich immer neidisch bin.
+
+00:19:24.788 --> 00:19:27.929
+<v Thomas Lohninger>Die Integrität informationstechnischer Systeme.
+
+00:19:28.967 --> 00:19:33.307
+<v Thomas Lohninger>Das hätten wir gerne auch so klar in Österreich. Das ist, glaube ich,
+
+00:19:33.307 --> 00:19:37.297
+<v Thomas Lohninger>noch nicht der Fall. Aber das ist etwas, an dem wir so langfristig arbeiten,
+
+00:19:37.297 --> 00:19:38.982
+<v Thomas Lohninger>das wir auch immer wieder vorbringen.
+
+00:19:39.295 --> 00:19:44.587
+<v Thomas Lohninger>Weil wir glauben, eigentlich ist das schon ein Schutzziel, dem der Staat sich verschreiben sollte.
+
+00:19:44.587 --> 00:19:47.587
+<v Thomas Lohninger>Und ja klar, Österreich ist ein kleines Land.
+
+00:19:47.587 --> 00:19:52.017
+<v Thomas Lohninger>Und wenn wir jetzt irgendwie auch ein paar Millionen an diese Überwachungskonzerne
+
+00:19:52.017 --> 00:19:56.847
+<v Thomas Lohninger>zahlen und dadurch die Sicherheitslücken am Schwarzmarkt gekauft und den Herstellern
+
+00:19:56.847 --> 00:20:00.607
+<v Thomas Lohninger>nicht gemeldet werden, könnte man argumentieren, dass das in the grand scheme
+
+00:20:00.607 --> 00:20:02.427
+<v Thomas Lohninger>of things ja nicht ins Gewicht fällt.
+
+00:20:02.427 --> 00:20:05.867
+<v Thomas Lohninger>Aber mit demselben Argument kannst du auch argumentieren, wieso du nichts für
+
+00:20:05.867 --> 00:20:09.897
+<v Thomas Lohninger>Klimaschutz machst und die CO2-Bilanz eines kleinen Landes nicht ins Gewicht fällt.
+
+00:20:09.897 --> 00:20:12.307
+<v Linus Neumann>Ah, deswegen hat Ihnen diese Argumentation gefallen.
+
+00:20:13.827 --> 00:20:19.907
+<v Thomas Lohninger>Ja, also ich sage auch immer so Gefahrentechnologie dazu, Weil Österreich hat
+
+00:20:19.907 --> 00:20:26.907
+<v Thomas Lohninger>ja auch schon seit vielen, vielen Jahrzehnten diese Ächtung der Atomenergie.
+
+00:20:26.907 --> 00:20:30.290
+<v Thomas Lohninger>Deswegen sitzt ja bei uns auch die IAEO, die Internationale Atomenergiebehörde,
+
+00:20:31.987 --> 00:20:34.522
+<v Thomas Lohninger>was ein bisschen ein Treppenwitz ist, weil egal.
+
+00:20:34.864 --> 00:20:40.507
+<v Thomas Lohninger>Auf jeden Fall haben wir uns als Österreich auch gegen Atomenergie als Gefahrentechnologie entschieden.
+
+00:20:40.507 --> 00:20:44.067
+<v Thomas Lohninger>Und so haben wir es auch immer in der politischen Kommunikation argumentiert,
+
+00:20:44.067 --> 00:20:50.727
+<v Thomas Lohninger>dass einfach eine Welt ohne Staatstrojaner sicherer ist und dass man deswegen hier vielleicht auch,
+
+00:20:53.127 --> 00:20:56.797
+<v Thomas Lohninger>ein moderner Zugang wäre, dass man dieses Problem einfach nicht nachmacht.
+
+00:20:56.797 --> 00:20:59.303
+<v Thomas Lohninger>Wir hören ganz oft, andere Länder haben dieses Instrument.
+
+00:20:59.999 --> 00:21:03.809
+<v Thomas Lohninger>Und wenn die anderen das Spielzeug haben, wieso Österreich dann nicht?
+
+00:21:04.521 --> 00:21:08.179
+<v Thomas Lohninger>Aber bisher haben wir es, und da bin ich sehr stolz drauf geschafft,
+
+00:21:08.179 --> 00:21:13.002
+<v Thomas Lohninger>dass diese Linie gehalten wurde, dass das eben nicht hier auch Einzug hält.
+
+00:21:15.486 --> 00:21:19.329
+<v Linus Neumann>Und meinst du, das ist jetzt, also wann kommt der nächste Anlauf?
+
+00:21:20.942 --> 00:21:26.139
+<v Thomas Lohninger>Also hätten wir verloren, wäre fix das Ganze auch für den militärischen Nachrichtendienst
+
+00:21:26.139 --> 00:21:28.949
+<v Thomas Lohninger>gekommen. Da gab es schon die Ankündigung der Regierung. Auch,
+
+00:21:31.469 --> 00:21:34.897
+<v Thomas Lohninger>die Staatsanwältinnen und Staatsanwälte hätten das sehr gerne für ihren Bereich.
+
+00:21:35.419 --> 00:21:39.576
+<v Thomas Lohninger>Ja klar, man kann damit mit so einem mächtigen Instrument viele Dinge tun.
+
+00:21:40.365 --> 00:21:43.529
+<v Thomas Lohninger>Aber jetzt, wo das Geschichte ist, glaube ich, dass wir es in all diesen Bereichen
+
+00:21:43.529 --> 00:21:49.209
+<v Thomas Lohninger>nicht sehen werden und während dieser Regierung, die offiziell noch,
+
+00:21:50.222 --> 00:21:53.188
+<v Thomas Lohninger>glaube ich, grob drei Jahre im Amt sein sollte,
+
+00:21:54.831 --> 00:21:56.709
+<v Thomas Lohninger>wir keinen neuen Anlauf sehen werden.
+
+00:21:57.029 --> 00:22:00.044
+<v Thomas Lohninger>Weil die Neos hier, hoffe ich, doch stabil bleiben.
+
+00:22:00.845 --> 00:22:05.716
+<v Thomas Lohninger>Aber die ÖVP hat schon bei der letzten Regierungsbildung, dass es Koalitionsbedingungen gestellt.
+
+00:22:06.110 --> 00:22:11.899
+<v Thomas Lohninger>Und deswegen, ich rechne damit, dass wir das Thema jetzt mal ad acta legen können,
+
+00:22:11.899 --> 00:22:13.779
+<v Thomas Lohninger>aber es früher oder später wieder kommen wird.
+
+00:22:14.203 --> 00:22:18.379
+<v Thomas Lohninger>Nur nachdem auch immer mehr Skandale kommen und die IT-Sicherheit glaube ich
+
+00:22:18.379 --> 00:22:21.713
+<v Thomas Lohninger>auch etwas ist, dass immer mehr Menschen ein Anliegen sein wird,
+
+00:22:23.009 --> 00:22:26.903
+<v Thomas Lohninger>da hoffe ich schon auch, dass es irgendwann ein Umdenken auf staatlicher Seite gibt.
+
+00:22:27.651 --> 00:22:34.029
+<v Thomas Lohninger>Aber für die letzten zehn Jahre, ich würde mir so wünschen, dass wir andere
+
+00:22:34.029 --> 00:22:36.459
+<v Thomas Lohninger>Themen auch mal beackern können. Ich meine, es ist einfach, es ist wirklich
+
+00:22:36.459 --> 00:22:38.589
+<v Thomas Lohninger>Copy-Paste, du hast dieselben Argumente seit zehn Jahren.
+
+00:22:38.589 --> 00:22:42.112
+<v Tim Pritlove>Das sichert aber auch unsere Arbeitsplätze hier, also das muss man ja auch mal sagen.
+
+00:22:42.390 --> 00:22:46.909
+<v Linus Neumann>Ja, und das wäre schon, vor allem wenn es Copy-Paste-Arbeit ist,
+
+00:22:46.909 --> 00:22:48.068
+<v Linus Neumann>das haben wir am liebsten, ne?
+
+00:22:50.616 --> 00:22:50.989
+<v Tim Pritlove>Genau.
+
+00:22:51.509 --> 00:22:56.346
+<v Thomas Lohninger>Ja, es bewegt das Land und ich meine, eine Sache, die man vielleicht auch noch sagen kann, so, ähm,
+
+00:22:57.803 --> 00:23:03.391
+<v Thomas Lohninger>Und also an dem Tag, wo das Urteil kam, hat man mir auch ausrichten lassen von
+
+00:23:03.391 --> 00:23:05.024
+<v Thomas Lohninger>Seiten des Innenministeriums.
+
+00:23:06.144 --> 00:23:10.021
+<v Thomas Lohninger>Also und wenn jetzt demnächst ein Anschlag passiert, dann wird ja irgendwer
+
+00:23:10.021 --> 00:23:11.212
+<v Thomas Lohninger>dran schuld sein müssen.
+
+00:23:12.425 --> 00:23:16.851
+<v Thomas Lohninger>So mit Blick auf uns. Also rechne ich auch fix damit, wenn irgendwas passiert,
+
+00:23:19.311 --> 00:23:23.901
+<v Thomas Lohninger>oder auch wenn was verhindert wird. Es gab mal einen vereitelten Anschlag rund
+
+00:23:23.901 --> 00:23:29.642
+<v Thomas Lohninger>um die CSD-Regenbogenparade und da hat man auch sofort wieder nach Staatstrojaner gerufen.
+
+00:23:30.187 --> 00:23:33.951
+<v Thomas Lohninger>Also ich glaube, es ist egal, ob der Anschlag passiert oder verhindert wird.
+
+00:23:34.671 --> 00:23:38.622
+<v Thomas Lohninger>Es wird diese Rufe jetzt gebetsmühlenartig immer wieder geben.
+
+00:23:39.931 --> 00:23:43.661
+<v Thomas Lohninger>Und auch da, wo es überhaupt keinen sachlichen Grund dafür gibt.
+
+00:23:44.642 --> 00:23:45.878
+<v Thomas Lohninger>Aber ja, das ist das Spiel.
+
+00:23:48.252 --> 00:23:52.554
+<v Linus Neumann>Jetzt hast du die ganze Zeit gesagt, unsere Verfassungsbeschwerde.
+
+00:23:54.717 --> 00:24:00.367
+<v Linus Neumann>Heißt das, hast du jetzt als Epicenter Works, warst da der Klagende oder wie
+
+00:24:00.367 --> 00:24:01.436
+<v Linus Neumann>muss ich mir das vorstellen?
+
+00:24:03.717 --> 00:24:06.787
+<v Thomas Lohninger>Nein, wir haben hier gemeinsam mit der Opposition gearbeitet.
+
+00:24:06.787 --> 00:24:07.920
+<v Thomas Lohninger>Ich habe es vorhin schon kurz erwähnt.
+
+00:24:08.524 --> 00:24:12.427
+<v Thomas Lohninger>Wir haben eine Dreier-Regierungskoalition und die zwei verbleibenden Parteien
+
+00:24:12.427 --> 00:24:16.427
+<v Thomas Lohninger>sind die Grünen und die FPÖ. Die FPÖ wurde ja sogar stimmenstärkste Partei in
+
+00:24:16.427 --> 00:24:19.441
+<v Thomas Lohninger>Österreich, ist aber glücklicherweise nicht in der Regierung.
+
+00:24:20.144 --> 00:24:27.647
+<v Thomas Lohninger>Und beide Parteien sind ganz stark gegen den Bundestrojaner und wir haben auch
+
+00:24:27.647 --> 00:24:32.727
+<v Thomas Lohninger>schon das letzte Mal, als so ein Gesetz vom Verfassungsgerichtshof aufgehoben
+
+00:24:32.727 --> 00:24:34.507
+<v Thomas Lohninger>wurde, mit der Opposition geklagt.
+
+00:24:34.507 --> 00:24:36.536
+<v Thomas Lohninger>Damals war es aber die NEOS und die SPÖ.
+
+00:24:38.057 --> 00:24:42.097
+<v Thomas Lohninger>Und wir machen ja Sachpolitik und keine Parteipolitik, deswegen sind wir da
+
+00:24:42.097 --> 00:24:47.787
+<v Thomas Lohninger>immer sehr neutral und schauen einfach, dass wir mit den Parteien zusammenarbeiten,
+
+00:24:47.787 --> 00:24:50.062
+<v Thomas Lohninger>die ja ähnliche Positionierung haben.
+
+00:24:51.277 --> 00:24:55.417
+<v Thomas Lohninger>Und in Österreich ist es auch so, dass so eine abstrakte Normenkontrolle,
+
+00:24:55.417 --> 00:25:00.417
+<v Thomas Lohninger>also ein Gesetz vor dem Höchstgericht prüfen zu lassen, noch bevor es in Kraft
+
+00:25:00.417 --> 00:25:03.390
+<v Thomas Lohninger>ist, also noch bevor es eine individuelle Betroffenheit gibt,
+
+00:25:03.670 --> 00:25:05.573
+<v Thomas Lohninger>die vielleicht andere Klagswege eröffnet,
+
+00:25:06.143 --> 00:25:11.407
+<v Thomas Lohninger>da brauchst du ein Drittel der Abgeordneten im Nationalrat oder Bundesrat,
+
+00:25:11.407 --> 00:25:12.946
+<v Thomas Lohninger>beziehungsweise ein Bundesland.
+
+00:25:13.582 --> 00:25:18.882
+<v Thomas Lohninger>Und in diesem Fall sind wir eben den Weg über ein Drittel der Nationalratsabgeordneten gegangen.
+
+00:25:19.899 --> 00:25:24.848
+<v Thomas Lohninger>Und das war uns auch ganz wichtig, das hier nicht nur mit der FPÖ zu machen.
+
+00:25:24.848 --> 00:25:28.038
+<v Thomas Lohninger>Die hätten es, glaube ich, auch alleine gewollt. Aber es war klar,
+
+00:25:28.038 --> 00:25:30.406
+<v Thomas Lohninger>wir müssen hier möglichst breite Koalition machen.
+
+00:25:32.208 --> 00:25:35.368
+<v Thomas Lohninger>Die Grünen sind auch die am klarsten antifaschistische Partei,
+
+00:25:35.368 --> 00:25:41.988
+<v Thomas Lohninger>die wir in Österreich haben, die wirklich auch mit allen ihren lokalen und Bundeslandorganisationen
+
+00:25:41.988 --> 00:25:44.048
+<v Thomas Lohninger>niemals in der Koalition mit der FPÖ gehen würden.
+
+00:25:44.837 --> 00:25:48.318
+<v Thomas Lohninger>Und trotzdem hat man sich hier gemeinsam mit uns, wir waren so ein bisschen
+
+00:25:48.318 --> 00:25:52.398
+<v Thomas Lohninger>auch diejenigen, die das zustande gebracht haben, dass diese zwei sehr verfeindeten
+
+00:25:52.398 --> 00:25:56.068
+<v Thomas Lohninger>Parteien zusammenarbeiten, so eine Klage anstreben.
+
+00:25:56.068 --> 00:26:00.148
+<v Thomas Lohninger>Und dann haben wir halt auch noch den Anwalt ausgewählt, der eigentlich von
+
+00:26:00.148 --> 00:26:03.918
+<v Thomas Lohninger>den Liberalen kam, 2019 bei der letzten erfolgreichen Klage,
+
+00:26:05.308 --> 00:26:07.982
+<v Thomas Lohninger>um einfach wirklich die Überparteilichkeit auszudrücken.
+
+00:26:09.068 --> 00:26:12.422
+<v Thomas Lohninger>Und das Lustige war, dass die Liberalen sogar unserer Klage zugejubelt haben.
+
+00:26:12.630 --> 00:26:15.888
+<v Thomas Lohninger>Die haben ein Gesetz beschlossen und haben gesagt, gut, dass es jetzt geprüft wird.
+
+00:26:17.849 --> 00:26:23.938
+<v Thomas Lohninger>Und ja, also da muss man vielleicht auch ganz klar sagen, Österreich hat schon
+
+00:26:23.938 --> 00:26:28.058
+<v Thomas Lohninger>seit vielen Jahrzehnten die FPÖ on und off in der Regierung.
+
+00:26:28.058 --> 00:26:32.688
+<v Thomas Lohninger>Wir haben schon lange keine Brandmauer mehr, die ja in Deutschland sehr wohl
+
+00:26:32.688 --> 00:26:34.408
+<v Thomas Lohninger>jetzt gerade ein großes Thema ist.
+
+00:26:34.408 --> 00:26:40.158
+<v Thomas Lohninger>Und ich war letztens ja auch als Sachverständiger im Bundestag und musste da
+
+00:26:40.158 --> 00:26:43.710
+<v Thomas Lohninger>ja unter meiner Antwortpflicht, wohlgemerkt keine Wahrheitspflicht,
+
+00:26:44.297 --> 00:26:46.119
+<v Thomas Lohninger>auch Fragen von der AfD beantworten.
+
+00:26:46.572 --> 00:26:49.440
+<v Thomas Lohninger>Und ich glaube, ich habe das doch so gut es geht souverän gemacht.
+
+00:26:50.668 --> 00:26:53.708
+<v Thomas Lohninger>Aber ja, das sind alle EU-Länder an unterschiedlichen Punkten.
+
+00:26:54.108 --> 00:26:59.728
+<v Thomas Lohninger>Und ich meine, in Italien hat man eine Regierung, die sowieso nochmal ganz anders
+
+00:26:59.728 --> 00:27:05.369
+<v Thomas Lohninger>gestrickt ist. Also ich glaube, da muss man sich einfach an den lokalen Gegebenheiten anpassen.
+
+00:27:06.413 --> 00:27:12.278
+<v Thomas Lohninger>Und für uns ist das immer ein Spagat, aber da wir nie nur mit einer Partei arbeiten,
+
+00:27:12.278 --> 00:27:16.058
+<v Thomas Lohninger>sondern immer schauen, dass wir parteiübergreifend sind, versuchen wir uns da
+
+00:27:16.058 --> 00:27:18.457
+<v Thomas Lohninger>einfach von niemandem vereinnahmen zu lassen,
+
+00:27:19.275 --> 00:27:23.448
+<v Thomas Lohninger>und einfach mit Sachexpertise auf Ziel hinzuarbeiten.
+
+00:27:23.448 --> 00:27:27.018
+<v Thomas Lohninger>Weil es ist klar, wenn die FPÖ an die Regierung kommt, dann wird sie das Innenressort
+
+00:27:27.018 --> 00:27:30.948
+<v Thomas Lohninger>haben und dann bekommt sie auch die Macht, einen Staatstrojaner einzusetzen
+
+00:27:30.948 --> 00:27:33.558
+<v Thomas Lohninger>und ich glaube, das muss mit allen Kräften verhindert werden.
+
+00:27:33.558 --> 00:27:35.320
+<v Tim Pritlove>Aber warum war sie denn dann überhaupt dagegen?
+
+00:27:37.798 --> 00:27:41.878
+<v Thomas Lohninger>Weil es Verschwörungstheoretiker sind. Ganz klar, das kommt direkt von Herrn
+
+00:27:41.878 --> 00:27:48.558
+<v Thomas Lohninger>Kickel, von Herbert Kickel, dem Chef der FPÖ. Und der spielt nicht nur den Verschwörungstheoretiker,
+
+00:27:48.858 --> 00:27:50.553
+<v Thomas Lohninger>sondern der ist das wirklich.
+
+00:27:51.220 --> 00:28:00.878
+<v Thomas Lohninger>Und da ist auch einfach ein Misstrauen gegenüber allen staatlichen Überwachungsbefugnissen und das,
+
+00:28:02.557 --> 00:28:07.927
+<v Thomas Lohninger>ist von allem, was ich mitbekomme, wirklich auch auf ihn zurückzuführen und,
+
+00:28:08.718 --> 00:28:13.022
+<v Thomas Lohninger>natürlich ist es aber auch jetzt opportun als Opposition gegen ein Projekt der Regierung zu sein.
+
+00:28:13.545 --> 00:28:18.678
+<v Thomas Lohninger>Und der Hauptreibepunkt der FPÖ ist die ÖVP, Rechtsextreme und Konservative,
+
+00:28:18.678 --> 00:28:24.608
+<v Thomas Lohninger>da ist der größte Wählerstrom zwischen den beiden Parteien und die FPÖ bezeichnet
+
+00:28:24.608 --> 00:28:27.468
+<v Thomas Lohninger>die ÖVP dann als Überwachungspartei und so Dinge.
+
+00:28:27.468 --> 00:28:30.808
+<v Tim Pritlove>Aber meinst du wirklich, dass wenn die FPÖ eine Regierung ist,
+
+00:28:30.808 --> 00:28:36.649
+<v Tim Pritlove>dass sie da nicht so ein Gesetz vorantreiben würde, das kann ich mir irgendwie nicht vorstellen?
+
+00:28:38.617 --> 00:28:41.857
+<v Thomas Lohninger>Es kommt immer darauf an, wie sehr sie den Staat unterwandert haben und wie
+
+00:28:41.857 --> 00:28:44.937
+<v Thomas Lohninger>sicher sie sich sind, ihn auch unter Kontrolle zu behalten.
+
+00:28:45.797 --> 00:28:49.727
+<v Thomas Lohninger>Für die FPÖ ist zum Beispiel auch die Überwachung von Burschenschaftlern und
+
+00:28:49.727 --> 00:28:53.229
+<v Thomas Lohninger>von rechtsextremen Gruppierungen in Österreich ein riesiges Anliegen,
+
+00:28:53.745 --> 00:28:55.917
+<v Thomas Lohninger>weil das einen Großteil ihres Personals ausmacht.
+
+00:28:55.917 --> 00:28:59.357
+<v Thomas Lohninger>Also die Identitären, die man in Deutschland glaube ich auch sehr gut kennt,
+
+00:28:59.937 --> 00:29:03.847
+<v Thomas Lohninger>sind von der FPÖ-Jugend, von vielen ParlamentsmitarbeiterInnen der FPÖ kaum
+
+00:29:03.847 --> 00:29:08.307
+<v Thomas Lohninger>zu unterscheiden und diese Verstrickungen werden da auch nicht abgestritten,
+
+00:29:08.307 --> 00:29:14.237
+<v Thomas Lohninger>sondern das wird fast lobend herausgestellt, ja das ist die Art von NGO, die wir uns wünschen.
+
+00:29:14.237 --> 00:29:16.487
+<v Tim Pritlove>Also die Überwachung der Burschenschaften ist nicht ihr Anliegen,
+
+00:29:16.487 --> 00:29:18.502
+<v Tim Pritlove>sondern es ist ihr Anliegen, dass sie nicht überwacht werden.
+
+00:29:19.088 --> 00:29:22.697
+<v Tim Pritlove>Korrekt, ja. Ja, nur dass wir das klar haben.
+
+00:29:23.192 --> 00:29:26.517
+<v Tim Pritlove>Mit anderen Worten, im Zweifelsfall würden sie halt auch ein Gesetz entsprechend
+
+00:29:26.517 --> 00:29:31.027
+<v Tim Pritlove>so gestalten, dass vielleicht ihre Gruppen in irgendeiner Form herausgenommen
+
+00:29:31.027 --> 00:29:35.121
+<v Tim Pritlove>werden, sondern nur wenn da Arabisch gesprochen wird oder so, dann sonst halt nicht.
+
+00:29:37.043 --> 00:29:41.497
+<v Thomas Lohninger>Ja, also Österreich ist immer eigen. Das nächste Urteil, was wahrscheinlich
+
+00:29:41.497 --> 00:29:44.908
+<v Thomas Lohninger>vom Verfassungsgerichtshof kommen wird, ist das Kopftuchverbot.
+
+00:29:45.937 --> 00:29:49.227
+<v Thomas Lohninger>Das wird auch ganz heiß diskutiert im Land. Das ist auch ein Projekt,
+
+00:29:49.227 --> 00:29:50.789
+<v Thomas Lohninger>das die jetzige Regierung beschlossen hat.
+
+00:29:52.337 --> 00:29:59.577
+<v Thomas Lohninger>Und ja, insgesamt ist es, das sind einige sehr, sehr die Gesellschaft spaltende
+
+00:29:59.577 --> 00:30:03.583
+<v Thomas Lohninger>Themen, die jetzt auch diskutiert werden. Ich glaube bei Bundestrojaner,
+
+00:30:05.697 --> 00:30:08.027
+<v Thomas Lohninger>von den paar Umfragen, die ich kenne und gibt es nicht viele,
+
+00:30:08.027 --> 00:30:11.127
+<v Thomas Lohninger>ist es schon so, dass wenn man den Leuten erklärt, dass das ein Bundestrojaner
+
+00:30:11.127 --> 00:30:12.690
+<v Thomas Lohninger>ist, dann sind sie eher dagegen.
+
+00:30:13.357 --> 00:30:16.397
+<v Thomas Lohninger>Wenn sie sagen, soll man die Chats von Leuten überwachen können,
+
+00:30:16.397 --> 00:30:18.913
+<v Thomas Lohninger>wo ein Terrorverdacht vorstellt sind natürlich die Leute dafür.
+
+00:30:21.437 --> 00:30:24.057
+<v Thomas Lohninger>Aber Österreich hatte leider immer schon eine rechte Mehrheit.
+
+00:30:24.057 --> 00:30:29.873
+<v Thomas Lohninger>Also das ist seit Kreiskis Zeiten etwas, das das Land ausmacht.
+
+00:30:30.581 --> 00:30:34.389
+<v Thomas Lohninger>Aber ja, da kommen wir vielleicht auch zu sehr in nicht weihnachtliche Themen.
+
+00:30:34.662 --> 00:30:35.010
+<v Tim Pritlove>Mhm.
+
+00:30:36.136 --> 00:30:39.061
+<v Linus Neumann>Und dann haben jetzt irgendwie, also da haben dann letztendlich eure Grünen
+
+00:30:39.061 --> 00:30:43.521
+<v Linus Neumann>und die FPÖ haben zusammen dann diese Klage eingereicht und dann saßen die da
+
+00:30:43.521 --> 00:30:47.281
+<v Linus Neumann>in schönen, trauter Einheit und haben am Ende auf ihren Erfolg angestoßen oder
+
+00:30:47.281 --> 00:30:48.658
+<v Linus Neumann>wie muss ich mir das vorstellen?
+
+00:30:49.821 --> 00:30:54.581
+<v Thomas Lohninger>Ja, es war wirklich Christian Havernecker, der für die FPÖ diese ganze Klage,
+
+00:30:55.401 --> 00:31:01.501
+<v Thomas Lohninger>verantwortet hat und Alma Sadic, unsere ehemalige Justizministerin mit.
+
+00:31:04.141 --> 00:31:11.041
+<v Thomas Lohninger>Bosnischen, ex-jukoslawischen Wurzeln. Auch selber ein unter Anführungszeichen
+
+00:31:11.041 --> 00:31:15.281
+<v Thomas Lohninger>Flüchtlingskind und absolutes Role Model, weil sie es bis zur Justizministerin
+
+00:31:15.281 --> 00:31:18.047
+<v Thomas Lohninger>geschafft hat und finde ich eine extrem gute Justizministerin war.
+
+00:31:18.674 --> 00:31:24.682
+<v Thomas Lohninger>Und die beiden sind die hauptsächlichen Köpfe der Opposition für dieses Projekt gewesen.
+
+00:31:25.297 --> 00:31:30.221
+<v Thomas Lohninger>Und wir waren immer als die Berater dabei, die halt einfach den Parteien und
+
+00:31:30.221 --> 00:31:32.287
+<v Thomas Lohninger>dem Anwalt vor allem zugearbeitet haben.
+
+00:31:32.768 --> 00:31:37.751
+<v Thomas Lohninger>Ich war auch als Sachverständiger beim Verfassungsgerichtshof und habe auch
+
+00:31:37.751 --> 00:31:43.311
+<v Thomas Lohninger>da mitgewirkt bei der mündlichen Verhandlung und dementsprechend war natürlich
+
+00:31:43.311 --> 00:31:47.641
+<v Thomas Lohninger>jetzt auch die Jubelmeldung, dass man einfach wirklich mit diesem Projekt es geschafft hat,
+
+00:31:48.715 --> 00:31:55.241
+<v Thomas Lohninger>Und das kann nur gut sein, weil ich glaube, Österreich ist das einzige EU-Mitgliedsland,
+
+00:31:55.241 --> 00:31:57.602
+<v Thomas Lohninger>das im Moment keinen Staatstrojaner hat.
+
+00:31:58.403 --> 00:32:01.172
+<v Thomas Lohninger>Und das ist auch wichtig, dass wir nicht darüber reden, okay,
+
+00:32:01.403 --> 00:32:05.111
+<v Thomas Lohninger>gibt es EU überall, dann ist es ja die Norm, sondern nein, es gibt noch die
+
+00:32:05.111 --> 00:32:08.212
+<v Thomas Lohninger>Ausnahme, es gibt Länder, die einfach sagen, nee, das lehnen wir ab.
+
+00:32:08.741 --> 00:32:11.922
+<v Thomas Lohninger>Und ich glaube auch für die anderen Höchstgerichte ist es wichtig,
+
+00:32:12.398 --> 00:32:15.041
+<v Thomas Lohninger>dass da noch jemand mutig bleibt und dass man einfach sagt, nee,
+
+00:32:15.041 --> 00:32:19.701
+<v Thomas Lohninger>also das ist so ein starker Eingriff, den kann man nicht einfach im normalen
+
+00:32:19.701 --> 00:32:21.216
+<v Thomas Lohninger>Dienstweg durchwinken.
+
+00:32:23.480 --> 00:32:26.987
+<v Linus Neumann>Also wie muss ich mir das vorstellen, da sind jetzt also die Grünen und die
+
+00:32:26.987 --> 00:32:30.107
+<v Linus Neumann>Rechtsradikalen und machen zusammen eine Verfassungsbeschwerde,
+
+00:32:31.027 --> 00:32:33.517
+<v Linus Neumann>treffen sich dann so und machen alles klar, hier Thomas, wenn man es überlegt,
+
+00:32:33.517 --> 00:32:39.188
+<v Linus Neumann>kannst du mal, also das ist ja dann doch, kommt mir außergewöhnlich vor.
+
+00:32:41.220 --> 00:32:46.407
+<v Thomas Lohninger>Absolut, das ist auch eine für uns ganz einzigartige Situation,
+
+00:32:47.087 --> 00:32:52.034
+<v Thomas Lohninger>weil wir kommen mit sachpolitischen Argumenten, wieso wir das Gesetz ablehnen,
+
+00:32:52.609 --> 00:32:54.857
+<v Thomas Lohninger>und sind da ja auch extrem stringent.
+
+00:32:54.857 --> 00:32:58.727
+<v Thomas Lohninger>Weil bei der letzten Klage haben wir mit den Liberalen und den Sozialdemokraten
+
+00:32:58.727 --> 00:32:59.877
+<v Thomas Lohninger>genau dasselbe gemacht.
+
+00:32:59.877 --> 00:33:03.617
+<v Thomas Lohninger>Und in beiden Fällen brauchten wir wirklich die komplette Opposition.
+
+00:33:03.617 --> 00:33:10.237
+<v Thomas Lohninger>Es ging nicht, wenn du nicht wirklich beide Parteien zusammenbringst und da
+
+00:33:10.237 --> 00:33:14.507
+<v Thomas Lohninger>das Gesetz beschlossen wurde, war das auch der einzige Weg, es noch zu verhindern.
+
+00:33:14.507 --> 00:33:18.737
+<v Thomas Lohninger>Also entweder Staatstrainer wird Realität in Österreich oder man schafft es,
+
+00:33:18.737 --> 00:33:22.979
+<v Thomas Lohninger>dass diese Parteien dann doch für dieses eine Projekt zusammenarbeiten.
+
+00:33:23.624 --> 00:33:29.257
+<v Thomas Lohninger>Und nachdem ja die Entscheidung dann auch beim Höchstgericht liegt und am Ende
+
+00:33:29.257 --> 00:33:34.780
+<v Thomas Lohninger>ist das, was du da hinbringst, ein Schriftsatz, ist einfach diese Verfassungsbeschwerde,
+
+00:33:35.667 --> 00:33:39.287
+<v Thomas Lohninger>das ist ein One-Shot, dann vielleicht noch die schriftlichen Ausarbeitungen,
+
+00:33:39.967 --> 00:33:41.688
+<v Thomas Lohninger>wenn du die Replik der Bundesregierung hast.
+
+00:33:42.540 --> 00:33:46.169
+<v Thomas Lohninger>Und das war auch für die beiden Parteien,
+
+00:33:47.528 --> 00:33:51.048
+<v Thomas Lohninger>eine Notwehrgemeinschaft, haben sie es einmal genannt, dass man sagt,
+
+00:33:51.048 --> 00:33:59.968
+<v Thomas Lohninger>man muss dieses Ding verhindern und deswegen war für uns halt einfach das der
+
+00:33:59.968 --> 00:34:01.708
+<v Thomas Lohninger>einzige Weg, es zu verhindern. Und.
+
+00:34:03.728 --> 00:34:07.438
+<v Thomas Lohninger>Weil wir ja die lautesten Kritiker an dem Gesetz waren, war auch klar,
+
+00:34:07.438 --> 00:34:10.014
+<v Thomas Lohninger>ja gut, wenn sie das tun wollen.
+
+00:34:11.028 --> 00:34:16.118
+<v Thomas Lohninger>Und die Regierung hat ja ein bisschen darauf gehofft, dass die Prüfung der Verfassungskonformität
+
+00:34:16.118 --> 00:34:19.929
+<v Thomas Lohninger>durch den Gerichtshof schon noch vor dem Inkrafttreten passieren wird.
+
+00:34:20.184 --> 00:34:26.204
+<v Thomas Lohninger>Also gerade die NEOS haben klar kommuniziert, es ist auf jeden Fall verfassungskonform
+
+00:34:26.494 --> 00:34:32.788
+<v Thomas Lohninger>und wenn nicht, wird es uns ja eh der VfGH sagen, weil es wird schon die Opposition eine Klage machen.
+
+00:34:32.788 --> 00:34:37.888
+<v Thomas Lohninger>Also das war jetzt auch für alle irgendwie ausgerechnet, dass es diese Minderheit
+
+00:34:37.888 --> 00:34:42.988
+<v Thomas Lohninger>der Abgeordneten gibt, die es tun können und dass wir halt diejenigen sind,
+
+00:34:42.988 --> 00:34:46.377
+<v Thomas Lohninger>die dieser Klage die besten Sachargumente beibringen können.
+
+00:34:47.003 --> 00:34:53.406
+<v Thomas Lohninger>Und das dann politisch auszuhandeln, war sicherlich auch irgendwie ein bisschen,
+
+00:34:53.993 --> 00:34:57.033
+<v Thomas Lohninger>ein Act, ja, diese Gesprächsbasis überhaupt herzustellen.
+
+00:34:57.712 --> 00:35:03.688
+<v Thomas Lohninger>Und wie schon gesagt, Alma Sadic, die ehemalige Justizministerin mit ihrem Migrationshintergrund
+
+00:35:03.688 --> 00:35:06.128
+<v Thomas Lohninger>und Christian Hafenecker, der jetzt,
+
+00:35:06.828 --> 00:35:10.848
+<v Thomas Lohninger>wirklich kein Freund von einer diversen Gesellschaft ist, an einen Tisch zu
+
+00:35:10.848 --> 00:35:14.634
+<v Thomas Lohninger>bringen und zu schauen, dass die an so einem Projekt gemeinsam arbeiten,
+
+00:35:16.008 --> 00:35:16.568
+<v Thomas Lohninger>war gut.
+
+00:35:16.568 --> 00:35:20.224
+<v Thomas Lohninger>Und ich glaube auch, das Resultat gibt uns recht.
+
+00:35:20.416 --> 00:35:26.047
+<v Thomas Lohninger>Und die FPÖ ist aber, das muss man auch dazu sagen, jetzt...
+
+00:35:28.800 --> 00:35:31.870
+<v Thomas Lohninger>Von der Ideologie her sehe ich ja auch auf europäischer Ebene,
+
+00:35:31.870 --> 00:35:38.696
+<v Thomas Lohninger>wenn ich mir die Gruppierungen anschaue, wo AfD und FPÖ bis vor kurzem ja noch in einer Partei waren.
+
+00:35:39.253 --> 00:35:44.230
+<v Thomas Lohninger>Und viele dieser rechtsextremen Parteien denken und reden sehr ähnlich.
+
+00:35:44.230 --> 00:35:48.950
+<v Thomas Lohninger>Es gibt da Abstufungen. Du hast doch bei den ECRs und auch bei den Konservativen,
+
+00:35:48.950 --> 00:35:51.385
+<v Thomas Lohninger>manchmal sogar bei den Sozialdemokratenleuten im Europaparlament,
+
+00:35:51.757 --> 00:35:55.198
+<v Thomas Lohninger>die ähnliche unsagbare Dinge sagen.
+
+00:35:55.854 --> 00:36:02.019
+<v Thomas Lohninger>Also da ist, wenn man ein bisschen aus einem Land herauszoomt,
+
+00:36:03.981 --> 00:36:07.133
+<v Thomas Lohninger>auch eine ganz komische Gemengelade, weil es ist die Ideologie,
+
+00:36:07.307 --> 00:36:08.780
+<v Thomas Lohninger>die sich da wiederfindet.
+
+00:36:08.780 --> 00:36:12.560
+<v Thomas Lohninger>Nicht so sehr jetzt, wie sehr diese Parteien sich mögen oder nicht.
+
+00:36:12.560 --> 00:36:16.300
+<v Thomas Lohninger>Ich glaube, dass aufgrund der gemeinsamen Sprache und Geschichte die AfD und
+
+00:36:16.300 --> 00:36:21.250
+<v Thomas Lohninger>die FPÖ eine große Verbundenheit haben, aufgrund den dunkelsten Seiten unserer
+
+00:36:21.250 --> 00:36:22.174
+<v Thomas Lohninger>gemeinsamen Geschichte.
+
+00:36:23.550 --> 00:36:26.750
+<v Thomas Lohninger>Und darauf sind die stolz, das muss man auch ganz klar sagen.
+
+00:36:26.750 --> 00:36:30.910
+<v Thomas Lohninger>Das ist für die etwas, an das sie bewusst anschließen wollen.
+
+00:36:30.910 --> 00:36:37.476
+<v Thomas Lohninger>Da will ich in keinem Fall jetzt die FPÖ sozusagen auch in ein anderes Licht rücken, als sie sind.
+
+00:36:39.280 --> 00:36:39.629
+<v Thomas Lohninger>Mehr.
+
+00:36:41.412 --> 00:36:45.380
+<v Linus Neumann>Wie haben denn die Grünen, wie sind denn die beiden Parteien damit umgegangen jetzt?
+
+00:36:47.960 --> 00:36:49.759
+<v Linus Neumann>Also haben die dann gemeinsam,
+
+00:36:52.562 --> 00:36:56.457
+<v Linus Neumann>also haben die diesen Erfolg gemeinsam gefeiert? Haben die den sich selber an die,
+
+00:37:01.840 --> 00:37:05.040
+<v Linus Neumann>also halten die sich gegenseitig auf Distanz oder nicht?
+
+00:37:06.894 --> 00:37:14.720
+<v Thomas Lohninger>Also sie sind natürlich irgendwie die diametralen gegenseitigen Pole in vielen,
+
+00:37:15.780 --> 00:37:17.181
+<v Thomas Lohninger>gesellschaftspolitischen Fragen.
+
+00:37:19.056 --> 00:37:23.440
+<v Thomas Lohninger>Und dann aber bei diesem Netzpolitikthema finden sie sich dann doch wieder.
+
+00:37:24.269 --> 00:37:28.720
+<v Thomas Lohninger>Also da gibt es oft eine ähnlich geartete Ablehnung, muss man aber auch dazu
+
+00:37:28.720 --> 00:37:31.600
+<v Thomas Lohninger>sagen, das war bei der Sozialdemokratie und bei den Liberalen ähnlich,
+
+00:37:31.600 --> 00:37:34.967
+<v Thomas Lohninger>als die noch in Opposition waren. Die waren da auch ganz oft unserer Meinung.
+
+00:37:36.660 --> 00:37:42.750
+<v Thomas Lohninger>Und es gab eine Pressekonferenz, als dieses Projekt gestartet wurde und die
+
+00:37:42.750 --> 00:37:46.635
+<v Thomas Lohninger>Klage eingebracht von Alma Sadic und Christian Havernecker,
+
+00:37:47.355 --> 00:37:51.520
+<v Thomas Lohninger>und jetzt aber als der Urteilsspruch kam, gab es getrennte Kommunikation von
+
+00:37:51.520 --> 00:37:54.017
+<v Thomas Lohninger>beiden Parteien, da haben sie sich nicht nochmal,
+
+00:37:55.300 --> 00:37:58.800
+<v Thomas Lohninger>auf eine Bühne gestellt und gemeinsam eine Nachricht abgesendet,
+
+00:37:58.800 --> 00:38:03.130
+<v Thomas Lohninger>beide haben es aber natürlich als Erfolg und Jubelmeldung und Und guter Tag
+
+00:38:03.130 --> 00:38:06.416
+<v Thomas Lohninger>für die Grundrechte war, glaube ich, der gemeinsame Nenner von beiden.
+
+00:38:11.601 --> 00:38:11.711
+<v Linus Neumann>Hm.
+
+00:38:13.778 --> 00:38:18.021
+<v Thomas Lohninger>Aber ich meine, das ist halt, ich weiß, das sind wir auch anders als andere
+
+00:38:18.021 --> 00:38:21.361
+<v Thomas Lohninger>Organisationen. Wir machen halt wirklich Sach- und keine Parteipolitik,
+
+00:38:21.361 --> 00:38:23.351
+<v Thomas Lohninger>also auch im Europaparlament.
+
+00:38:24.291 --> 00:38:30.021
+<v Thomas Lohninger>Wenn wir da eine Mehrheit brauchen, dann reden wir mit allen gewählten VolksvertreterInnen.
+
+00:38:30.021 --> 00:38:32.303
+<v Thomas Lohninger>Wir würden uns aber nicht auf eine Bühne stellen mit denen.
+
+00:38:32.460 --> 00:38:35.671
+<v Thomas Lohninger>Also das ist der große Unterschied, dass wir sie nicht bestärken,
+
+00:38:35.671 --> 00:38:40.901
+<v Thomas Lohninger>aber wir gehen durchaus mit den Sachargumenten auf alle Parteien zu,
+
+00:38:40.901 --> 00:38:44.209
+<v Thomas Lohninger>weil am Ende brauchst du in einer Demokratie eine Mehrheit.
+
+00:38:45.003 --> 00:38:48.901
+<v Tim Pritlove>Ja und für euch ist ja am Ende auch das Ergebnis entscheidend,
+
+00:38:48.901 --> 00:38:51.531
+<v Tim Pritlove>nicht wie die das jetzt verkaufen, darstellen oder sich,
+
+00:38:52.291 --> 00:38:56.231
+<v Tim Pritlove>dafür feiern, das sind ja eh alles Verhaltensweisen, die sich von heute auf
+
+00:38:56.231 --> 00:39:00.951
+<v Tim Pritlove>morgen jederzeit ändern, nicht nur ändern können, sondern sich auch ändern und,
+
+00:39:01.651 --> 00:39:04.309
+<v Tim Pritlove>euer Ziel war das zu verhindern, das habt ihr geschafft und fertig.
+
+00:39:07.693 --> 00:39:11.785
+<v Thomas Lohninger>Ja, ich hoffe so sehr, das ist das Ende vom Lied und jetzt nach zehn Jahren,
+
+00:39:12.418 --> 00:39:17.559
+<v Thomas Lohninger>Bundestrainer, Staatsstrainer für immer beerdigt in Österreich und wir können
+
+00:39:17.559 --> 00:39:18.719
+<v Thomas Lohninger>zu anderen Sachen übergehen.
+
+00:39:18.719 --> 00:39:22.569
+<v Tim Pritlove>Ich nehme deinen Optimismus ein bisschen over the top, weil ich meine,
+
+00:39:22.569 --> 00:39:24.893
+<v Tim Pritlove>wir hatten das ja nun in Deutschland auch x-mal,
+
+00:39:26.803 --> 00:39:31.409
+<v Tim Pritlove>dass die Vorratsdatenspeicherung in welcher Form auch immer vom Verfassungsgericht
+
+00:39:31.409 --> 00:39:37.809
+<v Tim Pritlove>abgeschmettert wurde, aber allein dieser Satz mit, naja, so generell zulässig ist es schon,
+
+00:39:38.912 --> 00:39:44.309
+<v Tim Pritlove>das ist eigentlich die Vorlage für den nächsten Aufschlag, weil solange das
+
+00:39:44.309 --> 00:39:48.629
+<v Tim Pritlove>im Raum steht, wird es immer jemanden geben, der sagt so, wenn wir diesen Satz
+
+00:39:48.629 --> 00:39:51.565
+<v Tim Pritlove>ändern und das hier noch machen, dann kriegen wir das schon irgendwie durch.
+
+00:39:52.036 --> 00:39:56.459
+<v Tim Pritlove>Und die Zeiten ändern sich und die Richter vielleicht auch. Also da wäre ich
+
+00:39:56.459 --> 00:39:59.745
+<v Tim Pritlove>jetzt nicht so optimistisch, wenn das jetzt sozusagen erstmal,
+
+00:40:00.946 --> 00:40:05.062
+<v Tim Pritlove>erstmal vielleicht über Weihnachten erstmal die Klappe hält, das Thema.
+
+00:40:05.899 --> 00:40:11.784
+<v Linus Neumann>Ja, diese, genau das, also die, woran dann irgendwie die Verfassungswidrigkeit,
+
+00:40:13.154 --> 00:40:17.061
+<v Linus Neumann>von etwas festgemacht wird, ist ja dann immer auch.
+
+00:40:19.659 --> 00:40:25.391
+<v Linus Neumann>Die Gebrauchsanweisung für den nächsten Anlauf. Was das politisch,
+
+00:40:27.278 --> 00:40:37.210
+<v Linus Neumann>Und letztendlich, also bei ja vielen dieser Akteurinnen und Akteure relativ klar eben der Weg ist,
+
+00:40:38.296 --> 00:40:44.083
+<v Linus Neumann>wie auch so ein Verfassungsgericht oder so ein Verfassungsurteil wahrgenommen
+
+00:40:44.083 --> 00:40:50.103
+<v Linus Neumann>wird als Anleitung, wie man es dann doch noch hinbekommt.
+
+00:40:50.563 --> 00:40:54.426
+<v Linus Neumann>Und das ist jetzt auch quasi als eine, ja, so eine,
+
+00:40:55.936 --> 00:40:58.603
+<v Linus Neumann>also man kann natürlich so und so drüber urteilen, wenn man sagt, ach,
+
+00:40:59.203 --> 00:41:01.643
+<v Linus Neumann>okay, dann gehen wir erstmal, dass es quasi eingepreist wird,
+
+00:41:01.643 --> 00:41:04.813
+<v Linus Neumann>komm, dann gehen wir erstmal hier in die volle Extremposition und dann wird
+
+00:41:04.813 --> 00:41:08.163
+<v Linus Neumann>das Verfassungsgericht schon sagen, was wir ändern müssen, dann werden wir das
+
+00:41:08.163 --> 00:41:13.624
+<v Linus Neumann>machen, dann sind wir genau an den Grenzen, gerade noch an den Grenzen der Verfassung.
+
+00:41:14.262 --> 00:41:16.567
+<v Linus Neumann>Statt die Verfassung eben auch als eine,
+
+00:41:19.163 --> 00:41:22.463
+<v Linus Neumann>ja da hat man glaube ich auch, ist wahrscheinlich ein unterschiedliches Verständnis davon,
+
+00:41:23.263 --> 00:41:26.483
+<v Linus Neumann>was so ein Staat in seinem Kern ausmacht, dass man sagt, die Verfassung,
+
+00:41:27.335 --> 00:41:31.763
+<v Linus Neumann>ist die Grundstücksgrenze und bis dahin wird das Feld bestellt oder wo man sagt,
+
+00:41:31.763 --> 00:41:38.133
+<v Linus Neumann>die Verfassung kennzeichnet die Grenzen des guten Geschmacks und der Werte dieses
+
+00:41:38.133 --> 00:41:41.263
+<v Linus Neumann>Landes und da wollen wir gar nicht erst an die Grenzen kommen.
+
+00:41:45.084 --> 00:41:48.795
+<v Linus Neumann>Ist dann ja, eine,
+
+00:41:50.385 --> 00:41:56.840
+<v Linus Neumann>Wahrscheinlich eine Frage des Charakters oder auch der politischen Ausrichtung.
+
+00:41:57.683 --> 00:42:01.305
+<v Linus Neumann>Womit wir, glaube ich, bei der Vorratsdatenspeicherung wären,
+
+00:42:01.305 --> 00:42:05.600
+<v Linus Neumann>die der Tim ja gerade schon eingeleitet hat.
+
+00:42:07.515 --> 00:42:09.884
+<v Tim Pritlove>Ich habe das nicht eingeleitet, das waren die Politiker.
+
+00:42:10.234 --> 00:42:16.560
+<v Linus Neumann>Ja, und wisst ihr wann Vorratsdatenspeicherung zum ersten Mal so diskutiert wurde?
+
+00:42:21.195 --> 00:42:25.915
+<v Thomas Lohninger>Also die Richtlinie ist glaube ich aus 2004 und waren es nicht irgendwie die
+
+00:42:25.915 --> 00:42:31.355
+<v Thomas Lohninger>Anschläge von Lissabon Anfang der 2000er Jahre, die so die erste Debatte gestartet haben?
+
+00:42:31.355 --> 00:42:35.560
+<v Linus Neumann>Also die Debatte selber, die Idee läuft seit ungefähr 25 Jahren.
+
+00:42:35.699 --> 00:42:42.147
+<v Linus Neumann>Also um 2001, 2002 nach dem 11. September.
+
+00:42:43.215 --> 00:42:46.797
+<v Linus Neumann>Erstmals so dann Cybercrime Convention und so weiter.
+
+00:42:47.895 --> 00:42:52.254
+<v Linus Neumann>Wir müssen Verkehrsdaten länger speichern. Das muss ich immer kurz erklären.
+
+00:42:58.377 --> 00:43:04.055
+<v Linus Neumann>Wenn du einen Internetanschluss hast, dann wird dort unterschieden zwischen,
+
+00:43:04.694 --> 00:43:09.437
+<v Linus Neumann>den Stammdaten, das wäre also, welche Anschlussnummer hat der,
+
+00:43:09.737 --> 00:43:10.928
+<v Linus Neumann>wo geht die Rechnung hin,
+
+00:43:11.797 --> 00:43:14.945
+<v Linus Neumann>das ist also, die Stammdaten, die ändern sich nicht.
+
+00:43:15.433 --> 00:43:20.667
+<v Linus Neumann>Und dann die Verkehrsdaten hier spezifisch in diesem Fall, wir haben es in der
+
+00:43:20.667 --> 00:43:22.846
+<v Linus Neumann>Sendung schon öfter erklärt, aber ich fasse es nochmal zusammen.
+
+00:43:25.117 --> 00:43:32.552
+<v Linus Neumann>Im Internet gibt es IP-Adressen. IP-Adressen sind die Adressen,
+
+00:43:32.993 --> 00:43:36.221
+<v Linus Neumann>die ein Gerät hat oder einen Anschluss hat.
+
+00:43:37.103 --> 00:43:42.338
+<v Linus Neumann>In eurem lokalen Netz hat jeder Rechner eine IP-Adresse,
+
+00:43:43.226 --> 00:43:44.579
+<v Linus Neumann>wahrscheinlich irgendwo im,
+
+00:43:45.124 --> 00:43:52.978
+<v Linus Neumann>RFC 1918-Bereich, meistens so 192.168.178 und dann eine Zahl dahinter und,
+
+00:43:54.720 --> 00:43:59.727
+<v Linus Neumann>der Internet-Router hat auch eine IP-Adresse und die eben im großen weiten Internet.
+
+00:43:59.727 --> 00:44:03.125
+<v Linus Neumann>Wo kriegt der seine IP-Adresse her? Ja, von eurem Internetprovider.
+
+00:44:03.793 --> 00:44:12.977
+<v Linus Neumann>Und dieser Internetprovider hat eventuell gar nicht so viele IP-Adressen wie Geräte.
+
+00:44:14.021 --> 00:44:15.687
+<v Linus Neumann>Vielleicht hat er auch ungefähr so viele.
+
+00:44:16.976 --> 00:44:23.414
+<v Linus Neumann>Im Mobilfunkbereich ist es üblich, vielleicht mehrere Endgeräte über eine IP-Adresse
+
+00:44:23.530 --> 00:44:25.753
+<v Linus Neumann>rausgehen zu lassen, je nachdem.
+
+00:44:26.857 --> 00:44:32.940
+<v Linus Neumann>Beim Festnetzanschluss ist es schon üblich, dass der eine Anschluss hat eine IP.
+
+00:44:35.528 --> 00:44:39.718
+<v Linus Neumann>Die wechseln am laufenden Band. Das ist auch gar nicht so schlecht,
+
+00:44:39.822 --> 00:44:44.629
+<v Linus Neumann>weil sonst wären ja eure Handlungen im Internet,
+
+00:44:45.714 --> 00:44:51.336
+<v Linus Neumann>quasi auf unendliche Zeit oder zumindest für die Dauer eures Anschlusses verkettbar.
+
+00:44:51.776 --> 00:44:54.656
+<v Linus Neumann>Was weiß ich, rufst du da auf und man könnte immer sehen, ach hör mal,
+
+00:44:54.656 --> 00:44:58.097
+<v Linus Neumann>das ist doch die IP von dem Tim, der war das jetzt hier.
+
+00:45:00.163 --> 00:45:06.386
+<v Linus Neumann>Und deswegen werden dir also üblicherweise alle innerhalb von 24 Stunden einmal
+
+00:45:06.386 --> 00:45:10.546
+<v Linus Neumann>rotiert, hast du wieder eine neue IP-Adresse, sodass dein Handeln im Internet
+
+00:45:10.546 --> 00:45:12.772
+<v Linus Neumann>von heute mit dem Handeln im Internet von morgen,
+
+00:45:13.696 --> 00:45:15.466
+<v Linus Neumann>nicht in Verbindung gebracht werden kann.
+
+00:45:15.466 --> 00:45:19.407
+<v Linus Neumann>Relativ sinnvolle Lösung.
+
+00:45:19.691 --> 00:45:27.206
+<v Linus Neumann>Jetzt stellt sich die Frage, was machen wir denn, wenn jetzt jemand was Falsches
+
+00:45:27.206 --> 00:45:31.906
+<v Linus Neumann>im Internet macht und wir möchten wissen, wer war das?
+
+00:45:31.906 --> 00:45:37.236
+<v Linus Neumann>Wir haben die IP-Adresse, wir wissen hier, der hat irgendwie was runtergeladen oder so.
+
+00:45:37.316 --> 00:45:43.548
+<v Linus Neumann>Also wir möchten jetzt wissen, wer ist das? Dann kann man eine Auskunft verlangen und.
+
+00:45:45.616 --> 00:45:51.376
+<v Linus Neumann>Je nachdem, bei welchem Provider die Adresse ist oder so, hast du so ein paar
+
+00:45:51.376 --> 00:45:56.581
+<v Linus Neumann>Wochen Erfolgsaussicht, dass der Provider diese Daten noch hat.
+
+00:45:57.115 --> 00:46:03.721
+<v Linus Neumann>Für den Fall, dass irgendeine akute Sache ist, lebt von die Abmahnindustrie,
+
+00:46:03.912 --> 00:46:09.486
+<v Linus Neumann>weil die das einfach schnell genug hinkriegt, im Serienbriefverfahren alle die
+
+00:46:09.486 --> 00:46:10.826
+<v Linus Neumann>in dem Torrent waren, zack.
+
+00:46:12.936 --> 00:46:17.786
+<v Linus Neumann>Anzeigen, Auskunft verlangen von dem Provider und dann Brief hinschicken und
+
+00:46:17.786 --> 00:46:20.578
+<v Linus Neumann>sagen wir wollen jetzt 1000 Euro dafür haben oder was sie dann immer verlangen,
+
+00:46:22.181 --> 00:46:31.410
+<v Linus Neumann>und die Idee der Vorwärtsdatenspeicherung ist die Speicherdauer gesetzlich hochzuziehen und zu verlängern.
+
+00:46:33.640 --> 00:46:38.277
+<v Linus Neumann>Damit, ich sag's jetzt mal ein bisschen zynisch, damit diese Option,
+
+00:46:39.400 --> 00:46:48.341
+<v Linus Neumann>die Anschlussinhaberin mitgeteilt zu bekommen, nicht nur einer extrem profitablen,
+
+00:46:50.120 --> 00:46:55.290
+<v Linus Neumann>Abmahnindustrie zur Verfügung steht, die mit dem Automatisierungsgrad und dem
+
+00:46:55.290 --> 00:46:59.070
+<v Linus Neumann>Profit das Ganze in kürzester Zeit hinkriegt, sondern auch,
+
+00:47:00.613 --> 00:47:07.420
+<v Linus Neumann>so etwas wie einer staatlichen Behörde, die mit den dort gebotenen Rast- und
+
+00:47:07.420 --> 00:47:14.300
+<v Linus Neumann>Pausenzeiten arbeitet und vielleicht nicht innerhalb von 14 Tagen ist auf die Kette, kriegt,
+
+00:47:15.600 --> 00:47:18.144
+<v Linus Neumann>jemanden zu verfolgen, sondern vielleicht drei Monate braucht.
+
+00:47:20.472 --> 00:47:20.920
+<v Linus Neumann>Und,
+
+00:47:23.003 --> 00:47:26.650
+<v Linus Neumann>dieser Gedanke könnt ihr jetzt erstmal vielleicht...
+
+00:47:29.170 --> 00:47:31.994
+<v Linus Neumann>Kann einleuchtend sein oder überzeugend sein, dass man sagt,
+
+00:47:31.994 --> 00:47:37.968
+<v Linus Neumann>ja, das vielleicht ein bisschen länger zu speichern, damit nicht die Uhr so kurz tickt.
+
+00:47:39.059 --> 00:47:42.114
+<v Linus Neumann>Das klingt ja vielleicht schon ganz sinnvoll. Hat natürlich aber auch einige
+
+00:47:42.114 --> 00:47:46.104
+<v Linus Neumann>Nachteile, denn wenn die Daten erstmal da sind, dann werden ja auch immer mehr
+
+00:47:46.104 --> 00:47:48.674
+<v Linus Neumann>Leute darauf zurückgreifen wollen.
+
+00:47:48.674 --> 00:47:52.414
+<v Linus Neumann>Und abgesehen davon, diese Daten werden ja dann eben auch über alle gespeichert,
+
+00:47:53.491 --> 00:48:03.011
+<v Linus Neumann>und nicht nur von denjenigen, die eine Straftat im Internet begangen haben.
+
+00:48:04.398 --> 00:48:09.984
+<v Linus Neumann>Und diese Diskussion findet also jetzt über längere Zeit statt.
+
+00:48:09.984 --> 00:48:16.780
+<v Linus Neumann>Das Problem davon ist, du hast dann sowas wie eine feste Deanonymisierbarkeit und.
+
+00:48:20.374 --> 00:48:27.218
+<v Linus Neumann>Eine feste Zuordnung von Anschlüssen und damit jeder Handlung im Internet zu einer festen Adresse.
+
+00:48:27.339 --> 00:48:33.108
+<v Linus Neumann>Und diese Sammlung, dazu sollen dann eben die Provider verpflichtet werden,
+
+00:48:33.914 --> 00:48:39.720
+<v Linus Neumann>die natürlich dafür dann auch entsprechende Infrastrukturen bereitstellen und aufhalten müssen.
+
+00:48:40.492 --> 00:48:48.288
+<v Linus Neumann>Und wie ich glaube, einer der Richter des Bundesverfassungsgerichtes im ersten
+
+00:48:48.492 --> 00:48:53.316
+<v Linus Neumann>Urteil, als das als verfassungswidrig abgeurteilt wurde, sagte,
+
+00:48:54.294 --> 00:48:56.735
+<v Linus Neumann>wo der Trog ist, da sammeln sich die Schweine.
+
+00:48:58.366 --> 00:48:59.277
+<v Linus Neumann>Dass also.
+
+00:49:01.973 --> 00:49:07.340
+<v Linus Neumann>Wenn eine Datensammlung erst einmal da ist, natürlich immer mehr Ansprüche darauf erhoben werden.
+
+00:49:07.532 --> 00:49:15.083
+<v Linus Neumann>Sei es, dass dann die Schwellen, bei welcher Art von Anfangsverdacht ein Zugriff
+
+00:49:15.083 --> 00:49:19.833
+<v Linus Neumann>auf diese Daten möglich wäre, immer weiter heruntergehen.
+
+00:49:19.833 --> 00:49:23.426
+<v Linus Neumann>Sei es, dass natürlich dann die ganzen privaten.
+
+00:49:25.684 --> 00:49:29.503
+<v Linus Neumann>Verfahren, die sagen, diese Daten gibt es ja und ich habe ja hier einen Rechtsanspruch
+
+00:49:29.503 --> 00:49:33.189
+<v Linus Neumann>und deswegen brauche ich die, dass die darauf Zugriff verlangen.
+
+00:49:33.322 --> 00:49:41.896
+<v Linus Neumann>Während, und auch das ist ja sicher allen klar, professionelle Kriminelle.
+
+00:49:43.718 --> 00:49:49.483
+<v Linus Neumann>Sowieso darauf achten, dass ihre Ausgangs-IP-Adresse wunderschön markiert ist.
+
+00:49:50.003 --> 00:49:58.893
+<v Linus Neumann>Nutzen ein VPN oder ein Tor-Netzwerk und begehen also die schweren Straftaten,
+
+00:49:58.893 --> 00:50:00.767
+<v Linus Neumann>mit denen das alles immer begründet wird.
+
+00:50:01.563 --> 00:50:04.153
+<v Linus Neumann>Und selbstverständlich auch hier, es gibt immer nur zwei Straftaten,
+
+00:50:04.153 --> 00:50:08.163
+<v Linus Neumann>mit denen alles begründet wird, Terrorismus und Kindesmissbrauch.
+
+00:50:09.155 --> 00:50:13.132
+<v Linus Neumann>Auch hier immer die große Diskussion. Diejenigen, die das machen, sind natürlich,
+
+00:50:14.995 --> 00:50:21.833
+<v Linus Neumann>aufgrund der Schwere der Straftaten, die sie da begehen, sowieso so vorsichtig,
+
+00:50:21.833 --> 00:50:24.214
+<v Linus Neumann>dass die das Risiko nicht eingehen,
+
+00:50:26.283 --> 00:50:30.843
+<v Linus Neumann>aufgrund ihres Heimanschlusses in den Knast zu wandern.
+
+00:50:33.583 --> 00:50:38.043
+<v Linus Neumann>2007, 2008 hat der Bundestag das erste Gesetz dazu verabschiedet,
+
+00:50:38.043 --> 00:50:41.003
+<v Linus Neumann>sechs Monate Speicherfrist, das ist dann am 1.8.
+
+00:50:41.003 --> 00:50:47.009
+<v Linus Neumann>In Kraft getreten, dann gab es eine Massenverfassungsbeschwerde mit 34.000 Beschwerdeführern,
+
+00:50:48.390 --> 00:50:50.753
+<v Linus Neumann>und Eilbeschlüsse, die dann,
+
+00:50:51.907 --> 00:50:58.503
+<v Linus Neumann>weil der Eingriff hier so stark war, vom Bundesverfassungsgericht ausgesprochen
+
+00:50:58.503 --> 00:51:01.073
+<v Linus Neumann>wurden, die gesagt haben, okay, das wollen wir erstmal gar nicht implementieren,
+
+00:51:01.073 --> 00:51:02.193
+<v Linus Neumann>das urteilen wir erstmal ab.
+
+00:51:02.193 --> 00:51:07.413
+<v Linus Neumann>Das wurde dann 2010, gab es dann das Urteil, die sagten, das Gesetz ist nicht
+
+00:51:07.413 --> 00:51:11.583
+<v Linus Neumann>dicht, die Speicherung ohne Zweckbindungen und ohne hohe Sicherheitsstandards
+
+00:51:11.583 --> 00:51:14.902
+<v Linus Neumann>kann man so nicht machen. Denn da wurde einfach gesagt, das muss gespeichert werden.
+
+00:51:15.842 --> 00:51:24.967
+<v Linus Neumann>Das Ganze wurde 2006, das war auch der Auslöser, warum es überhaupt ein deutsches Gesetz gab,
+
+00:51:27.483 --> 00:51:30.933
+<v Linus Neumann>durch eine EU-Richtlinie vorgegeben. Also es war dann auch so,
+
+00:51:30.933 --> 00:51:32.483
+<v Linus Neumann>dass die EU gesagt hat, das braucht man.
+
+00:51:33.173 --> 00:51:40.749
+<v Linus Neumann>Dieses 2008er Gesetz, 2007, 2008er Gesetz, 2007 erlassen, 2008 in Kraft getreten,
+
+00:51:41.022 --> 00:51:47.982
+<v Linus Neumann>das war die Umsetzung dieser Richtlinie. Dann wurde vom EuGH 2014 die Richtlinie.
+
+00:51:49.336 --> 00:51:56.283
+<v Linus Neumann>Als ungültig und nicht europarechtskonform abgeurteilt. Woraufhin dann der Deutsche Bundestag?
+
+00:51:56.283 --> 00:52:01.063
+<v Thomas Lohninger>Das war unser Verfahren damals sogar. Das war, als wir noch AK Vorrat hießen.
+
+00:52:01.063 --> 00:52:03.713
+<v Thomas Lohninger>Das haben wir 2014. Nur kurz angemerkt.
+
+00:52:03.713 --> 00:52:06.663
+<v Linus Neumann>Ja, sag, sag, erzähl. Wie habt ihr das damals?
+
+00:52:07.963 --> 00:52:11.433
+<v Thomas Lohninger>Es war nicht so wie jetzt gerade vorher beim Staatstrojaner mit einem Drittel
+
+00:52:11.433 --> 00:52:13.383
+<v Thomas Lohninger>der Abgeordneten, sondern eben
+
+00:52:13.383 --> 00:52:17.588
+<v Thomas Lohninger>wirklich mit Betroffenen, als es diese Vorratsdatenspeicherung schon gab.
+
+00:52:18.047 --> 00:52:23.213
+<v Thomas Lohninger>Mit 11.141 betroffenen Menschen mit Handy- oder Festnetzvertrag sind wir zum
+
+00:52:23.213 --> 00:52:26.933
+<v Thomas Lohninger>Verfassungsgerichtshof gegangen. Der hat uns an den EuGH verwiesen und dort
+
+00:52:26.933 --> 00:52:31.537
+<v Thomas Lohninger>konnten wir 2014 die EU-Richtlinie zur Vorratsdatenspeicherung zu Fall bringen.
+
+00:52:32.105 --> 00:52:37.783
+<v Thomas Lohninger>Und das war das erste Mal, dass der Europäische Gerichtshof ein EU-Gesetz zur Gänze aufgehoben hat.
+
+00:52:38.363 --> 00:52:43.535
+<v Thomas Lohninger>Und seitdem gibt es auch keine verpflichtende Vorratsdatenschweicherung mehr auf EU-Ebene.
+
+00:52:44.168 --> 00:52:49.422
+<v Thomas Lohninger>Und seitdem gab es auch zig EuGH-Urteiler, die alle in anderer Form leicht abgewandelt
+
+00:52:49.619 --> 00:52:53.050
+<v Thomas Lohninger>denselben Grundsatz bestätigt haben. Anlassose Massenüberwachung geht nicht.
+
+00:52:54.774 --> 00:52:58.252
+<v Linus Neumann>Das hat sich in Deutschland noch nicht rumgesprochen, denn nur ein Jahr später
+
+00:52:58.252 --> 00:53:05.461
+<v Linus Neumann>brachte der Bundestag dann ein Gesetz ein mit zehn Wochen für IP und Verbindungsdaten,
+
+00:53:06.523 --> 00:53:09.681
+<v Linus Neumann>und vier Wochen für Standortdaten. Auch das,
+
+00:53:11.822 --> 00:53:17.274
+<v Linus Neumann>wenn du im Mobilfunk eine Verbindung herstellst, weißt das Mobilfunknetz,
+
+00:53:17.413 --> 00:53:19.114
+<v Linus Neumann>an welche Zelle du eingebucht bist,
+
+00:53:19.567 --> 00:53:23.316
+<v Linus Neumann>und wenn es sich aktiv bemüht, kann das Mobilfunknetz sehr, sehr genau sagen,
+
+00:53:23.542 --> 00:53:27.623
+<v Linus Neumann>wo du dich gerade befindest in Städten genauer als auf dem Land.
+
+00:53:28.105 --> 00:53:37.162
+<v Linus Neumann>Und auch diese Daten zu speichern, war dann Teil dieser Vorratsdatenspeicherung, was insofern sehr.
+
+00:53:39.662 --> 00:53:46.732
+<v Linus Neumann>Also irrsinnig ist, weil du damit das Telefon und die, sagen wir mal,
+
+00:53:46.732 --> 00:53:49.415
+<v Linus Neumann>wir wollen im Zweifelsfall mal wissen,
+
+00:53:51.487 --> 00:53:56.152
+<v Linus Neumann>wo welcher Anschluss, von welchem Anschluss diese Verbindung oder diese Straftat
+
+00:53:56.152 --> 00:54:00.514
+<v Linus Neumann>oder was dieses IP-Paket, das hier so viel Ungemach gestiftet hat, ausging,
+
+00:54:01.809 --> 00:54:04.662
+<v Linus Neumann>dass du das nebenbei noch zu einer Standortüberwachung machst,
+
+00:54:04.662 --> 00:54:05.822
+<v Linus Neumann>weil wenn das Mobilfunknetz,
+
+00:54:07.161 --> 00:54:12.642
+<v Linus Neumann>bei jeder Transaktion oder bei jeder Nutzung auch die Zellen mitspeichern muss
+
+00:54:12.642 --> 00:54:16.982
+<v Linus Neumann>oder den Standort mitspeichern muss, dann muss es das auch bei Eingehenden,
+
+00:54:16.982 --> 00:54:18.582
+<v Linus Neumann>ja und dann kannst du quasi durch,
+
+00:54:20.122 --> 00:54:23.802
+<v Linus Neumann>stille SMS das Mobiltelefon.
+
+00:54:27.542 --> 00:54:33.222
+<v Linus Neumann>Zu einem GPS-Tracker, rechtlich einer Standortüberwachung, missbrauchen.
+
+00:54:33.222 --> 00:54:34.757
+<v Linus Neumann>Ja, also das ist Irrsinn.
+
+00:54:36.968 --> 00:54:40.642
+<v Linus Neumann>Dann gab es ein zweites EuGH-Urteil und vielleicht kannst du mir sagen,
+
+00:54:40.642 --> 00:54:43.502
+<v Linus Neumann>wie das überhaupt kam. Da wurde nicht gesagt, die allgemeine unterschiedslose
+
+00:54:43.502 --> 00:54:50.162
+<v Linus Neumann>Speicherung ist grundsätzlich zulässig. Das ist das Tele2-Watson-Verfahren 2016 vor dem EuGH.
+
+00:54:52.817 --> 00:54:57.207
+<v Thomas Lohninger>Ja, es gab leider bei den darauffolgenden Urteilen dann immer mehr Carve-Outs,
+
+00:54:57.207 --> 00:55:01.152
+<v Thomas Lohninger>die gemacht wurden, vor allem in Richtung nationale Sicherheit.
+
+00:55:01.750 --> 00:55:05.906
+<v Thomas Lohninger>Das ist dann halt eben doch unter gewissen Umständen möglich sein kann,
+
+00:55:06.434 --> 00:55:10.947
+<v Thomas Lohninger>eine Vorratsdatenspeicherung zu machen, aber eben nicht zur normalen Strafverfolgung,
+
+00:55:10.947 --> 00:55:14.480
+<v Thomas Lohninger>sondern nur zur zum Beispiel Abwehr von Terrorangriffen.
+
+00:55:15.537 --> 00:55:20.067
+<v Thomas Lohninger>Das ist dann wirklich so, da muss man die Randnummern des Urteils genau lesen
+
+00:55:20.067 --> 00:55:24.477
+<v Thomas Lohninger>und das ist so auch nicht ganz dringend über die Jahre, weil ich glaube wir
+
+00:55:24.477 --> 00:55:27.917
+<v Thomas Lohninger>sind inzwischen schon bei Urteil Nummer 6 in dem Thema.
+
+00:55:28.562 --> 00:55:31.237
+<v Thomas Lohninger>Ja, es wurde ja immer wieder probiert. Die Mehrzahl der EU-Länder haben ja auch
+
+00:55:31.237 --> 00:55:33.281
+<v Thomas Lohninger>noch Vorratsdatenspeicherung, wenn man sich wundert.
+
+00:55:33.740 --> 00:55:37.297
+<v Thomas Lohninger>Die Urteile sind da klar, aber es gibt auch einige Gesetze national,
+
+00:55:37.297 --> 00:55:39.847
+<v Thomas Lohninger>die klar europarechtswidrig sind.
+
+00:55:40.977 --> 00:55:44.817
+<v Thomas Lohninger>Aber es ist da natürlich auch dieser politische Druck die ganze Zeit.
+
+00:55:44.817 --> 00:55:46.279
+<v Thomas Lohninger>Man will dieses Instrument haben.
+
+00:55:46.765 --> 00:55:49.466
+<v Thomas Lohninger>Dem folgt das Gericht natürlich auch irgendwann einmal.
+
+00:55:50.257 --> 00:55:54.619
+<v Thomas Lohninger>Wenn man ihnen immer wieder dasselbe Frage stellt, wird man immer differenziertere Antworten bekommen.
+
+00:55:55.212 --> 00:55:59.077
+<v Thomas Lohninger>Und was auf jeden Fall nicht passiert ist, ist, dass die Kommission mal tätig
+
+00:55:59.077 --> 00:56:03.727
+<v Thomas Lohninger>wird und die schlimmsten Massenüberwachungen ahndet. Da gibt es das Instrument
+
+00:56:03.727 --> 00:56:05.209
+<v Thomas Lohninger>des Vertragsverletzungsverfahren.
+
+00:56:05.743 --> 00:56:09.579
+<v Thomas Lohninger>Das hält sie in der Hand, tut die Kommission aber auch aus politischen Erwägungsgründen nicht.
+
+00:56:10.015 --> 00:56:13.187
+<v Thomas Lohninger>Und dass gerade auch Deutschland, wo Datenschutz ja sehr wichtig genommen wird,
+
+00:56:13.187 --> 00:56:16.477
+<v Thomas Lohninger>das heute beschlossen oder jetzt gerade beschlossen hat, ist natürlich auch
+
+00:56:16.477 --> 00:56:20.462
+<v Thomas Lohninger>ein Zeichen für genau dieses Prinzip, steht da drauf im Hültenstein.
+
+00:56:20.723 --> 00:56:23.647
+<v Linus Neumann>Jetzt hast du genau, wir haben jetzt gerade, also 2016 stellte fest,
+
+00:56:23.647 --> 00:56:27.717
+<v Linus Neumann>allgemeine unterschiedsloser Speicherung unzulässig. 2016, 17 kommt dann in
+
+00:56:27.717 --> 00:56:34.713
+<v Linus Neumann>Deutschland, das Oberverwaltungsgericht NRW sagt, diese Pflicht können wir nicht durchsetzen.
+
+00:56:35.149 --> 00:56:40.257
+<v Linus Neumann>Die Bundesnetzagentur setzt also die Durchsetzung des Gesetzes aus.
+
+00:56:40.257 --> 00:56:44.567
+<v Linus Neumann>Das heißt, wir hatten eine in Deutschland diese Pflicht, aber die Bundesnetzagentur
+
+00:56:44.567 --> 00:56:46.184
+<v Linus Neumann>sagt, der müsste jetzt erstmal nicht nachkommen.
+
+00:56:47.199 --> 00:56:53.216
+<v Linus Neumann>2020 wird dann dieses Verbot bestätigt, Ausnahmen nur bei, das hattest du gerade
+
+00:56:53.216 --> 00:56:58.013
+<v Linus Neumann>schon gesagt, bei ernster Bedrohung der nationalen Sicherheit und für IP-Adressen.
+
+00:56:58.420 --> 00:57:05.576
+<v Linus Neumann>Dann wird 2022 festgestellt im Verfahren SpaceNet, das deutsche Gesetz von 2015,
+
+00:57:05.576 --> 00:57:08.246
+<v Linus Neumann>ja 2022, sieben Jahre später,
+
+00:57:09.031 --> 00:57:13.495
+<v Linus Neumann>wird festgestellt, dieses Gesetz ist mit dem EU-Recht unvereinbar.
+
+00:57:14.306 --> 00:57:17.529
+<v Linus Neumann>Und dann eben sagt auch das Bundesverwaltungsgericht 2023, ja gut,
+
+00:57:17.825 --> 00:57:19.286
+<v Linus Neumann>dann ist das auch nicht anwendbar.
+
+00:57:20.066 --> 00:57:23.322
+<v Linus Neumann>Das Gesetz geht das gar nicht.
+
+00:57:23.810 --> 00:57:33.426
+<v Linus Neumann>Und dann kommt 2024 der EuGH zu dem Ergebnis, ja allgemeine Speicherung kann
+
+00:57:33.426 --> 00:57:35.786
+<v Linus Neumann>bei strengen Vorgaben zulässig sein.
+
+00:57:37.196 --> 00:57:41.466
+<v Linus Neumann>Und jetzt kommt der Deutsche Bundestag und sagt, Mensch, jetzt nehmen wir dritten
+
+00:57:41.466 --> 00:57:50.594
+<v Linus Neumann>Anlauf und definieren drei Monate Speicherpflicht. Das haben sie jetzt gerade beschlossen.
+
+00:57:52.977 --> 00:57:56.399
+<v Linus Neumann>Jetzt wollen wir mal gucken, wer hat denn dafür gestimmt? CDU,
+
+00:57:57.368 --> 00:58:03.684
+<v Linus Neumann>CSU und SPD dafür, Linke, Grüne und AfD dagegen.
+
+00:58:05.117 --> 00:58:11.027
+<v Linus Neumann>Die Internetanbieter müssen also IP-Adressen und Portnummern drei Monate lang
+
+00:58:11.027 --> 00:58:13.052
+<v Linus Neumann>speichern. Portnummern ist das, wenn du jetzt.
+
+00:58:17.117 --> 00:58:21.817
+<v Linus Neumann>Die Zusammenschaltung mehrerer Endgeräte auf eine IP-Adresse nicht,
+
+00:58:22.845 --> 00:58:27.309
+<v Linus Neumann>am Home-Router machst, sondern auf Ebene des Mobilfunkes, dann nennt sich das
+
+00:58:27.518 --> 00:58:33.933
+<v Linus Neumann>CG-NUT, Carrier-Grade-NUT und um dann noch unterscheiden zu können, ja, von der IP-Adresse,
+
+00:58:35.053 --> 00:58:39.053
+<v Linus Neumann>Deutsche Telekom Berlin ist folgendes Paket ausgegangen.
+
+00:58:41.157 --> 00:58:44.657
+<v Linus Neumann>Dann müsstest du eben feststellen, naja, okay, diese IP-Adresse hatten aber
+
+00:58:44.657 --> 00:58:49.368
+<v Linus Neumann>jetzt zu dem Zeitpunkt, was weiß ich, eine größere Anzahl Mobiltelefone gleichzeitig,
+
+00:58:49.606 --> 00:58:53.762
+<v Linus Neumann>dann kannst du aber über die Verbindung, die Einzelverbindung durch diesen Port ist aber,
+
+00:58:54.656 --> 00:58:57.036
+<v Linus Neumann>um die Uhrzeit ist da der Linus Neumann rausgegangen.
+
+00:58:57.251 --> 00:58:59.737
+<v Linus Neumann>Halbe Stunde später war der Port bei jemand anderem.
+
+00:59:00.137 --> 00:59:02.255
+<v Linus Neumann>Also Port sind die.
+
+00:59:04.925 --> 00:59:10.117
+<v Linus Neumann>Hinter der IP-Adresse durch Doppelpunkt getrennten Protokollindikatoren,
+
+00:59:10.117 --> 00:59:13.161
+<v Linus Neumann>aber bei ausgehender Verbindung brauchst du auch einen, dann könntest du eben sagen, ja,
+
+00:59:14.517 --> 00:59:21.087
+<v Linus Neumann>dieser Website-Aufruf um diese Sekunde, um diese Uhrzeit über diesen Port, das war jenes Telefon.
+
+00:59:21.087 --> 00:59:24.677
+<v Linus Neumann>Kommt natürlich auch eine sehr viel größere Speicherung hinzu,
+
+00:59:24.677 --> 00:59:26.652
+<v Linus Neumann>als wenn du jetzt speichern musst, ja okay,
+
+00:59:27.233 --> 00:59:32.427
+<v Linus Neumann>der Festnetzanschluss von Linus hatte über die Zeitraum von drei Monaten,
+
+00:59:32.427 --> 00:59:37.670
+<v Linus Neumann>müsstest du im Zweifelsfall wahrscheinlich so um die 90 Einträge speichern.
+
+00:59:38.767 --> 00:59:43.337
+<v Linus Neumann>Wenn du sagst, du nimmst die Portnummern dazu, dann ist das natürlich eine große
+
+00:59:43.337 --> 00:59:47.077
+<v Linus Neumann>Menge und diese Portnummern beziehen sich eben auch auf die Einzelverbindung.
+
+00:59:47.077 --> 00:59:55.677
+<v Linus Neumann>Ähm, wer zu welcher Zeit welche IP und welchen Port nutzte ähm,
+
+00:59:57.860 --> 01:00:01.988
+<v Linus Neumann>Schon sollte klar sein, das beinhaltet also nicht den Browser-Verlauf,
+
+01:00:02.468 --> 01:00:04.054
+<v Linus Neumann>Inhalte oder sonst was, aber,
+
+01:00:04.570 --> 01:00:09.255
+<v Linus Neumann>für jeden, jeweils für die Gegenseite oder für jemanden, der den Anschluss,
+
+01:00:09.668 --> 01:00:15.528
+<v Linus Neumann>der irgendeinen Anschluss überwacht, kann eben für drei Monate die Aufschlüsselung zur Privatperson,
+
+01:00:16.428 --> 01:00:17.014
+<v Linus Neumann>stattfinden.
+
+01:00:19.128 --> 01:00:19.475
+<v Linus Neumann>Und.
+
+01:00:22.048 --> 01:00:26.265
+<v Linus Neumann>Wenn die Behörden Verlängerung brauchen, können sie etwas machen,
+
+01:00:26.265 --> 01:00:29.148
+<v Linus Neumann>was sich Sicherungsanordnung nennt,
+
+01:00:30.195 --> 01:00:35.635
+<v Linus Neumann>dass also Verkehrsdaten von einer bestimmten Person sechs Monate lang gesichert
+
+01:00:35.635 --> 01:00:37.135
+<v Linus Neumann>werden. Das ist übrigens,
+
+01:00:39.614 --> 01:00:46.092
+<v Linus Neumann>eine sehr, also die ursprüngliche Idee des Quick-Free war ja eine andere. Die war, okay,
+
+01:00:48.588 --> 01:00:52.217
+<v Linus Neumann>wir haben hier eine IP-Adresse, wir haben den,
+
+01:00:53.366 --> 01:00:57.453
+<v Linus Neumann>Anfangsverdacht, dass hier eine Straftat vorliegt und wir ordnen jetzt eine
+
+01:00:57.609 --> 01:01:03.043
+<v Linus Neumann>Speicherung, erstens, welcher Anschluss war das und zweitens für den Anschluss,
+
+01:01:03.530 --> 01:01:05.545
+<v Linus Neumann>der weiteren IP-Adressen an.
+
+01:01:06.027 --> 01:01:10.515
+<v Linus Neumann>Und das bleibt aber jetzt bei der, da wird jetzt einfach nur gesagt,
+
+01:01:10.515 --> 01:01:14.332
+<v Linus Neumann>speichern bitte, quick freeze, ja, schockfrieren, diese Daten nicht löschen.
+
+01:01:15.975 --> 01:01:22.095
+<v Linus Neumann>Dann ermitteln wir in Ruhe zu Ende und dann kommen wir irgendwann mit Richter
+
+01:01:22.095 --> 01:01:25.995
+<v Linus Neumann>und allem und fordern die Offenlegung. Und wenn sich rausstellt,
+
+01:01:25.995 --> 01:01:27.080
+<v Linus Neumann>dass das nicht ausreicht,
+
+01:01:29.123 --> 01:01:32.555
+<v Linus Neumann>dann werden die Daten eben wieder gelöscht. Das ist also hiermit,
+
+01:01:32.555 --> 01:01:38.325
+<v Linus Neumann>wir können bei Verdacht für eine bestimmte Person eine Sicherheitsanordnung machen.
+
+01:01:38.325 --> 01:01:43.345
+<v Linus Neumann>Das ist etwas anderes als der ursprüngliche Gedanke des Quick-Free.
+
+01:01:43.345 --> 01:01:46.091
+<v Linus Neumann>Aber ja, das ist halt eine Diskussion über den vierten Jahrhundert.
+
+01:01:46.759 --> 01:01:52.955
+<v Linus Neumann>Genau, die Abfragen dürfen nicht nur durch Strafverfolgungs-Polizeibehörden,
+
+01:01:52.955 --> 01:01:57.220
+<v Linus Neumann>sondern auch andere berechtigte Stellen, also Geheimdienste, Finanzbehörden, Zoll.
+
+01:02:01.062 --> 01:02:08.782
+<v Linus Neumann>Zugegriffen werden. Funkzellenabfrage wollen sie ebenfalls mit dem gleichen
+
+01:02:08.782 --> 01:02:10.532
+<v Linus Neumann>Gesetzentwurf vereinfachen.
+
+01:02:10.532 --> 01:02:15.648
+<v Linus Neumann>Das ist das Zugreifen von sag doch mal bitte, welche Handys waren zu einem bestimmten,
+
+01:02:16.159 --> 01:02:21.714
+<v Linus Neumann>Zeitpunkt in einer Funkzelle eingebucht.
+
+01:02:21.871 --> 01:02:27.252
+<v Linus Neumann>Eignet sich wunderbar zum Erfassen von Leuten, die Demonstrationen besucht haben.
+
+01:02:29.744 --> 01:02:36.488
+<v Linus Neumann>Und dann wird es eben verbunden mit dem Gesetz gegen digitale Gewalt,
+
+01:02:36.488 --> 01:02:44.570
+<v Linus Neumann>dass Privatpersonen per Gerichtsbeschluss Auskunft über gespeicherte IP-Adressen erhalten können,
+
+01:02:45.388 --> 01:02:48.358
+<v Linus Neumann>etwa bei Bedrohung und Cyberstalking.
+
+01:02:48.358 --> 01:02:53.283
+<v Linus Neumann>Darüber regt sich niemand besser auf als Anne Roth,
+
+01:02:54.128 --> 01:03:02.321
+<v Linus Neumann>War uns ja auch sehr häufig erwähnt als netzpolitische Person in unterschiedlichsten,
+
+01:03:03.221 --> 01:03:05.988
+<v Linus Neumann>Kapazitäten, also als Aktivistin, als,
+
+01:03:08.248 --> 01:03:14.148
+<v Linus Neumann>Mitarbeitende am Bundestag und die natürlich sich insbesondere auch in dem Themenbereich
+
+01:03:14.148 --> 01:03:20.258
+<v Linus Neumann>der digitalen Gewalt sehr seit vielen Jahren fachkundig engagiert.
+
+01:03:22.429 --> 01:03:25.928
+<v Linus Neumann>Und eine erklärte Gegnerin der Vorratsdatenspeicherung ist,
+
+01:03:27.461 --> 01:03:31.142
+<v Linus Neumann>die natürlich sehr verärgert ist, dass hier jetzt das eine Ding,
+
+01:03:32.071 --> 01:03:37.574
+<v Linus Neumann>gegen das sie immer gekämpft hat, die Vorratsdatenspeicherung und die eine Sache,
+
+01:03:37.707 --> 01:03:42.734
+<v Linus Neumann>für die sie immer gekämpft hat, den Schutz vor digitaler Gewalt,
+
+01:03:44.522 --> 01:03:47.198
+<v Linus Neumann>dass die hier dann auch noch vermengt werden.
+
+01:03:51.471 --> 01:03:54.108
+<v Linus Neumann>Wie immer gibt es dann natürlich so einen Straftatenkatalog,
+
+01:03:54.108 --> 01:03:58.089
+<v Linus Neumann>wo dann gesagt wird, für bestimmte Straftaten kann man dann darauf zugreifen, für bestimmte nicht.
+
+01:03:58.594 --> 01:04:00.898
+<v Linus Neumann>Aber das kennen wir alles.
+
+01:04:04.692 --> 01:04:05.053
+<v Linus Neumann>Ja.
+
+01:04:07.612 --> 01:04:10.723
+<v Linus Neumann>Der Gerichtervorbehalt kommt dann erst beim Abruf der Daten.
+
+01:04:12.313 --> 01:04:17.437
+<v Linus Neumann>Und eines der Themen, die es früher auch ein wichtiger Aspekt,
+
+01:04:20.719 --> 01:04:28.412
+<v Linus Neumann>gegen diese Regelung war, der Berufsgeheimnisträger. Ja, also Ärztinnen,
+
+01:04:29.677 --> 01:04:33.787
+<v Linus Neumann>Anwälte, Anwältinnen, Journalistinnen,
+
+01:04:35.842 --> 01:04:36.157
+<v Linus Neumann>und.
+
+01:04:41.971 --> 01:04:48.597
+<v Linus Neumann>Deren Daten zu erfassen ist also auch grundsätzlich erstmal okay hier in diesem Fall. Die sollen aber,
+
+01:04:51.677 --> 01:04:58.951
+<v Linus Neumann>nicht gespeichert werden, außer sie sind selbst in eine Straftat verwickelt.
+
+01:05:00.459 --> 01:05:04.917
+<v Linus Neumann>Also in dem Rechtsstaatwalt ist ja andersrum eigentlich.
+
+01:05:09.665 --> 01:05:15.099
+<v Linus Neumann>Es gibt also du kannst jetzt quasi diese Sicherungsanordnung das kannst du dann jetzt nicht,
+
+01:05:18.377 --> 01:05:22.506
+<v Linus Neumann>gegen eine Ärztin machen oder gegen eine Anwältin. Völliger,
+
+01:05:25.246 --> 01:05:26.941
+<v Linus Neumann>Ja, was willst du dazu machen?
+
+01:05:27.667 --> 01:05:30.128
+<v Thomas Lohninger>Ja, die Hauptfrage ist, wer klagt jetzt als Erster dagegen?
+
+01:05:30.994 --> 01:05:34.389
+<v Linus Neumann>Angekündigt hat es nach meiner Kenntnis die FDP vor allem.
+
+01:05:35.550 --> 01:05:36.635
+<v Thomas Lohninger>Die gibt es noch?
+
+01:05:37.628 --> 01:05:39.074
+<v Linus Neumann>Ja, die haben vor allem jetzt Zeit.
+
+01:05:41.465 --> 01:05:44.420
+<v Linus Neumann>Also die FDP hat es, glaube ich, schon angekündigt.
+
+01:05:47.520 --> 01:05:54.374
+<v Linus Neumann>Ich gehe davon aus, dass natürlich auch die Organisation, du hast es ja gerade
+
+01:05:54.374 --> 01:05:57.914
+<v Linus Neumann>schon gesagt, da können wir vielleicht auch noch mal zu eurer Geschichte von
+
+01:05:57.914 --> 01:05:59.174
+<v Linus Neumann>Epicenter nochmal kommen.
+
+01:05:59.174 --> 01:06:04.196
+<v Linus Neumann>Hier war ja mal ursprünglich der AK-Vorrat Österreich und es gibt natürlich,
+
+01:06:05.653 --> 01:06:09.944
+<v Linus Neumann>eine Reihe an Organisationen, die hier in Frage kommen.
+
+01:06:09.944 --> 01:06:16.564
+<v Linus Neumann>Sei es der AK-Vorrat, sei es Digital Courage, sei es der Chaos Computer Club,
+
+01:06:16.564 --> 01:06:19.005
+<v Linus Neumann>sei es die Gesellschaft für Freiheitsrechte.
+
+01:06:20.555 --> 01:06:21.025
+<v Linus Neumann>Was mich,
+
+01:06:23.249 --> 01:06:29.134
+<v Linus Neumann>an dieser Sache natürlich so beschäftigt ist, also das ist so,
+
+01:06:29.554 --> 01:06:32.003
+<v Linus Neumann>glaube ich, und das wird bei dir auch so gewesen sein, Thomas,
+
+01:06:32.264 --> 01:06:33.367
+<v Linus Neumann>so ein bisschen das Thema,
+
+01:06:34.076 --> 01:06:39.753
+<v Linus Neumann>was Netzpolitik als, also das war, das was Netzpolitik,
+
+01:06:42.301 --> 01:06:46.974
+<v Linus Neumann>in ihrer Bedeutung groß gemacht hat für, glaube ich, die ganze Generation von,
+
+01:06:49.378 --> 01:06:51.943
+<v Linus Neumann>Aktivistinnen und Hackerinnen und,
+
+01:06:55.254 --> 01:06:55.834
+<v Linus Neumann>Ja und.
+
+01:06:55.834 --> 01:06:58.964
+<v Thomas Lohninger>Auch zu Recht, weil ich finde so, die Vorratsdatenspeicherung ist halt wirklich
+
+01:06:58.964 --> 01:07:03.221
+<v Thomas Lohninger>das Gegenteil von Datenschutz. Datenschutz hat immer Zweckbindung,
+
+01:07:03.326 --> 01:07:06.164
+<v Thomas Lohninger>Speicherfristen und danach löscht du.
+
+01:07:06.408 --> 01:07:11.084
+<v Thomas Lohninger>Und hier gehst du von all dem ab und sagst, nee, nee, die Daten könnte ich später
+
+01:07:11.084 --> 01:07:15.040
+<v Thomas Lohninger>vielleicht für irgendwas nochmal brauchen, wir sammeln die jetzt mal einfach.
+
+01:07:15.470 --> 01:07:21.791
+<v Thomas Lohninger>Und genau deswegen ist der Widerstand auch immer schon so hoch jetzt seit über 20 Jahren.
+
+01:07:22.064 --> 01:07:27.754
+<v Thomas Lohninger>Und man kann nur hoffen, dass da weiter der Widerstand aufrecht bleibt,
+
+01:07:27.754 --> 01:07:30.014
+<v Thomas Lohninger>auch wenn es natürlich extrem ermüdend ist.
+
+01:07:30.014 --> 01:07:35.634
+<v Thomas Lohninger>Also ich kann gar nicht sagen, wie demoralisierend das ist, nach so vielen Jahren
+
+01:07:35.634 --> 01:07:37.685
+<v Thomas Lohninger>immer noch über diese selben Themen reden zu müssen.
+
+01:07:39.074 --> 01:07:45.694
+<v Thomas Lohninger>Und man kommt sich wirklich verrückt vor dabei, wenn immer dieselben Debatten
+
+01:07:45.694 --> 01:07:47.074
+<v Thomas Lohninger>von Neuen gemacht werden.
+
+01:07:47.074 --> 01:07:50.851
+<v Thomas Lohninger>Deswegen kann man auch nur alle Organisationen, die an diesen Themen arbeiten,
+
+01:07:52.254 --> 01:07:55.084
+<v Thomas Lohninger>gerade jetzt in Deutschland, danken, dass sie da immer noch dranbleiben,
+
+01:07:55.084 --> 01:07:59.374
+<v Thomas Lohninger>weil ich weiß, das Gefühl, einfach nicht mehr hinschauen zu wollen, ist schon sehr groß.
+
+01:08:01.067 --> 01:08:05.964
+<v Tim Pritlove>Um da vielleicht mal ein bisschen Teufelchen zu spielen, ich habe ja selber
+
+01:08:05.964 --> 01:08:09.364
+<v Tim Pritlove>jetzt keine Erfahrung damit, wie solche politischen Diskussionen dann hinter
+
+01:08:09.364 --> 01:08:13.494
+<v Tim Pritlove>der Öffentlichkeit so laufen. Aber...
+
+01:08:17.592 --> 01:08:22.465
+<v Tim Pritlove>Wie sage ich es? Also ich kann ja die Politik, also ich will jetzt den Politikern
+
+01:08:22.465 --> 01:08:25.455
+<v Tim Pritlove>nicht immer unterstellen, das wäre wahrscheinlich auch unangemessen,
+
+01:08:26.271 --> 01:08:33.098
+<v Tim Pritlove>dass ihnen das alles total egal ist und dass sie so auf Kosse, was es wolle.
+
+01:08:35.135 --> 01:08:39.765
+<v Tim Pritlove>Grundgesetze, Verfassung ist mir doch egal, Hauptsache das gibt es jetzt,
+
+01:08:39.765 --> 01:08:42.755
+<v Tim Pritlove>dass sie sozusagen in dieser Richtung immer alles durchsetzen wollen.
+
+01:08:42.755 --> 01:08:48.235
+<v Tim Pritlove>Sondern das ist natürlich auch getrieben von einem, warum auch immer,
+
+01:08:48.595 --> 01:08:54.675
+<v Tim Pritlove>völlig verunsicherten Wahlvolk und entsprechenden Stimmen und natürlich auch
+
+01:08:54.675 --> 01:08:56.895
+<v Tim Pritlove>Organisationen wie Polizei, Dienste und so weiter.
+
+01:08:56.895 --> 01:08:59.920
+<v Tim Pritlove>Also alle hämmern sozusagen auf sie ein und erzählen ihnen halt auch irgendwie,
+
+01:09:00.519 --> 01:09:07.003
+<v Tim Pritlove>uns sind ja die Hände gebunden und das mag ja dann auch in manchen Fällen auch durchaus so sein.
+
+01:09:08.030 --> 01:09:12.405
+<v Tim Pritlove>Dass ihnen dann die Hände gebunden sind, weil es eben keine Ermittlungstaktik gibt.
+
+01:09:12.405 --> 01:09:16.185
+<v Tim Pritlove>Jetzt kann man lange natürlich darüber diskutieren, ob das jetzt alles der richtige
+
+01:09:16.185 --> 01:09:19.125
+<v Tim Pritlove>Ansatz wäre oder so, aber diese Debatte existiert ja und ich denke mal,
+
+01:09:19.125 --> 01:09:23.575
+<v Tim Pritlove>das ist auch etwas, mit dem ihr konfrontiert seid in dieser Diskussion.
+
+01:09:23.575 --> 01:09:27.545
+<v Tim Pritlove>Und wenn man dann ankommt, so ja, aber die Grundprinzipien und der Datenschutz
+
+01:09:27.545 --> 01:09:31.395
+<v Tim Pritlove>und die individuelle Freiheiten, das wollen wir ja generell offen halten und
+
+01:09:31.395 --> 01:09:36.649
+<v Tim Pritlove>uns doch egal, was euch stört, wir wollen das halt einfach nicht, dass an der Stelle diese,
+
+01:09:37.490 --> 01:09:42.575
+<v Tim Pritlove>Debatte auch sehr polar geführt wird und so wenig Common,
+
+01:09:43.535 --> 01:09:47.295
+<v Tim Pritlove>Ground gibt, weil einfach niemand auch nur irgendwie einen Zentimeter davon abweichen will.
+
+01:09:47.295 --> 01:09:51.535
+<v Tim Pritlove>Die Hardliner wollen halt irgendwie das Maximum durchsetzen und die Freiheitsverteidiger,
+
+01:09:51.535 --> 01:09:56.335
+<v Tim Pritlove>die wollen halt irgendwie auch das Maximum durchsetzen und wäre mal interessant
+
+01:09:56.335 --> 01:10:01.818
+<v Tim Pritlove>zu hören, ob es eigentlich irgendeine Verhandlungsmasse in der Mitte gibt,
+
+01:10:02.755 --> 01:10:05.939
+<v Tim Pritlove>wo man sich auch mal annähern kann, um diese Debatte mal zu setteln.
+
+01:10:06.636 --> 01:10:06.972
+<v Thomas Lohninger>Mhm.
+
+01:10:08.197 --> 01:10:13.763
+<v Thomas Lohninger>Also ich bin relativ oft in so Diskussionen, auch mit Vertretern von Nachrichtendiensten,
+
+01:10:13.763 --> 01:10:17.583
+<v Thomas Lohninger>Strafverfolgungsbehörden und Innenministerium und da hast du eigentlich immer
+
+01:10:17.583 --> 01:10:19.256
+<v Thomas Lohninger>dieses Bild vom Going Dark.
+
+01:10:20.443 --> 01:10:23.863
+<v Thomas Lohninger>Alles ist heute digital, auch das Verbrechen und wir sind so machtlos,
+
+01:10:23.863 --> 01:10:27.833
+<v Thomas Lohninger>wir wissen gar nicht, was die Leute tun, die alten Werkzeuge funktionieren nicht
+
+01:10:27.833 --> 01:10:33.397
+<v Thomas Lohninger>mehr, wir brauchen jetzt dieses, jenes, neue Spielzeug, neue Überwachungsbefugnis.
+
+01:10:34.064 --> 01:10:38.643
+<v Thomas Lohninger>Und das ist ganz spannend, weil das ist egal, ob wir gerade von der Vorratsdatenspeicherung
+
+01:10:38.643 --> 01:10:42.723
+<v Thomas Lohninger>reden, vom Staatstrojaner oder von Verschlüsselung ganz allgemein,
+
+01:10:42.723 --> 01:10:43.950
+<v Thomas Lohninger>Stichwort Chatkontrolle.
+
+01:10:44.577 --> 01:10:49.006
+<v Thomas Lohninger>Es ist immer dasselbe Argument. Verbrechen ist digital, wir müssen jetzt auch.
+
+01:10:49.738 --> 01:10:53.833
+<v Thomas Lohninger>Und was du ansprichst im Sinne von, man ist da in so einer Polarität gefangen,
+
+01:10:53.833 --> 01:10:57.773
+<v Thomas Lohninger>also bei einer ordentlichen sachpolitischen Debatte, Gehst du dann natürlich
+
+01:10:57.773 --> 01:10:59.808
+<v Thomas Lohninger>differenzierter drauf vor und sagst, okay,
+
+01:11:00.226 --> 01:11:03.443
+<v Thomas Lohninger>also da ist jetzt gerade ein Anschlag, den nehmt ihr als Argument her,
+
+01:11:03.443 --> 01:11:05.079
+<v Thomas Lohninger>wieso ihr das braucht. Schauen wir mal hin.
+
+01:11:05.520 --> 01:11:08.777
+<v Thomas Lohninger>Hey, lustig, das war alles gar nicht verschlüsselt. Das war,
+
+01:11:09.247 --> 01:11:12.363
+<v Thomas Lohninger>hätte man so oder so auch drauf kommen können. Übrigens, ihr habt die Person
+
+01:11:12.363 --> 01:11:14.930
+<v Thomas Lohninger>ja vorher abgefangen, wie habt ihr das denn geschafft? Ah, schau,
+
+01:11:15.226 --> 01:11:19.313
+<v Thomas Lohninger>mit Human Intelligence, ihr seid da und dort irgendwie auf die Leute zugekommen.
+
+01:11:20.423 --> 01:11:24.553
+<v Thomas Lohninger>Und es gibt natürlich dann eine faktische, sicherheitspolitische Debatte,
+
+01:11:24.553 --> 01:11:27.190
+<v Thomas Lohninger>die wir auch immer wieder einfordern, wo wir auch Vorschläge machen.
+
+01:11:28.323 --> 01:11:31.683
+<v Thomas Lohninger>Wo es, glaube ich, ganz viel gibt, was besser für die Sicherheit ist,
+
+01:11:32.055 --> 01:11:34.034
+<v Thomas Lohninger>als noch mehr Massenüberwachung.
+
+01:11:34.685 --> 01:11:39.021
+<v Thomas Lohninger>Und man muss sich ja zumindest in so einer Debatte darauf einigen können,
+
+01:11:39.323 --> 01:11:43.593
+<v Thomas Lohninger>dass die Gesetze, die man macht, eine höhere Halbwertszeit als zwei,
+
+01:11:43.593 --> 01:11:46.689
+<v Thomas Lohninger>drei Jahre haben sollten. Also vom Höchstgericht halten sollten.
+
+01:11:47.130 --> 01:11:50.073
+<v Thomas Lohninger>Es ist ja auch niemandem geholfen, wenn die ganze Zeit Dinge gemacht werden,
+
+01:11:50.073 --> 01:11:52.360
+<v Thomas Lohninger>die klar außerhalb des Verfassungsbogens sind.
+
+01:11:53.439 --> 01:11:57.439
+<v Tim Pritlove>Ja, aber warum kommt denn dann diese Argumentation nicht an?
+
+01:11:59.599 --> 01:12:04.365
+<v Thomas Lohninger>Ganz ehrlich, meine trockene Lesart nach 16 Jahren netzpolitischer Aktivismus.
+
+01:12:05.583 --> 01:12:10.021
+<v Thomas Lohninger>Jemand, der Law & Order Politik macht, den freut unsere Kritik,
+
+01:12:10.021 --> 01:12:16.382
+<v Thomas Lohninger>weil das ist der Beweis oder Beleg dafür, dass die eigene Politik sinnvoll ist.
+
+01:12:16.520 --> 01:12:19.632
+<v Thomas Lohninger>Ja, weil einen Anschlag wirklich verhindern kannst du nicht.
+
+01:12:19.766 --> 01:12:22.674
+<v Thomas Lohninger>Konnte nicht mal die NSA, die Postenattentate.
+
+01:12:23.062 --> 01:12:26.447
+<v Thomas Lohninger>Auch mit der größten Massenüberwachung werden solche Anschläge passieren.
+
+01:12:26.771 --> 01:12:30.766
+<v Thomas Lohninger>Wenn du aber jetzt dafür bezahlt wirst als Innenminister, dass du das verhinderst,
+
+01:12:31.039 --> 01:12:35.045
+<v Thomas Lohninger>ja, wie zeigst du, dass du hart bist, indem du Dinge tust, die kritisiert werden
+
+01:12:35.213 --> 01:12:36.914
+<v Thomas Lohninger>von den Menschenrechtlern.
+
+01:12:37.413 --> 01:12:41.301
+<v Thomas Lohninger>Und da spielen wir auch eine Geige in diesem Konzert, in dem wir die Maßnahmen
+
+01:12:41.301 --> 01:12:45.791
+<v Thomas Lohninger>kritisieren können, die sich hinstellen und sagen, schaut, wie stark wir nicht
+
+01:12:45.791 --> 01:12:50.431
+<v Thomas Lohninger>sind, wie effizient unsere Maßnahmen nicht sind. Die wurden sogar auch von diesen
+
+01:12:50.431 --> 01:12:51.977
+<v Thomas Lohninger>ganzen NGOs wieder kritisiert.
+
+01:12:52.615 --> 01:12:57.102
+<v Thomas Lohninger>Ich glaube, dass es denen viel mehr um die politische Vorderbühne geht.
+
+01:12:57.299 --> 01:12:59.991
+<v Thomas Lohninger>Es gibt natürlich auch in den Behörden die Leute, die einfach merken,
+
+01:12:59.991 --> 01:13:02.100
+<v Thomas Lohninger>hey, wir hätten gerne diese und jene Werkzeuge.
+
+01:13:02.813 --> 01:13:05.341
+<v Thomas Lohninger>Das will ich auch gar nicht in Abrede stellen, dass die auch glauben,
+
+01:13:05.341 --> 01:13:08.891
+<v Thomas Lohninger>sie tun das Richtige, weil wenn du bei so einer Behörde arbeitest,
+
+01:13:08.891 --> 01:13:12.270
+<v Thomas Lohninger>dann bist du in deinem Weltbild ja der Gute und alles, was dir hilft, ist gut.
+
+01:13:13.501 --> 01:13:16.941
+<v Thomas Lohninger>Das ist auch menschlich total verständlich, nur halt in der Gesamtschau als
+
+01:13:16.941 --> 01:13:18.458
+<v Thomas Lohninger>Gesellschaft nicht immer richtig.
+
+01:13:19.097 --> 01:13:22.662
+<v Thomas Lohninger>Das Ausbalancieren passiert halt nicht innerhalb der Sicherheitsbehörden.
+
+01:13:23.451 --> 01:13:30.608
+<v Linus Neumann>Diese, also natürlich hat niemand ein Interesse,
+
+01:13:32.101 --> 01:13:37.144
+<v Linus Neumann>Thomas und ich nicht, dass Menschen,
+
+01:13:38.701 --> 01:13:45.991
+<v Linus Neumann>Straftaten oder Rechtsbrüche insbesondere schwerer Art und gerade wenn wir jetzt
+
+01:13:45.991 --> 01:13:48.457
+<v Linus Neumann>im Bereich der digitalen Gewalt sind und so,
+
+01:13:49.301 --> 01:13:55.371
+<v Linus Neumann>begehen können und sich darauf verlassen können, dass sie ungesünd bleiben. Ja.
+
+01:13:59.138 --> 01:14:04.101
+<v Linus Neumann>Da ich ja auch im Bereich der IT-Sicherheit tätig bin und da regelmäßig auch,
+
+01:14:04.858 --> 01:14:11.068
+<v Linus Neumann>sagen wir mal, IP-Adressen, auf IP-Adressen stoße von Angreifenden,
+
+01:14:11.601 --> 01:14:14.006
+<v Linus Neumann>wo mich dann doch vielleicht auch interessieren würde,
+
+01:14:15.458 --> 01:14:20.458
+<v Linus Neumann>wer das denn war oder vielleicht die Opfer, noch mehr.
+
+01:14:20.458 --> 01:14:25.488
+<v Linus Neumann>Ja, das ist ja nicht, der Zielzustand unserer Position ist ja nicht,
+
+01:14:25.644 --> 01:14:28.703
+<v Linus Neumann>dass das Internet ein rechtsfreier Raum ist,
+
+01:14:29.627 --> 01:14:35.838
+<v Linus Neumann>sondern dass die Rechtsdurchsetzung im Internet auf eine Weise passiert,
+
+01:14:36.178 --> 01:14:40.128
+<v Linus Neumann>die möglichst wenig Kollateralschaden an gesellschaftlichen,
+
+01:14:40.128 --> 01:14:41.423
+<v Linus Neumann>demokratischen Prinzipien hat.
+
+01:14:41.973 --> 01:14:47.452
+<v Linus Neumann>Und da wäre, denke ich, einer der sehr entscheidenden Aspekte,
+
+01:14:48.978 --> 01:14:52.281
+<v Linus Neumann>wenn man da mal auf dieses Quick-Freeze-Verfahren schauen würde,
+
+01:14:52.647 --> 01:15:00.559
+<v Linus Neumann>was ich gerade kurz erwähnt hatte, dass quasi ein Anschluss oder eine IP-Adresse,
+
+01:15:01.784 --> 01:15:06.318
+<v Linus Neumann>mit sehr niedriger Hürde geflaggt werden kann für jetzt bitte hier.
+
+01:15:07.998 --> 01:15:12.438
+<v Linus Neumann>Sicherungsanordnung feststellen, wer das, also speichern, wer das war.
+
+01:15:12.438 --> 01:15:17.127
+<v Linus Neumann>Hier diese Zuordnung Port IP speichern dauerhaft,
+
+01:15:18.340 --> 01:15:22.926
+<v Linus Neumann>und dann bitte auch von dem Anschluss nach vorne gehend zur Sicherheit auch,
+
+01:15:23.402 --> 01:15:28.690
+<v Linus Neumann>und in drei oder sechs Monaten oder wann auch immer kommen wir wieder mit Richterinnenbeschluss,
+
+01:15:29.869 --> 01:15:33.048
+<v Linus Neumann>und dann machen wir hier eine geordnete Abrufung.
+
+01:15:33.048 --> 01:15:38.019
+<v Linus Neumann>Das heißt, es gibt eine gezielte Überwachung eines Anschlusses,
+
+01:15:39.038 --> 01:15:41.238
+<v Linus Neumann>für den es einen Anfangsverdacht gibt.
+
+01:15:43.753 --> 01:15:47.729
+<v Linus Neumann>Und nicht eine Massenüberwachung der gesamten Bevölkerung mit einem Trog,
+
+01:15:49.454 --> 01:15:52.670
+<v Linus Neumann>der eben sehr stark riecht und für die Schweine attraktiv ist.
+
+01:15:54.219 --> 01:16:01.202
+<v Linus Neumann>Das wäre eine, denke ich, kann man nennen, eine Lösung,
+
+01:16:02.322 --> 01:16:08.522
+<v Linus Neumann>oder einen Ansatz, der auf die Lösung des Problems bei gleichzeitig geringstmöglichem
+
+01:16:08.522 --> 01:16:10.769
+<v Linus Neumann>Schaffen neuer Probleme ausgerichtet ist.
+
+01:16:11.222 --> 01:16:15.820
+<v Linus Neumann>Eine effiziente, eine elegante Lösung für ein Problem.
+
+01:16:18.702 --> 01:16:27.712
+<v Linus Neumann>Derartige Debattenbeiträge gab es ja und auch da gibt es natürlich Missbrauchspotenziale
+
+01:16:27.712 --> 01:16:30.782
+<v Linus Neumann>und sonstiges und auch da wird dann der Richterinnenvorbehalt ein,
+
+01:16:32.312 --> 01:16:33.897
+<v Linus Neumann>Frühjahr später erodieren.
+
+01:16:34.407 --> 01:16:38.935
+<v Linus Neumann>Aber was du gerade so ein bisschen gemacht hast, Tim, ist,
+
+01:16:40.502 --> 01:16:48.152
+<v Linus Neumann>diese Fundamentalposition wiederzugeben, die glaube ich, der quasi die Gegnerinnen
+
+01:16:48.152 --> 01:16:49.858
+<v Linus Neumann>der Vorratsdatenspeicherung...
+
+01:16:52.164 --> 01:16:58.559
+<v Linus Neumann>Die denen gerne mal unterstellt wird. Während man ja eigentlich schauen muss,
+
+01:16:58.559 --> 01:17:02.429
+<v Linus Neumann>dieser Quickrease-Vorschlag, der ist auch mindestens 15, 20 Jahre alt.
+
+01:17:02.429 --> 01:17:05.209
+<v Tim Pritlove>Nee, der ist noch älter. Das wollte ich nämlich gerade noch hinzufügen.
+
+01:17:05.209 --> 01:17:08.365
+<v Tim Pritlove>Du meintest ja, es wäre ein Debattenbeitrag. Das war kein Debattenbeitrag.
+
+01:17:08.557 --> 01:17:13.089
+<v Tim Pritlove>Das existiert auch schon genauso lange, wie diese ganze Vorratsdatenspeicherungsdebatte
+
+01:17:13.089 --> 01:17:15.796
+<v Tim Pritlove>existiert. Spätestens seit 2003.
+
+01:17:16.069 --> 01:17:20.999
+<v Tim Pritlove>Und war, wenn ich mich richtig erinnere, sogar von Sabine Leuthäuser-Schnarrenberger,
+
+01:17:20.999 --> 01:17:27.069
+<v Tim Pritlove>der bevorzugte, als sie die Bundesministerin für Justiz war und das hat sich
+
+01:17:27.069 --> 01:17:28.323
+<v Tim Pritlove>halt nicht durchgesetzt.
+
+01:17:29.461 --> 01:17:35.811
+<v Linus Neumann>Ja, da hättest du, also das würde ich dann mal nennen, einen Vorschlag, der, ja.
+
+01:17:36.450 --> 01:17:40.469
+<v Thomas Lohninger>Ist in Österreich geltendes Recht und halte ich auch für die beste Lösung für
+
+01:17:40.469 --> 01:17:45.532
+<v Thomas Lohninger>diese Thematik, weil damit haben wir die Unschuldsvermutung gewahrt,
+
+01:17:45.655 --> 01:17:48.259
+<v Thomas Lohninger>einfach auch indem Leute, die sich nicht zu Schulden kommen haben lassen,
+
+01:17:48.259 --> 01:17:50.844
+<v Thomas Lohninger>wo nicht mein Anfangsverdacht da ist, die werden nicht überwacht.
+
+01:17:51.478 --> 01:17:55.359
+<v Thomas Lohninger>Und die Behörden können trotzdem auf kurzem Dienstweg die Daten sichern,
+
+01:17:55.359 --> 01:17:58.609
+<v Thomas Lohninger>der Rechtsstaat hat die Zeit, die er braucht, ist eigentlich,
+
+01:17:58.609 --> 01:18:01.059
+<v Thomas Lohninger>glaube ich, doch für alle die richtige Lösung. Ich weiß nicht,
+
+01:18:01.059 --> 01:18:05.775
+<v Thomas Lohninger>wieso man sich darauf nicht einigen kann oder was die Gegenargumente zu Quick Freeze wären.
+
+01:18:08.103 --> 01:18:12.700
+<v Tim Pritlove>Zumindest könnte man es ja mal probieren das wäre ja für die Sicherheitspolitiker
+
+01:18:12.979 --> 01:18:16.769
+<v Tim Pritlove>auf jeden Fall auch ein Gewinn, ich glaube sie sehen es bloß nicht so und wollen
+
+01:18:17.169 --> 01:18:22.807
+<v Tim Pritlove>auf Biegen und Brechen ihre Maximalforderungen durchsetzen und sind damit nicht zufrieden.
+
+01:18:25.901 --> 01:18:33.679
+<v Linus Neumann>Mir fällt übrigens bei diesem also ein kleine kurze Parallele ein Bei Symbolpolitik
+
+01:18:33.679 --> 01:18:37.539
+<v Linus Neumann>brauchst du das Geschrei des politischen Gegners. Und das hattest du ja auch
+
+01:18:37.539 --> 01:18:38.589
+<v Linus Neumann>gerade schon gesagt, Thomas.
+
+01:18:39.789 --> 01:18:45.247
+<v Linus Neumann>Da spielen wir quasi in dieser Performance spielen wir auch ein Instrument.
+
+01:18:48.597 --> 01:18:53.795
+<v Linus Neumann>Ähnlich wird die Politik der AfD in Sachsen-Anhalt in nächster Zeit sein.
+
+01:18:56.143 --> 01:18:59.745
+<v Linus Neumann>Die nehmen sich ja schon Dinge vor, die können sie gar nicht umsetzen.
+
+01:18:59.745 --> 01:19:05.901
+<v Linus Neumann>Und es gibt ja nichts Besseres, als wenn du, gerade wenn du so eine Opferpartei bist,
+
+01:19:07.660 --> 01:19:13.345
+<v Linus Neumann>dass du am Ende sagen kannst, schau mal hier, was die böse Bundesregierung,
+
+01:19:13.345 --> 01:19:16.915
+<v Linus Neumann>bösen demokratischen Institutionen dieses Landes hindern uns daran,
+
+01:19:16.915 --> 01:19:18.487
+<v Linus Neumann>unser Wahlversprechen zu halten.
+
+01:19:21.355 --> 01:19:24.445
+<v Linus Neumann>Als nächstes müsst ihr die abschaffen, sonst kriegt ihr hier nie was ihr wollt.
+
+01:19:24.445 --> 01:19:30.810
+<v Linus Neumann>Wir haben uns ja so schöne Ziele gesetzt, die wir jetzt gerade leider nicht schaffen umzusetzen.
+
+01:19:32.389 --> 01:19:33.615
+<v Linus Neumann>Das ist schon alles sehr,
+
+01:19:38.275 --> 01:19:39.035
+<v Linus Neumann>ernüchternd.
+
+01:19:43.064 --> 01:19:47.272
+<v Thomas Lohninger>Stichwort ernüchternd. Soll ich mit dem nächsten Thema weitermachen?
+
+01:19:47.609 --> 01:19:49.255
+<v Linus Neumann>Wenn es nicht ernüchternd ist, schon.
+
+01:19:51.555 --> 01:19:58.395
+<v Thomas Lohninger>Wir bleiben in Deutschland und sprechen jetzt über das Weihnachtsgeschenk von,
+
+01:19:58.995 --> 01:20:03.835
+<v Thomas Lohninger>Digitalminister Wildberger, die Dio Wallet, die digitale Brieftasche.
+
+01:20:04.775 --> 01:20:08.255
+<v Tim Pritlove>Weihnachten, schön, Geschenke, es gibt ein schönes.
+
+01:20:09.999 --> 01:20:14.136
+<v Thomas Lohninger>Wir freuen uns schon alle. Also das Ding heißt ja digitale Brieftasche und ich
+
+01:20:14.136 --> 01:20:17.696
+<v Thomas Lohninger>glaube, da denken wir immer an die zwei Dinge, die in unseren Geldbörsen drinnen sind.
+
+01:20:17.696 --> 01:20:22.316
+<v Thomas Lohninger>Das eine sind die ganzen Karten mit unserer Identität oder unserem Führerschein
+
+01:20:22.316 --> 01:20:26.589
+<v Thomas Lohninger>und so weiter und dann aber auch das Geld, was ja auch in den Brieftaschen drinnen ist.
+
+01:20:27.280 --> 01:20:30.946
+<v Thomas Lohninger>Und jetzt kurz vor dem geplanten Start der D.U.
+
+01:20:30.946 --> 01:20:41.286
+<v Thomas Lohninger>Wallet am 2. Jänner 2027 ist ein Papier aufgetaucht von dem deutschen Digitalministerium
+
+01:20:41.286 --> 01:20:45.886
+<v Thomas Lohninger>von Herrn Wildberger, dass genau dieses Bezahlen mit der D.U.
+
+01:20:46.586 --> 01:20:48.258
+<v Thomas Lohninger>Nochmal in ein ganz neues Licht rückt.
+
+01:20:49.766 --> 01:20:50.482
+<v Linus Neumann>Bezahlen?
+
+01:20:51.326 --> 01:20:55.106
+<v Thomas Lohninger>Genau, man soll mit dem Ding nicht nur sich ausweisen können oder beglaubigen,
+
+01:20:55.566 --> 01:20:58.783
+<v Thomas Lohninger>dass man irgendwie einen Führerschein hat oder andere Dinge oder wie alt man ist.
+
+01:20:59.195 --> 01:21:03.136
+<v Thomas Lohninger>Man soll damit auch unterschreiben können, man kann sich damit bei Social Media einloggen können.
+
+01:21:03.525 --> 01:21:07.446
+<v Thomas Lohninger>Und was da auch dazu kam, ist immer diese Bezahlfunktion.
+
+01:21:09.446 --> 01:21:12.826
+<v Thomas Lohninger>Linus, dein Erstaunen war auch genau das, was wir in den Verhandlungen zu dem
+
+01:21:12.826 --> 01:21:15.907
+<v Thomas Lohninger>EU-Gesetz hatten, weil das war eigentlich nicht Teil vom Gesetz.
+
+01:21:16.575 --> 01:21:23.026
+<v Thomas Lohninger>Aber es gibt so ein, zwei Hooks da drinnen, die man jetzt immer wieder dafür
+
+01:21:23.026 --> 01:21:28.342
+<v Thomas Lohninger>herdämmt, wieso diese Brieftasche dann doch eben auch für den Finanzsektor genutzt werden soll.
+
+01:21:29.906 --> 01:21:36.066
+<v Thomas Lohninger>Und zwar geht es dabei um die ganzen Banken-Apps, wo man Zahlungen autorisiert.
+
+01:21:36.577 --> 01:21:40.269
+<v Thomas Lohninger>Das soll auch über die Dio-Wallet funktionieren.
+
+01:21:41.006 --> 01:21:45.383
+<v Linus Neumann>Also der Second Factor quasi, also Transaktions-Authorization.
+
+01:21:45.906 --> 01:21:51.216
+<v Thomas Lohninger>Korrekt. Das ist ein Prinzip, das findet sich auch in anderen EU-Gesetzen,
+
+01:21:51.216 --> 01:21:56.436
+<v Thomas Lohninger>namentlich die PSD2-Richtlinie, Payment Service Directive 2,
+
+01:21:56.802 --> 01:22:00.696
+<v Thomas Lohninger>wo es auch so Vorgaben gibt für Strong Customer Authentication.
+
+01:22:01.091 --> 01:22:06.241
+<v Linus Neumann>Ja, aber Thomas, da kann ich dir direkt sagen, das befürworte ich.
+
+01:22:07.523 --> 01:22:17.321
+<v Linus Neumann>Also wenn ich nicht mehr so viele Second-Factor-Apps wie Bankkonten auf meinem Handy haben muss.
+
+01:22:17.321 --> 01:22:21.261
+<v Linus Neumann>Ich habe heute Morgen nochmal wieder den, so habe ich gedacht,
+
+01:22:21.261 --> 01:22:26.221
+<v Linus Neumann>Ende des Jahres, könntest du nochmal wieder die Stunde freischaufeln,
+
+01:22:26.221 --> 01:22:30.131
+<v Linus Neumann>um mal zu aktualisieren, wie denn so die Kontostände sind.
+
+01:22:30.611 --> 01:22:34.730
+<v Linus Neumann>Und dann und die App und hier und links und rechts und PIN und ach und jetzt hier.
+
+01:22:37.859 --> 01:22:42.044
+<v Linus Neumann>Also da würde da könnte, da würde ich sagen, was hat die EU je für uns getan,
+
+01:22:42.951 --> 01:22:47.489
+<v Linus Neumann>nachdem sie uns die Scheiße eingebrockt hat mit den 180.000 unterschiedlichen
+
+01:22:47.872 --> 01:22:53.751
+<v Linus Neumann>verfluchten Wegen, wenn ich das demnächst über eine App machen kann,
+
+01:22:53.751 --> 01:22:57.091
+<v Linus Neumann>von Carsten Wildberger ja, da zahle ich sogar Geld für,
+
+01:22:58.257 --> 01:22:59.591
+<v Linus Neumann>dann wird das jetzt spannend.
+
+01:22:59.591 --> 01:23:04.051
+<v Thomas Lohninger>Weil genau das will dir der Carsten Linus.
+
+01:23:04.571 --> 01:23:09.281
+<v Tim Pritlove>Du weißt nicht, was du dir wünschst. Das ist doch ein programmiertes Chaos.
+
+01:23:09.281 --> 01:23:11.969
+<v Tim Pritlove>Ich sage nur Passkeys, Passkeys, Passkeys.
+
+01:23:12.578 --> 01:23:19.672
+<v Linus Neumann>Nein, nein, nein, Duki, Duki, Tim. Nein, Wildkey, Wilderbergen.
+
+01:23:20.020 --> 01:23:21.826
+<v Linus Neumann>Wir zahlen den List in Wilderbergen.
+
+01:23:23.997 --> 01:23:30.391
+<v Thomas Lohninger>Also genau das ist der Plan. Man will hier diese Autorisierung von Zahlungsvorgängen
+
+01:23:30.391 --> 01:23:33.794
+<v Thomas Lohninger>über die digitale Brieftasche, die aufgrund von IEDAS in der Welt ist.
+
+01:23:35.025 --> 01:23:39.050
+<v Thomas Lohninger>Auch abwickeln können. Und an sich soll sie das auch können.
+
+01:23:39.050 --> 01:23:42.930
+<v Thomas Lohninger>Nur es gibt hier ein Thema, wo die Finanzindustrie, also sowohl,
+
+01:23:43.510 --> 01:23:47.517
+<v Thomas Lohninger>die Kreditkartenbetreiber als auch die Banken, schon ganz oft sagen so,
+
+01:23:47.924 --> 01:23:52.068
+<v Thomas Lohninger>ja Moment, wenn ihr wollt, dass wir da eure D-Wallet verwenden,
+
+01:23:52.405 --> 01:23:55.430
+<v Thomas Lohninger>dann brauchen wir aber Risk Signals.
+
+01:23:56.353 --> 01:24:03.070
+<v Thomas Lohninger>Was sind Risk Signals? Das sind so diese Signale, die diese Apps dem Finanzinstitut,
+
+01:24:03.070 --> 01:24:07.890
+<v Thomas Lohninger>der Bank schicken, um halt herauszufinden, ist das jetzt wirklich der richtige User?
+
+01:24:07.890 --> 01:24:11.210
+<v Thomas Lohninger>Kann ich diesem Signal vertrauen oder nicht? Ist das jetzt wirklich eine Autorisierung
+
+01:24:11.210 --> 01:24:17.872
+<v Thomas Lohninger>oder muss ich da Fraud Detection gründen, jetzt lieber nicht die Zahlung freigeben?
+
+01:24:18.620 --> 01:24:25.266
+<v Thomas Lohninger>Und das sind relativ invasive Spionagefunktionen. Konkret geht es da um sieben Risikosignale.
+
+01:24:25.800 --> 01:24:30.560
+<v Thomas Lohninger>Einerseits soll diese Wallet dann den konkreten Standort weitergeben.
+
+01:24:31.870 --> 01:24:34.658
+<v Thomas Lohninger>Den man jeweils hat, die Bewegung des eigenen Smartphones.
+
+01:24:35.730 --> 01:24:40.225
+<v Thomas Lohninger>Anrufaktivität, also ob du jetzt gerade in einem Telefon-Call bist und wie lange der schon geht.
+
+01:24:40.835 --> 01:24:45.340
+<v Thomas Lohninger>Es sollen auch Bildschirmaufnahmen gemacht werden und Geräte,
+
+01:24:45.340 --> 01:24:50.384
+<v Thomas Lohninger>Daten, die dir auch Aufschluss darüber geben, ist das zum Beispiel ein geroutetes Gerät?
+
+01:24:50.570 --> 01:24:57.680
+<v Thomas Lohninger>Ist das ein originales Android oder wurde da vielleicht ein Google-freies Android-Betriebssystem
+
+01:24:57.680 --> 01:24:58.987
+<v Thomas Lohninger>installiert, die GrafineOS?
+
+01:24:59.916 --> 01:25:06.770
+<v Thomas Lohninger>Und das alles sind natürlich super invasive Informationen, die ganz im Gegensatz
+
+01:25:06.770 --> 01:25:10.046
+<v Thomas Lohninger>zu dem sind, was die Wallet für ein Datenschutzversprechen hat,
+
+01:25:10.423 --> 01:25:12.786
+<v Thomas Lohninger>dass sie nämlich sagt, natürlich darf nicht,
+
+01:25:13.256 --> 01:25:17.679
+<v Thomas Lohninger>Nutzungsverhalten aufgezeichnet werden, natürlich darf nicht rausgetragen werden,
+
+01:25:18.091 --> 01:25:20.520
+<v Thomas Lohninger>wie oder wo du diese App verwendest.
+
+01:25:20.520 --> 01:25:25.927
+<v Thomas Lohninger>Und es soll auch ein Großteil des Nutzungsverhalten anonymisiert oder pseudonym vorliegen.
+
+01:25:26.113 --> 01:25:30.780
+<v Thomas Lohninger>Und all diese Datenschutzversprechen, die sich auch im EIDAS-Gesetz finden,
+
+01:25:31.160 --> 01:25:34.286
+<v Thomas Lohninger>widersprechen diesem Wunsch der Finanzindustrie.
+
+01:25:34.669 --> 01:25:38.036
+<v Thomas Lohninger>Und deswegen hat man auf EU eben eine ganz lange Zeit auch gesagt,
+
+01:25:38.802 --> 01:25:42.924
+<v Thomas Lohninger>nee Leute, wir verstehen, dass ihr als Finanzsektor das gerne hättet,
+
+01:25:43.342 --> 01:25:48.410
+<v Thomas Lohninger>aber das geht sich nicht aus mit den hohen Datenschutzversprechen im Gesetz der EIDAS-Wallet.
+
+01:25:48.949 --> 01:25:53.500
+<v Thomas Lohninger>Das war der Status Quo, den man auch auf GitHub einlesen kann.
+
+01:25:53.500 --> 01:25:57.220
+<v Thomas Lohninger>Da gibt es ja das Architecture Reference Framework, wo ganz transparent auf
+
+01:25:57.220 --> 01:26:00.258
+<v Thomas Lohninger>GitHub all diese Dinge verlinkt sind.
+
+01:26:00.861 --> 01:26:07.480
+<v Thomas Lohninger>Und das war auch der Arbeitsstand, von dem alle ausgegangen sind, bis am 9.
+
+01:26:07.480 --> 01:26:12.670
+<v Thomas Lohninger>November diesen Jahres das Digitale Ministerium von Herrn Wildberger ein Papier
+
+01:26:12.670 --> 01:26:17.370
+<v Thomas Lohninger>an die EU geschickt hat und das ist dann an alle Mitgliedstaaten ergangen und
+
+01:26:17.370 --> 01:26:21.619
+<v Thomas Lohninger>wurde dann auch gleich zwei Tage später unter den Staaten diskutiert,
+
+01:26:22.280 --> 01:26:24.150
+<v Thomas Lohninger>der sogenannten E-DAS Expert Working Group.
+
+01:26:24.986 --> 01:26:28.926
+<v Thomas Lohninger>Und in dem Papier finden sich genau die Argumente des Finanzsektors,
+
+01:26:29.525 --> 01:26:32.250
+<v Thomas Lohninger>dass man sagt, hey, wir wollen das verwenden, da müssen wir aber jetzt diese
+
+01:26:32.250 --> 01:26:33.657
+<v Thomas Lohninger>Spionagefunktionen einbauen.
+
+01:26:34.731 --> 01:26:37.087
+<v Thomas Lohninger>Müssen wir da nicht schauen, dass wir vielleicht einen Weg finden?
+
+01:26:37.087 --> 01:26:42.107
+<v Thomas Lohninger>Also Wildberger stellt sich ja klar auf die Seite der Finanzindustrie und das
+
+01:26:42.107 --> 01:26:47.003
+<v Thomas Lohninger>hat dazu geführt, dass sich die Debatte auf EU-Ebene jetzt auch um 180 Grad gedreht hat.
+
+01:26:47.479 --> 01:26:51.056
+<v Thomas Lohninger>Kann man auch schön auf GitHub einsehen, dass die Dinge, die vorher klar als,
+
+01:26:51.635 --> 01:26:55.310
+<v Thomas Lohninger>rechtswidrig ausgeschlossen wurden, ohne dass das Gesetz sich geändert hat,
+
+01:26:55.832 --> 01:27:02.847
+<v Thomas Lohninger>jetzt auf einmal als doch möglich wünschenswert und technisch auf jeden Fall
+
+01:27:02.847 --> 01:27:06.677
+<v Thomas Lohninger>irgendwie machbar und vielleicht braucht man hier noch da irgendwo Zustimmung,
+
+01:27:06.677 --> 01:27:10.171
+<v Thomas Lohninger>da müssen die User ihr Einverständnis geben, dass wir spionieren dürfen,
+
+01:27:10.589 --> 01:27:13.027
+<v Thomas Lohninger>aber dann soll das auf einmal eingebaut werden.
+
+01:27:13.515 --> 01:27:20.557
+<v Thomas Lohninger>Und dieses Papier ist bei Netzpolitik.org veröffentlicht worden und hat jetzt
+
+01:27:20.557 --> 01:27:22.917
+<v Thomas Lohninger>eine große Debatte ausgelöst.
+
+01:27:23.937 --> 01:27:27.947
+<v Thomas Lohninger>Einerseits in der Öffentlichkeit, wo sich nicht nur Epicenter Works,
+
+01:27:27.947 --> 01:27:31.845
+<v Thomas Lohninger>sondern auch die Verbraucherzentrale Bundesverband und Bianca Kastl,
+
+01:27:32.298 --> 01:27:37.070
+<v Thomas Lohninger>die auch am 40c3 einen sehr spannenden Vortrag haben wird zur EIDAS Wallet.
+
+01:27:38.697 --> 01:27:39.567
+<v Thomas Lohninger>Hat sich da ergossen.
+
+01:27:39.567 --> 01:27:43.567
+<v Thomas Lohninger>Und auch auf GitHub, wo diese Vorschläge weiterhin öffentlich diskutiert werden
+
+01:27:43.567 --> 01:27:47.101
+<v Thomas Lohninger>können. Wir verlinken da auch nochmal den Link dazu.
+
+01:27:48.577 --> 01:27:53.335
+<v Thomas Lohninger>Wird jetzt gerade heftigst diskutiert, ob man das will und ob das zulässig sein soll.
+
+01:27:53.951 --> 01:27:58.107
+<v Thomas Lohninger>Und ich glaube, wenn ihr da eine andere Meinung habt als ich,
+
+01:27:58.107 --> 01:28:01.217
+<v Thomas Lohninger>weil ich finde das schlecht, dann let's discuss.
+
+01:28:04.917 --> 01:28:09.257
+<v Linus Neumann>Ich hoffe, das war klar, dass ich da gerade ironisch argumentiert habe.
+
+01:28:09.257 --> 01:28:09.597
+<v Thomas Lohninger>Vielen Dank.
+
+01:28:11.180 --> 01:28:15.398
+<v Thomas Lohninger>Ja, es ist spannend, weil ich meine, ich verstehe auch, dass der Finanzsektor
+
+01:28:15.398 --> 01:28:22.088
+<v Thomas Lohninger>da mit seinen Apps nicht immer, sometimes it really hurts to use these apps, ja,
+
+01:28:23.488 --> 01:28:28.478
+<v Thomas Lohninger>den Schmerz kenne ich auch, aber ich weiß nicht, ich finde es halt immer nochmal
+
+01:28:28.478 --> 01:28:35.507
+<v Thomas Lohninger>was eigenes, wenn eine staatliche App so Funktionen hat, als wenn das dann die Bank ist,
+
+01:28:36.627 --> 01:28:40.756
+<v Thomas Lohninger>Wo ich dann halt doch mir bewusster bin, ja, wenn ich mit der zu tun habe,
+
+01:28:40.756 --> 01:28:46.060
+<v Thomas Lohninger>dann ist da eine gewisse Telemetrie, die immer mit übertragen wird und das ist aber nur diese App.
+
+01:28:48.876 --> 01:28:52.656
+<v Tim Pritlove>Also diese Hoffnung, dass man alle Banking-Apps
+
+01:28:53.096 --> 01:28:57.612
+<v Tim Pritlove>damit ablösen kann, so ein Second-Factor-Ding dann an diese App auszulagern,
+
+01:28:57.914 --> 01:29:02.176
+<v Tim Pritlove>das wird allein schon daran scheitern, weil niemals alle, die ein Bankkonto
+
+01:29:02.176 --> 01:29:05.878
+<v Tim Pritlove>haben und das abfragen wollen, auch diese Wallet einrichten werden.
+
+01:29:06.139 --> 01:29:09.059
+<v Tim Pritlove>Mit anderen Worten, die müssen sowieso beides machen.
+
+01:29:10.075 --> 01:29:15.396
+<v Tim Pritlove>Und dann wird es halt noch unzuverlässiger, weil natürlich dann jede Änderung
+
+01:29:15.396 --> 01:29:19.696
+<v Tim Pritlove>in diesem Prozess seitens der Bank im Prinzip auch von dieser Wallet umgesetzt
+
+01:29:19.696 --> 01:29:21.701
+<v Tim Pritlove>werden muss für alle Banken.
+
+01:29:21.899 --> 01:29:27.442
+<v Tim Pritlove>Also es sind ja alles fließende Anpassungen, Sicherheit und so weiter.
+
+01:29:28.923 --> 01:29:31.426
+<v Thomas Lohninger>Die Transaktionen würdest du ja eh nicht sehen. Ich glaube, es ist wirklich
+
+01:29:31.426 --> 01:29:33.976
+<v Thomas Lohninger>um die Autorisierung von einem Zahlungsvorgang.
+
+01:29:33.996 --> 01:29:39.286
+<v Tim Pritlove>Es ist egal, es ist halt Teil dieses Prozesses und wenn dieser Prozess in irgendeiner
+
+01:29:39.286 --> 01:29:41.816
+<v Tim Pritlove>Form eine Anpassung braucht und,
+
+01:29:42.436 --> 01:29:46.476
+<v Tim Pritlove>ja, dann reden wir über die Verbindung der Banken zu diesem Subsystem dieser
+
+01:29:46.476 --> 01:29:48.560
+<v Tim Pritlove>EU, die Wolle, von der es dann auch irgendwie
+
+01:29:48.967 --> 01:29:52.426
+<v Tim Pritlove>Tausende wieder geben soll, weil das ja als Markt gedacht ist,
+
+01:29:52.426 --> 01:29:59.103
+<v Tim Pritlove>ja, dann müssen alle, die das irgendwie entsprechend nachliefern und das halt europaweit von 27,
+
+01:29:59.856 --> 01:30:00.716
+<v Tim Pritlove>verschiedenen,
+
+01:30:01.796 --> 01:30:04.046
+<v Tim Pritlove>Ländern, die ihre Variante rausgeben.
+
+01:30:04.046 --> 01:30:07.496
+<v Tim Pritlove>Und wo ja theoretisch auch noch ein Markt entstehen soll, auch wenn,
+
+01:30:08.036 --> 01:30:11.676
+<v Tim Pritlove>hatten wir schon diskutiert, mir vollkommen unklar ist, was dieser Markt bringen
+
+01:30:11.676 --> 01:30:15.416
+<v Tim Pritlove>soll, weil man kann da ja kein Geld mit verdienen, beziehungsweise niemand würde
+
+01:30:15.416 --> 01:30:19.126
+<v Tim Pritlove>sich dann sozusagen eine Wallet installieren, die einem dann auch noch was kostet
+
+01:30:19.126 --> 01:30:20.916
+<v Tim Pritlove>oder Werbung anzeigt oder was auch immer.
+
+01:30:21.664 --> 01:30:25.526
+<v Linus Neumann>Also das ist doch genau der Aspekt, warum die Banken sich die Hände reiben und
+
+01:30:25.526 --> 01:30:33.420
+<v Linus Neumann>sagen, ist doch wunderbar, wenn wir quasi, also ich gehe davon aus, also,
+
+01:30:36.846 --> 01:30:41.378
+<v Linus Neumann>Es gibt einen Missstand. Und dieser Missstand ist die PSD2 und dieser ganze
+
+01:30:41.756 --> 01:30:43.423
+<v Linus Neumann>Zinnober, den die da geschaffen haben.
+
+01:30:47.603 --> 01:30:53.285
+<v Linus Neumann>Das hat auch dazu geführt, dass ja damals, bei Einführung der PSD2,
+
+01:30:53.616 --> 01:31:02.043
+<v Linus Neumann>alle irgendwie versucht haben, ein Verfahren, das den Anforderungen genügt, zu implementieren.
+
+01:31:02.043 --> 01:31:05.335
+<v Linus Neumann>Implementieren, weil es in Kraft getreten und dann kamen wir alle nicht mehr in unser Geld.
+
+01:31:05.835 --> 01:31:10.033
+<v Linus Neumann>Und das heißt, jede Finanzinstitution hat irgendwie versucht,
+
+01:31:10.033 --> 01:31:11.176
+<v Linus Neumann>das zu lesen, irgendwie zu machen.
+
+01:31:12.863 --> 01:31:14.043
+<v Linus Neumann>Und ja.
+
+01:31:16.282 --> 01:31:19.214
+<v Linus Neumann>Also dieser Missstand ist ja jetzt nun mal da. Wenn sich jetzt,
+
+01:31:21.302 --> 01:31:27.202
+<v Linus Neumann>das Digitalministerium anschickt, zu sagen, ach guck mal, den Missstand,
+
+01:31:27.202 --> 01:31:28.682
+<v Linus Neumann>da haben wir auch noch ein Angebot für.
+
+01:31:29.042 --> 01:31:33.072
+<v Linus Neumann>Da können wir, vielleicht finden wir ja jemanden, der unsere Wallet-App am Ende
+
+01:31:33.072 --> 01:31:37.070
+<v Linus Neumann>haben will, weil wir sagen, pass mal auf, da kannst du dann von allen fünf Konten
+
+01:31:37.320 --> 01:31:39.676
+<v Linus Neumann>mit einer App, wunderbar,
+
+01:31:40.642 --> 01:31:45.792
+<v Linus Neumann>musst du nicht mehr fünf Apps aufmachen, um die gescampten Tausende auf die
+
+01:31:45.792 --> 01:31:49.231
+<v Linus Neumann>Seychellen zu überweisen, dann geht alles schön über die deutsche Bundes-App.
+
+01:31:49.754 --> 01:31:56.500
+<v Linus Neumann>Das freut der sich. Der hat dann ein Use Case, wo endlich die Leute sagen, ach so, geil, Use Case.
+
+01:31:57.362 --> 01:31:59.390
+<v Linus Neumann>Online Banking, stehe ich drauf, mache ich gerne.
+
+01:32:00.976 --> 01:32:04.052
+<v Linus Neumann>Und nicht, ah, Identifikation, warum, will ich doch gar nicht.
+
+01:32:04.502 --> 01:32:09.782
+<v Linus Neumann>Das heißt, du hast auf einmal für diese DU App, kannst du überhaupt irgendwie
+
+01:32:09.782 --> 01:32:12.402
+<v Linus Neumann>jemandem sagen, wenn jemand sagt, weißt du das für eine App,
+
+01:32:13.048 --> 01:32:15.608
+<v Linus Neumann>warum, wo macht die mein Leben besser?
+
+01:32:16.160 --> 01:32:20.592
+<v Linus Neumann>Das ist erster Use Case, den du für diese App hättest, wo du jemandem sagen
+
+01:32:20.592 --> 01:32:23.652
+<v Linus Neumann>könntest, kennst du diese und jene Situation in deinem Leben?
+
+01:32:23.652 --> 01:32:25.842
+<v Linus Neumann>Ja, diese App verspricht Linderung.
+
+01:32:26.542 --> 01:32:30.004
+<v Linus Neumann>Oh, hui, schau mal, die App hat überhaupt irgendeinen Sinn.
+
+01:32:30.802 --> 01:32:35.943
+<v Linus Neumann>Das ist der Case von der Seite der Bundesregierung und des Digitalministeriums.
+
+01:32:37.142 --> 01:32:38.503
+<v Linus Neumann>Von Seiten der Banken ist es,
+
+01:32:39.554 --> 01:32:43.112
+<v Linus Neumann>Ah super, das mochten wir eh alles nicht. Dieser Quatsch.
+
+01:32:43.472 --> 01:32:48.599
+<v Linus Neumann>Beste, was uns passieren kann, ist, wenn wir Glück haben, migrieren wir dann
+
+01:32:48.599 --> 01:32:55.119
+<v Linus Neumann>schön die Nutzer binnen zwei Jahren von unserer Scheiße weg und outsourcen den
+
+01:32:55.119 --> 01:32:57.108
+<v Linus Neumann>zweiten Faktor an den Staat.
+
+01:32:57.358 --> 01:33:00.389
+<v Linus Neumann>Das ist doch geil. Das haben wir letztes Mal, dass wir was an den Staat outgesourcet
+
+01:33:00.389 --> 01:33:02.839
+<v Linus Neumann>haben, waren es die Milliardenverluste in der Finanzkrise.
+
+01:33:03.239 --> 01:33:06.859
+<v Linus Neumann>Das erste Mal, dass der Staat endlich wieder was für uns tut.
+
+01:33:06.859 --> 01:33:09.899
+<v Linus Neumann>Dass wir mal wirklich, also auch übertrieben.
+
+01:33:09.899 --> 01:33:13.129
+<v Thomas Lohninger>Die Cum-Ex-Verluste und die Schaden, das haben sie auch ausgesourcht,
+
+01:33:13.129 --> 01:33:14.919
+<v Thomas Lohninger>muss man dazu sagen. Aber du hast recht.
+
+01:33:14.919 --> 01:33:16.099
+<v Linus Neumann>Die Cum-Ex-Gewinne nicht.
+
+01:33:18.679 --> 01:33:22.399
+<v Linus Neumann>Aber es stimmt. Jetzt können wir legal den Staat plündern.
+
+01:33:24.679 --> 01:33:27.368
+<v Linus Neumann>Insofern, wenn du darüber nachdenkst, wie kommen die auf die Idee,
+
+01:33:27.809 --> 01:33:33.529
+<v Linus Neumann>ist schon naheliegend, dass sie das als ein Match made in heaven betrachten,
+
+01:33:33.529 --> 01:33:34.799
+<v Linus Neumann>vor dem sie beide was haben.
+
+01:33:35.698 --> 01:33:39.459
+<v Thomas Lohninger>Und ich glaube auch, du hast recht. Also natürlich muss so eine App,
+
+01:33:39.459 --> 01:33:43.036
+<v Thomas Lohninger>damit sie in der Bevölkerung angenommen wird, wirklich einen Mehrwert schaffen.
+
+01:33:43.576 --> 01:33:47.079
+<v Thomas Lohninger>Und nur wenn das im Alltag der Leute eine Erleichterung verspricht,
+
+01:33:47.079 --> 01:33:48.823
+<v Thomas Lohninger>werden sie diese Software verwenden.
+
+01:33:49.479 --> 01:33:54.919
+<v Thomas Lohninger>Und gleichzeitig, es kann aber nicht sein, dass diese Sicherheitsversprechen so diametral sind.
+
+01:33:54.919 --> 01:33:59.379
+<v Thomas Lohninger>Also die Wallet soll ja sicher genug sein und vertrauenswürdig genug,
+
+01:33:59.379 --> 01:34:03.199
+<v Thomas Lohninger>um da mit rechtsgültig zu unterschreiben, beliebige Verträge,
+
+01:34:03.199 --> 01:34:06.229
+<v Thomas Lohninger>vielleicht sogar beim Notar. Dann ist es naheliegend.
+
+01:34:06.229 --> 01:34:10.951
+<v Linus Neumann>Dass du auch deine Willensbekundung signierst, dass du das Geld an die Betrüger überweisen möchtest.
+
+01:34:11.719 --> 01:34:15.499
+<v Thomas Lohninger>Genau da kommt aber eben jetzt PSD2 ins Spiel und sagt zu irgendwer,
+
+01:34:15.499 --> 01:34:18.329
+<v Thomas Lohninger>die App ist zwar sicher genug, um dein Haus zu verkaufen, aber nicht sicher
+
+01:34:18.329 --> 01:34:21.336
+<v Thomas Lohninger>genug, um irgendwie 10 Euro Überweisung freizugeben.
+
+01:34:22.149 --> 01:34:25.684
+<v Thomas Lohninger>Und im Kern steckt dahinter auch die Frage, wer haftet denn eigentlich?
+
+01:34:26.171 --> 01:34:30.508
+<v Thomas Lohninger>Also würde jetzt so eine Zahlungsautorisierung kommen,
+
+01:34:31.684 --> 01:34:37.834
+<v Thomas Lohninger>durch die D.U. Wallet schief gehen, wäre dann der deutsche Staat in der Haftung
+
+01:34:37.834 --> 01:34:43.876
+<v Thomas Lohninger>dafür, diese Fraudulent Transaction rückzubuchen oder liegt das bei der Bank?
+
+01:34:44.329 --> 01:34:48.314
+<v Thomas Lohninger>Ich glaube, das ist im Hintergrund auch so eine der Fragen, wieso man hier vielleicht
+
+01:34:48.314 --> 01:34:51.666
+<v Thomas Lohninger>auch versucht, der Finanzindustrie einen Schritt entgegen zu kommen.
+
+01:34:52.840 --> 01:34:56.294
+<v Tim Pritlove>Also ich meine, diese Prüfung auf, ob eine Überweisung fraudulent ist,
+
+01:34:56.294 --> 01:34:59.544
+<v Tim Pritlove>das macht ja eh die Bank auf ihrem Backend. Das hat ja nichts mit dem zu tun.
+
+01:34:59.544 --> 01:35:01.124
+<v Thomas Lohninger>Was ich… Aber mit diesem Risk Signals.
+
+01:35:01.124 --> 01:35:01.284
+<v Linus Neumann>Tim.
+
+01:35:02.004 --> 01:35:03.184
+<v Thomas Lohninger>Ganz stark mit diesem Risk Signals.
+
+01:35:03.344 --> 01:35:05.134
+<v Linus Neumann>Das funktioniert super. Das funktioniert ja super.
+
+01:35:05.134 --> 01:35:05.324
+<v Tim Pritlove>Tim.
+
+01:35:07.055 --> 01:35:11.200
+<v Thomas Lohninger>Also ich war jetzt gerade in Kenia beim Internet Governance Forum und meine
+
+01:35:11.442 --> 01:35:18.269
+<v Thomas Lohninger>explizite Travel Kreditkarte mit guter Reiseversicherung, die ich für berufliche Zwecke verwende,
+
+01:35:19.484 --> 01:35:25.994
+<v Thomas Lohninger>und die ist im Moment, wo ich irgendwie das Taxi vom Flughafen bezahlt habe,
+
+01:35:25.994 --> 01:35:27.694
+<v Thomas Lohninger>damit sofort gesperrt worden.
+
+01:35:27.694 --> 01:35:30.877
+<v Thomas Lohninger>Einfach nur deswegen, weil ich sie in Kenia verwendet habe.
+
+01:35:31.353 --> 01:35:35.474
+<v Thomas Lohninger>Und das alleine reicht schon für die Bank, um zu sagen, Hilfe.
+
+01:35:35.474 --> 01:35:38.584
+<v Tim Pritlove>Oh mein Gott, gefährlich. Was habt ihr denn für bekloppte Banken? Es gibt Banken.
+
+01:35:38.884 --> 01:35:39.604
+<v Thomas Lohninger>Sparkasse.
+
+01:35:39.604 --> 01:35:44.334
+<v Tim Pritlove>Ja, eben, genau. Ich will jetzt keine Namen nennen, aber ich habe einen Kunden
+
+01:35:44.334 --> 01:35:46.544
+<v Tim Pritlove>auf einer Bank. Da ist das alles überhaupt gar kein Problem.
+
+01:35:46.544 --> 01:35:48.433
+<v Tim Pritlove>Da geht das alles mit einer einzigen App.
+
+01:35:48.710 --> 01:35:51.624
+<v Tim Pritlove>Die kriegen das irgendwie vollständig damit gelöst, ohne dass mir irgendeine
+
+01:35:51.624 --> 01:35:54.898
+<v Tim Pritlove>SMS zugeschickt wird. Wenn ich in einem anderen Land bin, dann kann ich explizit,
+
+01:35:55.474 --> 01:35:57.534
+<v Tim Pritlove>noch am Flughafen vorher sagen. Die Bank, von der du sprichst.
+
+01:35:57.534 --> 01:35:58.884
+<v Linus Neumann>Ist aber auch keine deutsche Bank.
+
+01:35:59.484 --> 01:36:03.054
+<v Tim Pritlove>Ist egal, es ist Europa. Nee, das ist doch genau der Punkt.
+
+01:36:03.054 --> 01:36:07.004
+<v Linus Neumann>Wir sprechen doch gerade hier von einer deutschen Wallet-App für Deutsche.
+
+01:36:07.004 --> 01:36:12.260
+<v Tim Pritlove>Nein, wir reden von einer EU, das EU in EU, die steht für EU.
+
+01:36:12.981 --> 01:36:16.330
+<v Linus Neumann>Deswegen heißt es D.U. Wallet und nicht mehr EU-Dienste.
+
+01:36:16.330 --> 01:36:20.750
+<v Tim Pritlove>Das ist aber alles, wir reden hier von einer europäischen Lösung.
+
+01:36:21.150 --> 01:36:24.620
+<v Tim Pritlove>Und wenn jetzt Deutschland wieder eine deutsche Lösung machen will, hurra.
+
+01:36:24.620 --> 01:36:27.880
+<v Linus Neumann>Also ich kann mir schwer vorstellen, dass der Rest Europas sagt,
+
+01:36:27.880 --> 01:36:28.710
+<v Linus Neumann>geil, wir wollen eine D.U.
+
+01:36:28.710 --> 01:36:32.850
+<v Tim Pritlove>Ich will das nur mal klar sagen. Es gibt Banken, die haben dieses Problem,
+
+01:36:32.850 --> 01:36:35.230
+<v Tim Pritlove>was du gerade beschrieben hast, Thomas, vollkommen im Griff.
+
+01:36:35.230 --> 01:36:37.310
+<v Tim Pritlove>Da sagst du einfach, das soll jetzt auch in Kenia gelten.
+
+01:36:37.310 --> 01:36:40.280
+<v Linus Neumann>Ja, aber die befinden sich nicht in Deutschland, Tim. Wie ist Deutschland?
+
+01:36:40.280 --> 01:36:43.850
+<v Tim Pritlove>Ich habe da eine deutsche E-Bahn und das ist alles ausreichend deutsch.
+
+01:36:44.330 --> 01:36:49.280
+<v Tim Pritlove>Also EU-Recht gilt halt auch mit Deutschland und das ist überhaupt gar kein Problem.
+
+01:36:49.280 --> 01:36:54.430
+<v Tim Pritlove>Ihr habt ein deutsches Konto mit einer deutschen E-Bahn, mit einer App,
+
+01:36:54.430 --> 01:36:59.020
+<v Tim Pritlove>die deutsch ist. Die braucht keine zweite App noch daneben, die unbedienbar
+
+01:36:59.020 --> 01:37:02.612
+<v Tim Pritlove>ist und die einen völlig wahnsinnig macht, wenn man sie benutzt.
+
+01:37:03.071 --> 01:37:06.750
+<v Tim Pritlove>Und das sind alles gelöste Probleme und man kann irgendwie die Sicherheit auf jeden Fall...
+
+01:37:06.750 --> 01:37:08.650
+<v Linus Neumann>Und wir reden nicht davon, dass es ein gelöstes Problem ist.
+
+01:37:08.650 --> 01:37:12.310
+<v Linus Neumann>Wir lösen davon, dass die deutsche Bundesregierung sich hier Mühe gibt, eins zu schaffen.
+
+01:37:12.850 --> 01:37:14.250
+<v Tim Pritlove>Und du kannst es doch jetzt nicht einfach...
+
+01:37:14.250 --> 01:37:16.020
+<v Linus Neumann>Selbstverständlich reden wir davon. Du kannst es doch jetzt nicht,
+
+01:37:16.020 --> 01:37:21.310
+<v Linus Neumann>die Bemühung, ein neues Problem zu schaffen, einfach torpedieren mit Lösungen
+
+01:37:21.310 --> 01:37:23.272
+<v Linus Neumann>aus anderen Ländern. Ich bitte dich.
+
+01:37:24.288 --> 01:37:26.587
+<v Linus Neumann>Also du verfehlst doch vollständig das Thema.
+
+01:37:30.190 --> 01:37:34.482
+<v Tim Pritlove>Die Schmerzen sind einfach... Warum hört es denn nicht auf?
+
+01:37:34.801 --> 01:37:39.360
+<v Tim Pritlove>Leute, es ist alles ein gelöstes Problem. Und vor allem damit torpedieren sie
+
+01:37:39.360 --> 01:37:41.837
+<v Tim Pritlove>dieses Projekt, bevor es überhaupt gestartet ist.
+
+01:37:42.075 --> 01:37:46.520
+<v Tim Pritlove>Weil wenn jetzt dieser Mistfass da mit reinkommt, dann ist alles vorbei.
+
+01:37:46.520 --> 01:37:49.313
+<v Tim Pritlove>Dann wird niemand sich dieses Ding installieren.
+
+01:37:49.743 --> 01:37:55.258
+<v Tim Pritlove>Also ganz ehrlich, ich verstehe nach wie vor nicht, warum man nicht von Anfang an einfach gesagt hat,
+
+01:37:56.464 --> 01:38:01.241
+<v Tim Pritlove>Liebe Betriebssystemanbieter, ihr werdet jetzt verpflichtet,
+
+01:38:01.241 --> 01:38:04.062
+<v Tim Pritlove>dieses Verfahren zu unterstützen.
+
+01:38:04.387 --> 01:38:08.571
+<v Tim Pritlove>Ihr müsst das mit eurer Security im Betriebssystem, mit eurer Secure Enclave
+
+01:38:08.571 --> 01:38:12.607
+<v Tim Pritlove>in der Hardware unterstützen. Hier ist das Protokoll, wir einigen uns da drauf
+
+01:38:12.850 --> 01:38:16.322
+<v Tim Pritlove>und wenn ihr das nicht umsetzt, dann dürft ihr in Europa kein Telefon mehr verkaufen.
+
+01:38:16.595 --> 01:38:22.031
+<v Tim Pritlove>Und die ganze Diskussion wäre beendet gewesen. Man hätte nicht tausend Apps
+
+01:38:22.471 --> 01:38:25.383
+<v Tim Pritlove>entwickeln müssen und man müsste jetzt nicht solche absurden Diskussionen führen.
+
+01:38:25.656 --> 01:38:28.871
+<v Tim Pritlove>Weil das Telefon weiß sowieso schon, wer ich bin. Der hat auch die Möglichkeit,
+
+01:38:29.431 --> 01:38:35.241
+<v Tim Pritlove>das zu überprüfen und es gibt biometrische Identifikation, was tausendmal sicherer
+
+01:38:35.241 --> 01:38:40.732
+<v Tim Pritlove>ist als alles, was sie sich da in ihrer blöden App mit ihren Systemen ausdenken. Es ist einfach.
+
+01:38:43.106 --> 01:38:46.941
+<v Tim Pritlove>Wozu haben wir so einen Digitalminister, wenn der auch nicht von der Tapete
+
+01:38:46.941 --> 01:38:50.020
+<v Tim Pritlove>bis zur Wand kommt mit seinen Gedanken? Das ist einfach so.
+
+01:38:51.314 --> 01:38:55.691
+<v Tim Pritlove>Es ist einfach verloren. Es wird nichts mehr.
+
+01:38:56.231 --> 01:39:03.682
+<v Tim Pritlove>Es ist einfach, meine These bleibt nach wie vor, Digitalisierung findet nicht statt.
+
+01:39:03.682 --> 01:39:06.142
+<v Linus Neumann>Wir haben doch jetzt einen Fortschritt. Wir haben jetzt Vorratsdatenspeicherung.
+
+01:39:07.220 --> 01:39:10.794
+<v Tim Pritlove>Das ist einfach, gebt doch einfach auf.
+
+01:39:11.287 --> 01:39:15.292
+<v Linus Neumann>Die EU-App-Krüber auch. Da ist richtig Wind in der Bude.
+
+01:39:16.822 --> 01:39:17.922
+<v Tim Pritlove>Das macht mich alles wundern.
+
+01:39:18.362 --> 01:39:22.242
+<v Thomas Lohninger>Also es wird auf jeden Fall irgendwas dieses Jahr noch passieren.
+
+01:39:22.242 --> 01:39:26.202
+<v Thomas Lohninger>Wir haben einerseits mal diesen Artikel von Daniel Leisegesang auf Netzpolitik.org,
+
+01:39:26.202 --> 01:39:30.469
+<v Thomas Lohninger>den wir verlinken mit der GitHub-Diskussion, wo hoffentlich viele Leute sich noch einbringen.
+
+01:39:31.227 --> 01:39:36.282
+<v Thomas Lohninger>Dann hat das BSI angekündigt, dass sie noch eine Sicherheitsüberprüfung oder
+
+01:39:36.282 --> 01:39:38.942
+<v Thomas Lohninger>irgendwas zur Sicherheit sagen werden, noch vor Weihnachten.
+
+01:39:39.970 --> 01:39:45.972
+<v Thomas Lohninger>Und eine inoffizielle Sicherheitsüberprüfung passiert dann am 40c3 durch Bianca
+
+01:39:45.972 --> 01:39:48.665
+<v Thomas Lohninger>Kastl und Martin Tschirsich.
+
+01:39:49.682 --> 01:39:52.822
+<v Thomas Lohninger>Schon am ersten Tag des Kongress, auf die freue ich mich auch.
+
+01:39:54.462 --> 01:40:00.425
+<v Thomas Lohninger>Grundsätzlich glaube ich schon, dass man versucht, dieses Projekt so gut es
+
+01:40:00.587 --> 01:40:03.688
+<v Thomas Lohninger>in Deutschland möglich ist, auf den Boden zu bringen.
+
+01:40:04.390 --> 01:40:09.806
+<v Thomas Lohninger>Ich sehe es aber trotzdem als riesigen Griff ins Klo, dass man jetzt so,
+
+01:40:10.613 --> 01:40:14.892
+<v Thomas Lohninger>sorglos mit dem Vertrauen der Bevölkerung umgeht, indem man ein Papier mit Briefkopf
+
+01:40:14.892 --> 01:40:18.992
+<v Thomas Lohninger>des Ministeriums an alle Mitgliedstaaten schickt, wo ja klar ist,
+
+01:40:18.992 --> 01:40:20.835
+<v Thomas Lohninger>dass das sein Weg zu uns finden wird,
+
+01:40:22.102 --> 01:40:27.366
+<v Thomas Lohninger>und damit dann halt Deutschland 180 Grad U-Turn macht in Sachen Datenschutz,
+
+01:40:27.935 --> 01:40:29.996
+<v Thomas Lohninger>das hätte man sich sparen können.
+
+01:40:30.258 --> 01:40:33.942
+<v Thomas Lohninger>Und ja, schauen wir jetzt mal, was passieren wird.
+
+01:40:34.582 --> 01:40:36.862
+<v Thomas Lohninger>Ich will da keine Empfehlungen abgeben.
+
+01:40:38.105 --> 01:40:42.685
+<v Thomas Lohninger>Mich hat es auch sehr gewundert, weil dieses Thema ist einfach ein viel zu heikles.
+
+01:40:44.264 --> 01:40:48.014
+<v Thomas Lohninger>Aber ja, EI, das wird weiter ein Thema bleiben.
+
+01:40:49.140 --> 01:40:52.559
+<v Thomas Lohninger>Gehen wir zurück nach Österreich. Ich habe noch zwei ganz kleine kurze Themen.
+
+01:40:52.559 --> 01:40:56.871
+<v Thomas Lohninger>Das eine ist Routerfreiheit.jetzt, ist eine wunderschöne Webseite.
+
+01:40:57.649 --> 01:41:00.399
+<v Thomas Lohninger>Und in Deutschland gibt es ja seit zehn Jahren Routerfreiheit.
+
+01:41:00.399 --> 01:41:01.922
+<v Thomas Lohninger>In Österreich noch nicht.
+
+01:41:02.502 --> 01:41:07.009
+<v Thomas Lohninger>Und Deutschland ist hier in einer ganz kleinen, illustren Grunde gemeinsam mit
+
+01:41:07.009 --> 01:41:11.639
+<v Thomas Lohninger>den Niederlanden, Finnland und Belgien, die Routerfreiheit wirklich sauber umgesetzt
+
+01:41:11.639 --> 01:41:13.282
+<v Thomas Lohninger>haben. Die anderen EU-Mitgliedstaaten nicht.
+
+01:41:13.973 --> 01:41:17.199
+<v Thomas Lohninger>Und in Österreich wollen wir das jetzt auch. Und dafür gibt es einen offenen
+
+01:41:17.199 --> 01:41:21.374
+<v Thomas Lohninger>Brief mit 29 Organisationen, darunter auch der Chaos Computer Club Wien,
+
+01:41:21.815 --> 01:41:25.809
+<v Thomas Lohninger>die Free Software Foundation Europe, Greenpeace, Global 2000 und viele andere.
+
+01:41:26.436 --> 01:41:31.550
+<v Thomas Lohninger>Und es gibt gerade reale Chancen, weil wir eine TKG-Reform haben.
+
+01:41:32.249 --> 01:41:36.219
+<v Thomas Lohninger>Die ist die Umsetzung eines EU-Gesetzes, genannt Gigabit Infrastructure Act
+
+01:41:36.219 --> 01:41:39.904
+<v Thomas Lohninger>in Österreich. Und im Zuge dessen verhandeln wir gerade über Routerfreiheit.
+
+01:41:40.432 --> 01:41:45.089
+<v Thomas Lohninger>Und diese kleine, feine zivilgesellschaftliche Initiative hat es geschafft,
+
+01:41:45.089 --> 01:41:47.758
+<v Thomas Lohninger>dass die Politik sich jetzt ernsthaft damit beschäftigen muss,
+
+01:41:48.385 --> 01:41:51.059
+<v Thomas Lohninger>und die Regulierungsbehörde hat das jahrelang nicht gemacht,
+
+01:41:51.059 --> 01:41:55.019
+<v Thomas Lohninger>deswegen nehmen wir das jetzt in die eigenen Hände und hoffen,
+
+01:41:55.019 --> 01:41:59.454
+<v Thomas Lohninger>dass wir so endlich zu einer Wahlfreiheit bei Routern in Österreich kommen.
+
+01:41:59.819 --> 01:42:02.589
+<v Thomas Lohninger>Also für alle, die in Österreich sitzen, das wollte ich nicht unerwähnt lassen,
+
+01:42:02.589 --> 01:42:06.309
+<v Thomas Lohninger>weil es in sehr kurzer Zeit sehr großen Widerhall gefunden hat.
+
+01:42:07.291 --> 01:42:11.035
+<v Thomas Lohninger>Und die andere Kleinigkeit ist noch eine Petition.
+
+01:42:11.441 --> 01:42:18.116
+<v Thomas Lohninger>In der letzten Folge, wo ich war, habe ich ja über 6G-Sensing gesprochen und wie gefährlich diese,
+
+01:42:18.816 --> 01:42:23.716
+<v Thomas Lohninger>neue Überwachungstechnik ist, die da Radar ins Mobilfunknetz einbaut und auf
+
+01:42:23.716 --> 01:42:27.326
+<v Thomas Lohninger>einmal kann man gecheckt werden, auch wenn man das Handy zu Hause lässt,
+
+01:42:27.326 --> 01:42:28.310
+<v Thomas Lohninger>wenn man auf die Demo geht.
+
+01:42:28.723 --> 01:42:34.476
+<v Thomas Lohninger>Und das Ding kann sehr genau auch Facial Features, Menschen am Gang erkennen,
+
+01:42:35.036 --> 01:42:37.378
+<v Thomas Lohninger>Herzschlag und Atemfrequenz erkennen.
+
+01:42:37.976 --> 01:42:42.241
+<v Thomas Lohninger>Und all das soll dann bald mit dem neuen Mobilfunkstandard Realität werden.
+
+01:42:42.718 --> 01:42:47.629
+<v Thomas Lohninger>Und damit das eben nicht passiert, gibt es ja schon Änderungsanträge im Digital Networks Act.
+
+01:42:48.376 --> 01:42:50.906
+<v Thomas Lohninger>Dieses Gesetz, wo auch die Netzneutralität neu verhandelt wird,
+
+01:42:50.906 --> 01:42:58.046
+<v Thomas Lohninger>das befindet sich ja gerade in der heißen Phase im Europaparlament und wir werden
+
+01:42:58.046 --> 01:43:02.524
+<v Thomas Lohninger>im nächsten Jahr dann dazu auch im federführenden Industrieausschuss Verhandlungen führen.
+
+01:43:02.917 --> 01:43:06.556
+<v Thomas Lohninger>Die Änderungsanträge, die eingebracht wurden, stimmen mich relativ optimistisch,
+
+01:43:06.556 --> 01:43:07.886
+<v Thomas Lohninger>weil wir haben zumindest mal
+
+01:43:07.886 --> 01:43:12.391
+<v Thomas Lohninger>gute Texte am Tisch liegen, die diese Gefahr von 6G-Sensing relativ gut
+
+01:43:12.769 --> 01:43:16.696
+<v Thomas Lohninger>einfangen würden, aber Argumente alleine reichen da ja nicht,
+
+01:43:16.696 --> 01:43:19.555
+<v Thomas Lohninger>deswegen braucht es öffentlichen Druck. Dafür gibt es jetzt diese Petition.
+
+01:43:19.996 --> 01:43:23.826
+<v Thomas Lohninger>Die haben wir gemeinsam mit ECO gemacht. Das ist so ein globales Kampagnen-Netzwerk,
+
+01:43:23.826 --> 01:43:25.128
+<v Thomas Lohninger>hieß es mal früher Sum of Us.
+
+01:43:26.690 --> 01:43:31.966
+<v Thomas Lohninger>Und das verlinken wir hier für alle, denen dieses Thema ein Anliegen ist.
+
+01:43:31.966 --> 01:43:34.375
+<v Thomas Lohninger>Die können sich da mal einfach eintragen.
+
+01:43:34.723 --> 01:43:37.926
+<v Thomas Lohninger>Wir haben das auch so gemacht, dass wenn man da auf Nein klickt,
+
+01:43:37.926 --> 01:43:42.976
+<v Thomas Lohninger>kriegt man keine E-Mails von Eko, weil diese ganzen Avaz-Campag-Seiten,
+
+01:43:42.976 --> 01:43:47.046
+<v Thomas Lohninger>wenn man da einmal eine Petition unterschreibt, dann kriegt man ja sein Leben
+
+01:43:47.046 --> 01:43:48.096
+<v Thomas Lohninger>lang noch E-Mails von denen.
+
+01:43:48.096 --> 01:43:51.353
+<v Thomas Lohninger>Wir haben herausverhandelt, dass diesmal, wenn man Nein klickt, ist es auch Nein.
+
+01:43:51.824 --> 01:43:57.036
+<v Thomas Lohninger>Wenn man Ja kriegt, kriegt man aber auch Newsletter von uns und nicht von denen.
+
+01:43:57.350 --> 01:44:03.146
+<v Thomas Lohninger>Aber deswegen, das ist jetzt gerade der Zwei-Minuten-Action-Tool,
+
+01:44:03.146 --> 01:44:06.616
+<v Thomas Lohninger>den man tun kann, wenn man dieses Thema wichtig findet und uns ein bisschen
+
+01:44:07.036 --> 01:44:09.105
+<v Thomas Lohninger>Rückenwind geben will in den Verhandlungen.
+
+01:44:10.429 --> 01:44:14.191
+<v Thomas Lohninger>Das waren die inhaltlichen Punkte. Und dann haben wir noch ein Hausmeisterthema.
+
+01:44:15.444 --> 01:44:17.634
+<v Tim Pritlove>Geld. Ja, mit dem Geld.
+
+01:44:18.539 --> 01:44:21.554
+<v Linus Neumann>Ja, ich habe eine E-Mail bekommen.
+
+01:44:23.014 --> 01:44:30.329
+<v Linus Neumann>Ich könnte an Neub spenden und könnte die Spende absetzen.
+
+01:44:31.060 --> 01:44:32.342
+<v Linus Neumann>Was ist mit euch?
+
+01:44:33.300 --> 01:44:38.733
+<v Thomas Lohninger>Wir haben Post bekommen vom deutschen Finanzministerium. Der Bescheid ist da.
+
+01:44:39.263 --> 01:44:42.537
+<v Thomas Lohninger>Wir haben da wirklich lange dafür kämpfen müssen.
+
+01:44:44.099 --> 01:44:48.794
+<v Thomas Lohninger>Ich glaube, es waren 70 Seiten Antrag am Ende. Aber alle Spenden an EbiCenter
+
+01:44:48.794 --> 01:44:54.944
+<v Thomas Lohninger>Works aus Deutschland sind seit 4. Dezember 2026 steuerlich absetzbar.
+
+01:44:55.524 --> 01:45:00.054
+<v Thomas Lohninger>Das heißt, wer uns jetzt spendet, der kann das in seiner Steuererklärung noch
+
+01:45:00.054 --> 01:45:02.238
+<v Thomas Lohninger>dieses Jahr und in allen Folgejahren.
+
+01:45:04.404 --> 01:45:09.035
+<v Thomas Lohninger>Sozusagen einfach bei seiner Steuer mindernd geltend machen.
+
+01:45:09.726 --> 01:45:12.614
+<v Thomas Lohninger>Ich weiß nur so ungefähr, in Österreich sind das bis zu 40 Prozent,
+
+01:45:12.614 --> 01:45:13.981
+<v Thomas Lohninger>die man damit zurückbekommt.
+
+01:45:15.224 --> 01:45:18.776
+<v Thomas Lohninger>Und das ist eine super tolle Sache, weil das hatten wir lange nicht.
+
+01:45:19.124 --> 01:45:21.092
+<v Thomas Lohninger>In Österreich gibt es das auch erst seit zwei Jahren.
+
+01:45:21.528 --> 01:45:25.220
+<v Thomas Lohninger>Für österreichische SpenderInnen haben wir dafür auch schon einen Prozess.
+
+01:45:25.666 --> 01:45:29.898
+<v Thomas Lohninger>In Deutschland war das jetzt vor ein paar Tagen erst eben, dass wir den Bescheid bekommen haben.
+
+01:45:30.804 --> 01:45:34.525
+<v Thomas Lohninger>Deswegen gibt es noch keinen Prozess. Deswegen hast du auch noch keine E-Mail bekommen, Linus.
+
+01:45:35.504 --> 01:45:39.734
+<v Thomas Lohninger>Aber ich wollte es trotzdem jetzt schon mal wehnen. Alle, die uns spenden,
+
+01:45:39.734 --> 01:45:45.964
+<v Thomas Lohninger>kriegen dann, sobald sie sich bei uns melden, mit ihrer Meldeadresse per Post,
+
+01:45:45.964 --> 01:45:48.833
+<v Thomas Lohninger>weil das muss man natürlich postalisch machen, wenn es Deutschland ist,
+
+01:45:49.804 --> 01:45:52.206
+<v Thomas Lohninger>eine Spendenbestätigung zugestellt.
+
+01:45:53.184 --> 01:45:59.624
+<v Thomas Lohninger>Die muss auch handschriftlich unterschrieben sein, aber das werden wir uns gerne antun, diesen Aufwand.
+
+01:46:00.184 --> 01:46:04.894
+<v Thomas Lohninger>Und für alle sehr wertgeschätzten Spenderinnen und Spender aus Deutschland das
+
+01:46:04.894 --> 01:46:06.875
+<v Thomas Lohninger>möglich machen, dass sie das absetzen können.
+
+01:46:07.148 --> 01:46:10.822
+<v Thomas Lohninger>Und dann im nächsten Jahr wird es auch auf jeden Fall eine Softwarelösung dazu geben.
+
+01:46:11.461 --> 01:46:13.964
+<v Thomas Lohninger>Das ist ganz lustig, in Österreich braucht man das Geburtsdatum,
+
+01:46:13.964 --> 01:46:17.324
+<v Thomas Lohninger>das braucht man in Deutschland nicht, aber dafür die Meldeadresse.
+
+01:46:17.852 --> 01:46:23.494
+<v Thomas Lohninger>Und ja, wir werden das auf jeden Fall auch noch in unseren Spenden-FAQs,
+
+01:46:23.494 --> 01:46:26.034
+<v Thomas Lohninger>die wir verlinken, niederschreiben.
+
+01:46:26.034 --> 01:46:31.434
+<v Thomas Lohninger>Und das ist alles ganz frisch jetzt erst, aber es ist natürlich für alle,
+
+01:46:31.434 --> 01:46:33.864
+<v Thomas Lohninger>die dieses Jahr vielleicht noch vorhaben zu spenden, ganz relevant,
+
+01:46:33.864 --> 01:46:37.032
+<v Thomas Lohninger>wenn sie wissen, dass das sich für sie auch finanziell auszahlen kann.
+
+01:46:37.687 --> 01:46:40.682
+<v Thomas Lohninger>Und wir leben von Spenden, das ist der Großteil unseres Budgets,
+
+01:46:40.682 --> 01:46:46.312
+<v Thomas Lohninger>deswegen ist uns das super wichtig, wenn die Leute, die uns da ihr Geld geben,
+
+01:46:46.312 --> 01:46:48.622
+<v Thomas Lohninger>halt wenigstens dann auch von der Steuer was zurückzukommen.
+
+01:46:48.622 --> 01:46:51.582
+<v Tim Pritlove>Kannst du mal sagen, durch welche Ringe ihr da springen müsst und auf welcher
+
+01:46:51.582 --> 01:46:56.952
+<v Tim Pritlove>rechtlichen Basis das jetzt eigentlich gelaufen ist, dass quasi eine österreichische
+
+01:46:56.952 --> 01:46:59.453
+<v Tim Pritlove>Organisation da in Deutschland anerkannt wird?
+
+01:46:59.948 --> 01:47:05.652
+<v Thomas Lohninger>Ja, also meine Co-Geschäftsführerin Tanja Malli kümmert sich ja ums Kaufmännische
+
+01:47:05.652 --> 01:47:08.609
+<v Thomas Lohninger>und unser Kassier, der Jurist ist, hat den Antrag geschrieben.
+
+01:47:09.712 --> 01:47:14.211
+<v Thomas Lohninger>Aber soweit ich das verstanden habe, ist der Weg über das deutsche Zuwendungsregister,
+
+01:47:14.739 --> 01:47:19.612
+<v Thomas Lohninger>in dem du belegen musst, dass deine Arbeit nicht nur den deutschen Kriterien
+
+01:47:19.612 --> 01:47:24.223
+<v Thomas Lohninger>für Spendenbegünstigung entspricht, sondern auch für Deutschland relevant ist.
+
+01:47:25.392 --> 01:47:30.522
+<v Thomas Lohninger>Und das bedeutet dann halt eben auch, dass du eine Aktivität zeitigen musst,
+
+01:47:30.522 --> 01:47:34.092
+<v Thomas Lohninger>die in Deutschland niederschlägt. Das kann europäisch sein, das kann aber natürlich
+
+01:47:34.092 --> 01:47:38.202
+<v Thomas Lohninger>auch, wenn du Sachverständiger im Deutschen Bundestag bist, relevant sein.
+
+01:47:38.748 --> 01:47:44.429
+<v Thomas Lohninger>Und dann schaffst du es mit einem Antrag, wo all das genau dargelegt wird.
+
+01:47:44.684 --> 01:47:49.052
+<v Thomas Lohninger>Und die Statuten müssen auch passen, dass zum Beispiel, wenn die Organisation
+
+01:47:49.052 --> 01:47:53.832
+<v Thomas Lohninger>sich auflöst, wohin geht dann das verbleibende Geld? Dass das halt an eine Organisation
+
+01:47:53.832 --> 01:47:57.155
+<v Thomas Lohninger>gibt, die genauso diesen Kriterien entspricht wie die eigene.
+
+01:47:58.532 --> 01:48:02.572
+<v Thomas Lohninger>All das muss geregelt sein, dann kriegst du das per Bescheid zuerkannt und ab
+
+01:48:02.572 --> 01:48:10.662
+<v Thomas Lohninger>dann bist du in diesem Zuwendungsregister und das ist insgesamt in Europa nicht einheitlich geregelt.
+
+01:48:10.662 --> 01:48:15.492
+<v Thomas Lohninger>Das heißt, das ist dann immer ein gegenseitiges Zuerkennen, ob eine Organisation
+
+01:48:15.492 --> 01:48:19.956
+<v Thomas Lohninger>aus Europaland A auch in Europaland B steuerlich begünstigt ist.
+
+01:48:20.812 --> 01:48:26.332
+<v Thomas Lohninger>Das ist halt immer Ausverhandlungssache zwischen diesen zwei Ländern und Organisationen
+
+01:48:26.332 --> 01:48:27.415
+<v Thomas Lohninger>und den dortigen Behörden.
+
+01:48:28.856 --> 01:48:32.706
+<v Thomas Lohninger>Was es nicht einfacher macht, aber gerade wenn es so Deutschland-Österreich
+
+01:48:32.706 --> 01:48:35.283
+<v Thomas Lohninger>viele Beziehungen gibt in beide Richtungen, macht das natürlich Sinn.
+
+01:48:38.396 --> 01:48:41.716
+<v Tim Pritlove>Zuwendungsempfängerregister ist der korrekte Name.
+
+01:48:42.356 --> 01:48:45.236
+<v Tim Pritlove>Habe ich gerade auch mal nachgeschlagen. Man findet euch also tatsächlich in
+
+01:48:45.236 --> 01:48:51.000
+<v Tim Pritlove>der Suche. Nicht, dass man diesen gefundenen Eintrag irgendwie konkret verlinken könnte.
+
+01:48:52.456 --> 01:48:57.009
+<v Tim Pritlove>Noch eine Frage, von der ich nicht weiß, ob du sie beantworten kannst.
+
+01:48:57.717 --> 01:49:01.476
+<v Tim Pritlove>Es steht übrigens Datum der Erteilung des Freistellungsbescheids keine Angabe.
+
+01:49:01.476 --> 01:49:05.586
+<v Tim Pritlove>Da müssen wir also nochmal, also ihr seid da irgendwie drin,
+
+01:49:05.586 --> 01:49:09.066
+<v Tim Pritlove>aber da fehlen noch ein bisschen die Metadaten. Ab 4.
+
+01:49:09.066 --> 01:49:12.016
+<v Thomas Lohninger>Dezember diesen Jahres ist es laut Bescheid.
+
+01:49:12.016 --> 01:49:16.216
+<v Tim Pritlove>Ja, aber die Datenbank sagt mir das noch nicht. Ja, dann ist es dann auch nicht angetragen.
+
+01:49:17.576 --> 01:49:22.176
+<v Tim Pritlove>Es gibt ja in Deutschland eigentlich die Regelung, dass man eine Spende bis
+
+01:49:22.196 --> 01:49:27.876
+<v Tim Pritlove>300 Euro, ist glaube ich die Grenze gerade, nicht durch eine einzelne Spendenbescheinigung
+
+01:49:27.876 --> 01:49:32.316
+<v Tim Pritlove>belegen muss, sondern das sozusagen mit einer allgemeinen,
+
+01:49:33.336 --> 01:49:36.456
+<v Tim Pritlove>möglicherweise auf der Webseite herunterladbaren PDF, wo drinsteht,
+
+01:49:36.456 --> 01:49:38.016
+<v Tim Pritlove>unsere Nummer ist sowieso,
+
+01:49:39.536 --> 01:49:43.586
+<v Tim Pritlove>wo man quasi als Organisation darauf hinweist, dass man ja registriert ist und
+
+01:49:43.586 --> 01:49:45.148
+<v Tim Pritlove>das entsprechende Nummern gibt,
+
+01:49:45.746 --> 01:49:52.436
+<v Tim Pritlove>dass man das dann sozusagen alleine zusammen mit dem Beleg der Überweisung vorlegen
+
+01:49:52.436 --> 01:49:55.306
+<v Tim Pritlove>kann, ohne eine individuelle Spendenbescheinigung zu brauchen.
+
+01:49:55.306 --> 01:49:57.600
+<v Tim Pritlove>Gilt das dann für euch nicht?
+
+01:49:59.172 --> 01:50:01.832
+<v Thomas Lohninger>Ich glaube, wir fallen auch unter diese Regelung und das war auch,
+
+01:50:01.832 --> 01:50:07.302
+<v Thomas Lohninger>was Neub dazu gebracht hat, relativ lange nach dem Bescheid noch zu brauchen,
+
+01:50:07.302 --> 01:50:08.350
+<v Thomas Lohninger>bis sie es kommunizieren,
+
+01:50:09.174 --> 01:50:14.068
+<v Thomas Lohninger>weil eben diese internen Prozesse, das dann auch automatisiert für alle auszustellen
+
+01:50:14.311 --> 01:50:17.992
+<v Thomas Lohninger>und bei Neub sind nochmal viel mehr Leute aus Deutschland jetzt schon Fördermitglieder als bei uns.
+
+01:50:19.382 --> 01:50:25.572
+<v Thomas Lohninger>Deswegen, das sind alles Fragen, für die die E-Mail-Adresse spenden.epicenter.works
+
+01:50:25.572 --> 01:50:32.592
+<v Thomas Lohninger>der korrekte und richtige Ansprechpartner ist, weil da kenne ich mich nicht gut genug ausgenaut.
+
+01:50:32.592 --> 01:50:35.502
+<v Thomas Lohninger>Deswegen haben wir eine tolle Geschäftsführung, damit ich nicht alles wissen
+
+01:50:35.502 --> 01:50:37.442
+<v Thomas Lohninger>muss. Aber das ist eine gute Frage.
+
+01:50:38.022 --> 01:50:41.392
+<v Linus Neumann>Die Antwort für den Bedarf wird. Wichtig ist, glaube ich, auch für die Spenderinnen
+
+01:50:41.392 --> 01:50:43.822
+<v Linus Neumann>und Spender erstmal unerheblich, sie kriegen eine.
+
+01:50:44.462 --> 01:50:49.172
+<v Linus Neumann>Der einzige Unterschied wäre, nur damit jetzt nicht irgendjemand denkt,
+
+01:50:49.172 --> 01:50:50.603
+<v Linus Neumann>der Thomas hat keine Ahnung.
+
+01:50:50.986 --> 01:50:57.673
+<v Linus Neumann>Also wenn ihr eine Zuwendung an Epicenterworks leistet,
+
+01:50:58.625 --> 01:51:03.122
+<v Linus Neumann>ab jetzt, idealerweise bietet sich das noch in diesem Jahr an,
+
+01:51:03.122 --> 01:51:07.472
+<v Linus Neumann>wenn ihr gerade feststellt, dass ihr zu viel Geld habt und das noch steuerlich
+
+01:51:07.472 --> 01:51:09.045
+<v Linus Neumann>in diesem Jahr absetzen wollt.
+
+01:51:10.003 --> 01:51:13.522
+<v Linus Neumann>Alternativ, wenn ihr Angst haben müsst, dass ihr im nächsten Jahr zu viel Geld
+
+01:51:13.522 --> 01:51:23.349
+<v Linus Neumann>habt, ab 1. Januar spenden und dann wendet ihr euch an die Spenden-Ad-Adresse und sagt hier,
+
+01:51:24.452 --> 01:51:31.497
+<v Linus Neumann>Ich habe den Betrag hier am folgenden Datum euch von diesem folgenden Betrag
+
+01:51:31.497 --> 01:51:37.057
+<v Linus Neumann>überwiesen, dann werdet ihr diese Spendenbescheinigung bekommen.
+
+01:51:37.057 --> 01:51:45.134
+<v Linus Neumann>Ich bin gerade ja auch dabei, mich des Geldballastes zu entledigen und viele
+
+01:51:45.401 --> 01:51:50.277
+<v Linus Neumann>Organisationen haben das quasi so, dass sie darum bitten, bei einer,
+
+01:51:51.057 --> 01:51:55.937
+<v Linus Neumann>Überweisung direkt schon die Adresse einfach in den Verwendungszweck zu geben.
+
+01:51:55.937 --> 01:51:57.457
+<v Thomas Lohninger>Ganz genau, das kann man bei uns auch machen.
+
+01:51:57.857 --> 01:52:01.788
+<v Linus Neumann>Und dann das, also war jetzt zumindest bei,
+
+01:52:02.737 --> 01:52:05.921
+<v Linus Neumann>so rede ich ja üblicherweise nicht, aber bei denen, wo ich gespendet habe,
+
+01:52:06.218 --> 01:52:11.637
+<v Linus Neumann>war das so, dass ich einfach die Adresse, an die diese Spendenbescheinigung
+
+01:52:11.637 --> 01:52:15.192
+<v Linus Neumann>dann bitte gesendet werden, einfach direkt in den Verwendungszweck gegeben,
+
+01:52:16.357 --> 01:52:18.017
+<v Linus Neumann>und hoffe dann darauf.
+
+01:52:19.677 --> 01:52:21.043
+<v Linus Neumann>Dass sie das entziffern können.
+
+01:52:22.471 --> 01:52:26.727
+<v Linus Neumann>Ob das dann bei denen mit dieser 300-Euro-Grenze, da wäre es eben so,
+
+01:52:26.727 --> 01:52:30.964
+<v Linus Neumann>dass das glaube ich zur Bürokratieabsenkung und auch damit jetzt nicht jemand
+
+01:52:31.214 --> 01:52:32.578
+<v Linus Neumann>einen Euro überweist und sagt,
+
+01:52:33.577 --> 01:52:37.927
+<v Linus Neumann>schickt mir mal bitte eine Spendenbescheinigung, was ja dann ein Aufwand von mehr als einen Euro ist.
+
+01:52:37.927 --> 01:52:42.707
+<v Linus Neumann>Deswegen gibt es da glaube ich diese Grenze, dass das Finanzamt in dem Fall
+
+01:52:42.707 --> 01:52:45.517
+<v Linus Neumann>kein unterschriebenes Dokument, sondern üblicherweise irgendwas,
+
+01:52:45.517 --> 01:52:51.141
+<v Linus Neumann>wo man quasi hier, wir sind steuerfrei. So oder so bekommt ihr das.
+
+01:52:51.737 --> 01:52:55.100
+<v Linus Neumann>Und das ist eine gute Nachricht, weil das bedeutet, dass ihr,
+
+01:52:56.217 --> 01:53:05.457
+<v Linus Neumann>die Spende, die ihr leistet, von eurem Einkommen abziehen könnt in der Steuererklärung
+
+01:53:05.457 --> 01:53:07.497
+<v Linus Neumann>und dann entsprechend euer,
+
+01:53:08.742 --> 01:53:11.977
+<v Linus Neumann>Einkommen, euer Jahreseinkommen um diesen Betrag sinkt.
+
+01:53:11.977 --> 01:53:14.454
+<v Linus Neumann>Mit anderen Worten, ihr diese Spende abziehen.
+
+01:53:15.538 --> 01:53:22.975
+<v Linus Neumann>Aus unversteuertem Einkommen leisten könnt. Und das ist mitunter ein sehr interessanter Vorteil.
+
+01:53:23.538 --> 01:53:29.647
+<v Linus Neumann>Insbesondere, wenn ihr sonst, sonst wäre es euer sauer verdienter Netto-Lohn,
+
+01:53:30.007 --> 01:53:35.287
+<v Linus Neumann>den ihr an Epicenter geben müsst. Jetzt könnt ihr, jetzt kriegt Epicenter mehr
+
+01:53:35.287 --> 01:53:38.247
+<v Linus Neumann>Netto vom Brutto, weil vom Brutto-Lohn abgezogen ist.
+
+01:53:38.247 --> 01:53:42.676
+<v Tim Pritlove>Genau, und was ihr euch dann gespart habt, die 40%, die könnt ihr dann Lockport-Netzpolitik spenden.
+
+01:53:43.093 --> 01:53:44.007
+<v Linus Neumann>Wieso nur 40%?
+
+01:53:45.566 --> 01:53:46.768
+<v Tim Pritlove>Das war jetzt die Zahl, die...
+
+01:53:47.907 --> 01:53:51.818
+<v Thomas Lohninger>Das ist die Rechnung für Österreich. Ich bin wirklich, ich bin das Gegenteil von 100%.
+
+01:53:51.929 --> 01:53:52.689
+<v Tim Pritlove>Genau, ja.
+
+01:53:54.007 --> 01:53:56.091
+<v Thomas Lohninger>Steuer, das tut mir jedes Mal, werde ich...
+
+01:53:57.292 --> 01:54:02.807
+<v Tim Pritlove>Also bei 9 wird das, könnt ihr euch schon mal in der FAQ das abgucken,
+
+01:54:02.807 --> 01:54:09.607
+<v Tim Pritlove>die haben genau diese Frage schon weitgehend beantwortet. Es gibt diese Grenze mit 300.
+
+01:54:09.607 --> 01:54:14.217
+<v Linus Neumann>Es ist ganz einfach, Kinder. Ihr geht in eure Banking-App, gebt einen großen
+
+01:54:14.217 --> 01:54:19.447
+<v Linus Neumann>Betrag ein, nehmt ihn mal zwei, überweist ihn an uns, den Rest an Thomas,
+
+01:54:20.747 --> 01:54:24.715
+<v Linus Neumann>und dann am Ende gibt er das alles mit der DU App frei,
+
+01:54:26.162 --> 01:54:31.206
+<v Linus Neumann>Und dann wartet ihr bis zum Kongress-Vortrag von Martin Tschirsich und zum Kongress-Vortrag
+
+01:54:31.206 --> 01:54:34.706
+<v Linus Neumann>von Bianca Kastel und dann sagt ihr, ihr wart das nicht.
+
+01:54:39.646 --> 01:54:40.371
+<v Linus Neumann>Oh je.
+
+01:54:40.615 --> 01:54:44.936
+<v Thomas Lohninger>Ja, und wenn ihr am Kongress seid, es wird auch einen Stand von Epicenter Works
+
+01:54:44.936 --> 01:54:48.463
+<v Thomas Lohninger>geben, das sind auch alle Leute, also ein großer Teil des Teams ist vor Ort.
+
+01:54:50.166 --> 01:54:55.685
+<v Thomas Lohninger>Ich werde auch irgendwie einen Vortrag halten am Tag 2 glaube ich zu Netzneutralität und 6G und,
+
+01:54:56.826 --> 01:55:00.206
+<v Thomas Lohninger>irgendwann werde ich auch noch irgendwie an dem Stand meinen Geburtstag feiern,
+
+01:55:00.206 --> 01:55:05.966
+<v Thomas Lohninger>weil ich werde ja 40 am 40 C3 und nachdem das da gut zusammenpasst,
+
+01:55:05.966 --> 01:55:09.386
+<v Thomas Lohninger>werde ich da auch vielleicht noch irgendwie ausrufen auf Mastodon,
+
+01:55:11.486 --> 01:55:13.966
+<v Thomas Lohninger>wo man uns da finden kann Hätte ich einen Vorschlag.
+
+01:55:13.966 --> 01:55:22.382
+<v Linus Neumann>Thomas, wo man Geburtstagsgeschenke noch vorbeibringen kann In der Nacht von Tag 2 auf Tag 3,
+
+01:55:24.779 --> 01:55:28.255
+<v Linus Neumann>könnte abends so eine kleine DJ-Geschichte sein.
+
+01:55:28.371 --> 01:55:31.406
+<v Thomas Lohninger>Oh, ja, sofort.
+
+01:55:31.406 --> 01:55:38.373
+<v Linus Neumann>Aber zu anstrengender Zeit, ich versuche da noch gegen zu lobbyieren. 4.30 Uhr.
+
+01:55:40.573 --> 01:55:45.296
+<v Thomas Lohninger>Okay, also wenn mein Talk schon vorbei ist, dann ist das machbar.
+
+01:55:45.296 --> 01:55:47.824
+<v Linus Neumann>4.30 Uhr ist dein Talk vorbei, Thomas.
+
+01:55:48.021 --> 01:55:52.756
+<v Thomas Lohninger>Ja, ja, nein, aber wenn er erst am nächsten Tag ist. Okay, gut,
+
+01:55:52.756 --> 01:55:54.226
+<v Thomas Lohninger>wir kommen in die Detailplanung.
+
+01:55:54.666 --> 01:55:56.096
+<v Thomas Lohninger>Es war ein volles Jahr.
+
+01:55:57.733 --> 01:56:01.148
+<v Thomas Lohninger>Danke. Ich will einfach auch nochmal Danke sagen für diesen Podcast,
+
+01:56:01.148 --> 01:56:04.208
+<v Thomas Lohninger>für alle Leute, die hier zuhören, für alle, die sich überhaupt interessieren
+
+01:56:04.208 --> 01:56:08.168
+<v Thomas Lohninger>mit diesen schwierigen netzpolitischen zukunftsträchtigen Themen und,
+
+01:56:09.268 --> 01:56:14.418
+<v Thomas Lohninger>auch wache Geister sind in der Beobachtung und die Community einfach.
+
+01:56:14.418 --> 01:56:18.341
+<v Thomas Lohninger>Ich durfte ja eben auch beim letzten LNP-Salon dabei sein und habe das wirklich,
+
+01:56:19.229 --> 01:56:24.320
+<v Thomas Lohninger>außerordentlich erfrischend und entspannend und schön einfach gefunden,
+
+01:56:24.720 --> 01:56:26.048
+<v Thomas Lohninger>wie die Qualität der Debatte ist.
+
+01:56:26.448 --> 01:56:31.278
+<v Thomas Lohninger>Das gibt mir Hoffnung, das ist ein rares Gut dieser Tage und deswegen einfach
+
+01:56:31.278 --> 01:56:34.570
+<v Thomas Lohninger>nur danke dafür und macht weiter so.
+
+01:56:35.737 --> 01:56:40.358
+<v Tim Pritlove>Vorletzter Salon war das, wir haben ja mittlerweile noch einen dritten und vorerst
+
+01:56:40.358 --> 01:56:42.046
+<v Tim Pritlove>letztem für dieses Jahr.
+
+01:56:43.428 --> 01:56:47.178
+<v Tim Pritlove>Aber das gilt dann auch für den Dritten genauso. Da kann ich mit dem Dank durchaus
+
+01:56:47.178 --> 01:56:52.128
+<v Tim Pritlove>anschließen. Das war eine sehr angenehme Diskussion, eine angenehme Teilnehmer.
+
+01:56:53.248 --> 01:56:55.818
+<v Tim Pritlove>Von daher werden wir das sicherlich im nächsten Jahr auch auf die eine oder
+
+01:56:55.818 --> 01:56:57.744
+<v Tim Pritlove>andere Art und Weise fortsetzen.
+
+01:56:59.919 --> 01:57:00.377
+<v Tim Pritlove>Nicht wahr?
+
+01:57:01.585 --> 01:57:04.917
+<v Linus Neumann>Auf jeden Fall. Ich glaube, ich kann da wenig hinzufügen.
+
+01:57:07.628 --> 01:57:10.676
+<v Linus Neumann>Sehr, also ein höchst interessantes Jahr.
+
+01:57:12.457 --> 01:57:18.500
+<v Linus Neumann>Sehr interessante Diskussionen. Ich würde auch sagen, primär offline waren die
+
+01:57:18.669 --> 01:57:19.784
+<v Linus Neumann>Diskussionen interessant.
+
+01:57:21.641 --> 01:57:27.585
+<v Linus Neumann>Die Online-Diskussionen bleiben Online-Diskussionen.
+
+01:57:29.819 --> 01:57:34.385
+<v Linus Neumann>Die Idee mit dem Salon fand ich sehr,
+
+01:57:37.465 --> 01:57:48.205
+<v Linus Neumann>also sehr positiv in ihrem Ergebnis deshalb, weil es eigentlich zwei Sachen da so zum Tragen kamen.
+
+01:57:48.205 --> 01:57:52.661
+<v Linus Neumann>Und das eine ist, die Leute haben eigentlich alle die Schnauze voll von dieser Online-Anschreierei.
+
+01:57:56.586 --> 01:57:57.242
+<v Linus Neumann>Und es gibt,
+
+01:57:59.890 --> 01:58:04.620
+<v Linus Neumann>diesen Bedarf der Menschen, dieses Verlangen, sich vernünftig...
+
+01:58:06.920 --> 01:58:13.479
+<v Linus Neumann>Also was soll ich sagen, mit Tiefe zu unterhalten, den gibt es.
+
+01:58:14.019 --> 01:58:22.627
+<v Linus Neumann>Und ich muss sagen, dass mir diese Online-Welt sehr häufig vermittelt,
+
+01:58:22.801 --> 01:58:25.094
+<v Linus Neumann>dass das gar nicht mehr so wäre. Weißt du?
+
+01:58:26.967 --> 01:58:32.057
+<v Linus Neumann>Tim und ich haben da ja viel auch so drüber gesprochen, dass ich mir sehr viel
+
+01:58:32.057 --> 01:58:34.765
+<v Linus Neumann>eher Gedanken darüber gemacht habe,
+
+01:58:35.885 --> 01:58:45.632
+<v Linus Neumann>ob dieses Salonkonzept in dieser Form funktioniert und worüber redet man dann da und was machst du.
+
+01:58:49.405 --> 01:58:52.967
+<v Linus Neumann>Wenn das jetzt ungefähr das Niveau einer Online-Diskussion, einer durchschnittlichen
+
+01:58:52.967 --> 01:58:58.947
+<v Linus Neumann>Online-Diskussion sich da entfalten würde, dann hätte ich ja kein, also das wäre ja nicht,
+
+01:59:00.144 --> 01:59:03.537
+<v Linus Neumann>das wäre ja wahrscheinlich für niemanden gewinnbringend, dafür für so was auch
+
+01:59:03.537 --> 01:59:07.865
+<v Linus Neumann>noch vor der Toilette aufstehen zu müssen und irgendwo hinfahren zu müssen.
+
+01:59:08.329 --> 01:59:11.423
+<v Linus Neumann>Noch dazu, dass es inhaltlich nicht zielführend wäre.
+
+01:59:12.527 --> 01:59:17.588
+<v Linus Neumann>Insofern, die persönlichen Gespräche mit vielen Menschen geben dann doch den Eindruck, dass es,
+
+01:59:19.767 --> 01:59:26.597
+<v Linus Neumann>dass die politischen Themen, die Menschen etwas differenzierter und tiefer beschäftigen,
+
+01:59:26.597 --> 01:59:33.847
+<v Linus Neumann>als sie als das die durchschnittliche Person im Internet ausdrückt sei in den sozialen Medien,
+
+01:59:35.437 --> 01:59:39.327
+<v Linus Neumann>ich habe mich da ja eh inzwischen wirklich das ist glaube ich das einzig Gute,
+
+01:59:39.327 --> 01:59:40.894
+<v Linus Neumann>was Elon Musk für mich getan hat,
+
+01:59:41.811 --> 01:59:47.167
+<v Linus Neumann>durch den Kauf von Twitter mir den Spaß an sozialen Medien zu nehmen und insofern
+
+01:59:47.547 --> 01:59:52.092
+<v Linus Neumann>führe ich meine Diskussionen kaum noch da äußern mich da auch sehr wenig.
+
+01:59:54.707 --> 02:00:00.327
+<v Linus Neumann>Wenn ich irgendwie in LinkedIn gucke, da, also es ist alles sehr,
+
+02:00:00.327 --> 02:00:03.287
+<v Linus Neumann>sehr, sehr, sehr schwierig und ich.
+
+02:00:06.051 --> 02:00:10.861
+<v Linus Neumann>Kann das nur nochmal betonen für alle Besucher, für die wenigen Besucherinnen.
+
+02:00:10.861 --> 02:00:14.731
+<v Linus Neumann>Das ist ja unter den Hörerinnen einfach ein absolut winziger Anteil,
+
+02:00:16.240 --> 02:00:18.945
+<v Linus Neumann>die da jetzt mal waren. Für alle anderen.
+
+02:00:20.209 --> 02:00:24.351
+<v Linus Neumann>Sucht euch mal, sucht diese Räume auf. Schafft sie euch selber,
+
+02:00:25.526 --> 02:00:26.670
+<v Linus Neumann>um denen in den Austausch zu gehen.
+
+02:00:26.896 --> 02:00:33.171
+<v Linus Neumann>Fangt auf dem Kongress an, vielleicht, wenn sich dann ein interessanter Debattenraum
+
+02:00:33.171 --> 02:00:39.064
+<v Linus Neumann>für euch gibt und ich glaube, das wird so,
+
+02:00:41.291 --> 02:00:46.326
+<v Linus Neumann>der einzige Weg sein mit den Herausforderungen, die wir vor uns haben.
+
+02:00:46.744 --> 02:00:55.689
+<v Linus Neumann>Sei es der Erfolg von, der politische Erfolg von vollkommenen Stoßpositionen,
+
+02:00:56.438 --> 02:00:58.905
+<v Linus Neumann>oder sei es auch die vielfachen,
+
+02:01:00.451 --> 02:01:03.751
+<v Linus Neumann>in vielen Richtungen gesellschaftlichen Herausforderungen, die jetzt mit dem,
+
+02:01:04.251 --> 02:01:05.854
+<v Linus Neumann>technologischen Wandel einhergehen,
+
+02:01:07.990 --> 02:01:10.391
+<v Linus Neumann>und den gesellschaftlichen Herausforderungen, die da kommen.
+
+02:01:15.176 --> 02:01:20.351
+<v Linus Neumann>Da werden wir irgendwie einen anderen gesellschaftlichen Austausch für finden müssen, als den,
+
+02:01:22.331 --> 02:01:27.931
+<v Linus Neumann>den man online beobachtet und der einem dann irgendwann leider mit dem schlechten
+
+02:01:27.931 --> 02:01:34.076
+<v Linus Neumann>Gefühl hinterlässt, dass da draußen wirklich alle komplett durchgedreht sind.
+
+02:01:39.929 --> 02:01:40.717
+<v Thomas Lohninger>Was für ein Schlusswort?
+
+02:01:43.522 --> 02:01:44.196
+<v Linus Neumann>Ich glaube, der,
+
+02:01:46.639 --> 02:01:48.996
+<v Linus Neumann>ist jetzt längere Zeit her, dass ich den gesehen habe, der Film,
+
+02:01:52.682 --> 02:01:58.316
+<v Linus Neumann>Alles ist eins außer der Null über Wau Holland. Ist auch so einer der letzten,
+
+02:01:59.576 --> 02:02:02.376
+<v Linus Neumann>Einspielungen, die am Ende des Filmes kommen, wie Wau dann sagt,
+
+02:02:03.217 --> 02:02:06.893
+<v Linus Neumann>geht vor die Tür, trefft euch, seid zusammen, diese ganze Online-Nummer.
+
+02:02:07.502 --> 02:02:10.416
+<v Linus Neumann>Das ist alles nix. Jetzt bin ich auch in dem Alter.
+
+02:02:13.000 --> 02:02:15.859
+<v Tim Pritlove>Wow wäre übrigens gestern 75 geworden.
+
+02:02:17.004 --> 02:02:17.526
+<v Linus Neumann>Ja.
+
+02:02:19.783 --> 02:02:26.536
+<v Tim Pritlove>Da fehlen irgendwie 25 Jahre Beitrag. Sehr schade. Gut, Leute, dann,
+
+02:02:29.518 --> 02:02:36.466
+<v Tim Pritlove>vielen Dank auch nochmal so für das Zuhören hier bei Logbuch Netzpolitik und
+
+02:02:36.466 --> 02:02:39.706
+<v Tim Pritlove>eure Kommentare und Anregungen off wie online.
+
+02:02:41.221 --> 02:02:46.156
+<v Tim Pritlove>Und nächstes Jahr machen wir natürlich wieder weiter. Vielleicht schaffen wir
+
+02:02:46.156 --> 02:02:49.446
+<v Tim Pritlove>auch noch ein bisschen mehr Regelmäßigkeit wieder rein. So übrigens war etwas
+
+02:02:49.446 --> 02:02:51.317
+<v Tim Pritlove>holprig dieses Jahr aus Gründen.
+
+02:02:52.268 --> 02:02:56.096
+<v Tim Pritlove>Genau. Und ja, die Leute, die wir dann auf dem Kongress sehen,
+
+02:02:56.096 --> 02:02:59.006
+<v Tim Pritlove>da freuen wir uns schon drauf. Wenn ihr nicht da seid, dann hören wir uns halt
+
+02:02:59.006 --> 02:03:02.936
+<v Tim Pritlove>dann hier mit der nächsten Sendung oder mit dem nächsten Salon.
+
+02:03:03.276 --> 02:03:06.216
+<v Tim Pritlove>Sehen wir uns vielleicht auch und so weiter. Und ja, vielen Dank.
+
+02:03:06.216 --> 02:03:08.336
+<v Tim Pritlove>Und dann wünschen wir euch guten,
+
+02:03:08.796 --> 02:03:12.510
+<v Tim Pritlove>Rutsch Weihnachten und was alles noch so ansteht auf den letzten Metern.
+
+02:03:15.603 --> 02:03:16.247
+<v Thomas Lohninger>Ciao, ciao.
+
+02:03:16.474 --> 02:03:17.983
+<v Tim Pritlove>Dann bis bald. Tschüss.
+
+02:03:18.633 --> 02:03:19.301
+<v Linus Neumann>Ciao, ciao.
